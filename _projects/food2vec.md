@@ -19,7 +19,11 @@ toc_label: "목차"
 related_posts: ["clustering", "t-sne", "dimension-reduction"]
 ---
 
+
 ## 개요
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 내용 |
 | --- | --- |
@@ -28,7 +32,12 @@ related_posts: ["clustering", "t-sne", "dimension-reduction"]
 | 방법 | Word2Vec·Food2Vec |
 | 기여 범위 | 개인별 구현 분담은 보관 논문에서 확인 불가 |
 
+</div>
+
 ## 처리 절차
+
+
+<div class="manual-table manual-table--wide" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 순서 | 입력 | 처리 | 출력 |
 | --- | --- | --- | --- |
@@ -38,7 +47,12 @@ related_posts: ["clustering", "t-sne", "dimension-reduction"]
 | 4 | 입력 재료 | 유사도 비교 | 후보 음식 |
 | 5 | 후보 음식 | 영양정보 연결 | 추천 결과 |
 
+</div>
+
 ## 논문 기록
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 값·내용 |
 | --- | --- |
@@ -47,7 +61,12 @@ related_posts: ["clustering", "t-sne", "dimension-reduction"]
 | 벡터 시각화 | 300차원에서 t-SNE 2차원 표현 |
 | 제시 결과 | 유사 재료, 추천 음식, 영양정보 예시 |
 
+</div>
+
 ## 해석 범위
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 주의점 |
 | --- | --- |
@@ -56,3 +75,5 @@ related_posts: ["clustering", "t-sne", "dimension-reduction"]
 | 평가 | 별도 순위 품질 평가 필요 |
 | 건강 적용 | 임상적 효과·안전성 검증 아님 |
 | 자료 | 모예송·이태호·장우규·신봉기, 2023년 Food2Vec 보관 논문 |
+
+</div>

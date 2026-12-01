@@ -19,9 +19,13 @@ toc_label: "목차"
 related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2end-cnn"]
 ---
 
+
 ## 개요
 
 카메라·LiDAR 기반 보행 보조 장치와 영상 방향 분류 실험.
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 내용 |
 | --- | --- |
@@ -33,12 +37,17 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | 구현 확인 | 데이터 도구, 모델 학습, 영상 추론, IMU 시각화 |
 | 설계 확인 | 센서 결합, 피드백 장치, 전체 장치 연계 |
 
+</div>
+
 ## 소개 영상
 
 <video controls preload="metadata" playsinline poster="{{ '/assets/images/projects/fobi-video-poster.jpg' | relative_url }}" class="project-video" aria-label="FOBI 설계 개념 소개 영상. 영어. 1분 53초.">
   <source src="{{ '/assets/videos/fobi-introduction-en.mp4' | relative_url }}" type="video/mp4">
   <a href="{{ '/assets/videos/fobi-introduction-en.mp4' | relative_url }}">영상 파일</a>
 </video>
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 구분 | 설명 |
 | --- | --- |
@@ -47,9 +56,14 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | 성격 | 소개 영상. 실제 보행 성능 시험 영상과 구분. |
 | 정보 전달 | 손가락별 진동, 손목 힘 피드백, 음성 설명 |
 
+</div>
+
 ## 구성도
 
 {% include project-diagram.html name="fobi" title="FOBI 영상 방향 분류와 장치 연계" %}
+
+
+<div class="manual-table manual-table--wide" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 계통 | 구성 | 기능 | 자료 상태 |
 | --- | --- | --- | --- |
@@ -58,11 +72,16 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | 방향 분류 | ResNet50 | 좌·우·이동·정지 분류 | 학습·추론 코드 |
 | 피드백 | 진동·회전 디스크 | 방향·환경 정보 전달 | 형상·구동 개념 |
 
+</div>
+
 객체 탐지와 방향 분류는 별도 모델이다. 두 모델의 정확도를 혼용하지 않는다.
 
 ## 사용자 요구
 
 2024년 5월 인터뷰 기록에서 추출한 요구다.
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 관찰 항목 | 설계 요구 |
 | --- | --- |
@@ -71,9 +90,14 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | 버스 번호·표지판 확인 | 물체·문자 정보의 음성 출력 |
 | 낯선 환경의 보행 | 센서 인지와 장치 출력의 통합 검증 |
 
+</div>
+
 사용 의향과 보행 안전성은 별도 평가 항목이다.
 
 ## 데이터 제작 절차
+
+
+<div class="manual-table manual-table--wide" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 단계 | 도구 | 작업 | 출력 |
 | --- | --- | --- | --- |
@@ -83,7 +107,12 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | 4 | 학습 코드 | 입력 변환과 모델 학습 | 모델 state_dict |
 | 5 | 추론 GUI | 동영상 프레임별 분류 | 방향·점수·프레임 표시 |
 
+</div>
+
 ### 도구별 기능
+
+
+<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 도구 | 확인된 기능 | 제약 |
 | --- | --- | --- |
@@ -92,9 +121,14 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | 분할 | 비율 합계 검사, 무작위 분할, 파일 이동 | 시퀀스 단위 분리 없음 |
 | 추론 | 일시정지, 이전·다음 프레임, 클래스 점수 | 장치 전체 지연 측정과 구분 |
 
+</div>
+
 ## 모델 설정
 
 `e2e_cnn.py`의 설정값이다. 성능 측정값이 아니다.
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 값 |
 | --- | --- |
@@ -111,7 +145,12 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | 학습 대상 | 전체 모델 파라미터 |
 | 저장 기준 | 검증 정확도 최고 시점 |
 
+</div>
+
 ## 데이터·모델 검토
+
+
+<div class="manual-table manual-table--wide" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 식별 | 발견 사항 | 영향 | 검증·개선 항목 |
 | --- | --- | --- | --- |
@@ -122,9 +161,14 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | M-01 | 학습 헤드와 추론 예제 헤드가 다름 | 체크포인트 로드 불일치 | 구조·전처리·클래스 순서 동시 저장 |
 | T-01 | 라벨 사전의 메모리 보관 | 재시작 시 작업 상태 유실 | 결과 파일 기반 복원 |
 
+</div>
+
 위 표는 코드 검토 결과다. 원본 수정·재학습 결과가 아니다.
 
 ## IMU 처리
+
+
+<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 코드 처리 | 의미 | 사용 범위 |
 | --- | --- | --- |
@@ -132,7 +176,12 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | 가속도 크기를 이동량으로 사용 | 시간·속도 적분 없음 | 실제 이동 거리로 해석 불가 |
 | JSON 필드 표 표시 | 센서값·누락 항목 확인 | 입력 데이터 점검 |
 
+</div>
+
 ## 검증 상태
+
+
+<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 상태 | 판정 근거 |
 | --- | --- | --- |
@@ -143,7 +192,12 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | 실제 보행·충돌 회피 | 미확인 | 통합 보행 시험 필요 |
 | 장치 전체 지연 | 미확인 | 센서부터 물리 출력까지 측정 필요 |
 
+</div>
+
 ## 자료
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 자료 | 확인 범위 |
 | --- | --- |
@@ -152,5 +206,7 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | `e2e_cnn.py` / `test.py` | 학습·추론 |
 | `imu_analysis.py` / `json_viewer.py` | IMU 처리 |
 | `FOBI_ENG(L).mp4` | 설계 개념 소개 |
+
+</div>
 
 검토 방식: 자료·코드 대조. 재학습·실제 보행 시험 미실행.

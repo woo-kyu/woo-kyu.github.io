@@ -19,7 +19,11 @@ toc_label: "목차"
 related_posts: ["linux-process-management", "linux-threading"]
 ---
 
+
 ## 개요
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 내용 |
 | --- | --- |
@@ -29,7 +33,12 @@ related_posts: ["linux-process-management", "linux-threading"]
 | 범위 | 이미지 전송, 펜 입력, 대기열, 상태 화면 |
 | 운영 여부 | 실제 환자 서비스 운영 자료 아님 |
 
+</div>
+
 ## 모듈
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 구성 | 기능 |
 | --- | --- |
@@ -38,7 +47,12 @@ related_posts: ["linux-process-management", "linux-threading"]
 | Server | 소켓 연결·대기열·상태 |
 | Scheduler | 일정·시간 표시 |
 
+</div>
+
 ## 검토
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 기준 |
 | --- | --- |
@@ -47,3 +61,5 @@ related_posts: ["linux-process-management", "linux-threading"]
 | 이미지 | 크기·형식 검사 |
 | 저작 범위 | 전체 최초 설계로 주장하지 않음 |
 | 자료 | RemoteClinicClient·RemoteClinicDoc·RemoteMedClinicServer·DocScheduler |
+
+</div>

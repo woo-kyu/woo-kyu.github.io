@@ -1,4 +1,4 @@
 <figure class="project-diagram">
-  <iframe src="{{ '/assets/diagrams/' | append: include.name | append: '.html' | relative_url }}?embed=1&amp;theme=light" title="{{ include.title | escape }}" loading="lazy"></iframe>
+  <div class="diagram-scroll" tabindex="0" role="region" aria-label="{{ include.title | escape }}. 작은 화면에서 좌우로 이동."><img src="{{ '/assets/diagrams/' | append: include.name | append: '.svg' | relative_url }}" alt="{{ include.title | escape }}. 상세 항목은 이어지는 표에 기재." loading="lazy" /></div>
   <figcaption>{{ include.title }} <a href="{{ '/assets/diagrams/' | append: include.name | append: '.html' | relative_url }}">도표 확대</a></figcaption>
 </figure>

@@ -167,3 +167,15 @@ a { color:var(--accent-dark); text-decoration-thickness:1px; text-underline-offs
 .project-video { width:100%; height:auto; border:1px solid var(--line); border-radius:8px; }
 .layout--project .page__content table { font-size:.98rem; line-height:1.65; }
 @media print { .project-diagram iframe { min-height:280px; } .project-video { display:none; } }
+.layout--project .manual-table { max-width:100%; overflow-x:auto; margin:1.2rem 0; border:1px solid var(--line); border-radius:8px; }
+.layout--project .manual-table table { display:table; width:100%; margin:0; font-size:1rem; line-height:1.6; }
+.layout--project .manual-table th { background:#254a3a; color:#fff; border-color:var(--line); padding:.7rem .8rem; text-align:left; }
+.layout--project .manual-table td { padding:.7rem .8rem; border-color:var(--line); overflow-wrap:anywhere; }
+.layout--project .manual-table tbody tr:nth-child(even) { background:#18372b; }
+.layout--project .manual-table--wide table { min-width:640px; }
+.layout--project .manual-table--medium table { min-width:480px; }
+.layout--project .page__content h2,.layout--project .page__content h3 { scroll-margin-top:5rem; }
+.diagram-scroll { overflow-x:auto; max-width:100%; border:1px solid var(--line); border-radius:8px; background:#f8fbfa; }
+.diagram-scroll img { display:block; width:100%; min-width:740px; max-width:none; }
+.manual-table:focus-visible,.diagram-scroll:focus-visible { outline:2px solid var(--accent-dark); outline-offset:3px; }
+@media print { .manual-table,.diagram-scroll { overflow:visible !important; break-inside:avoid; } .layout--project .manual-table table { min-width:0; font-size:9pt; } .layout--project .manual-table th,.layout--project .manual-table td { background:#fff; color:#000; border-color:#777; } .diagram-scroll img { min-width:0; } }

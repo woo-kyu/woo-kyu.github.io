@@ -19,7 +19,11 @@ toc_label: "목차"
 related_posts: ["clustering", "data-processing-basic"]
 ---
 
+
 ## 개요
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 내용 |
 | --- | --- |
@@ -28,7 +32,12 @@ related_posts: ["clustering", "data-processing-basic"]
 | 기술 | Python, FastAPI, TypeScript, React |
 | 구조 | 수집·분석·작성·게시 모듈 분리 |
 
+</div>
+
 ## 처리 구성
+
+
+<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 순서 | 모듈 | 처리 |
 | --- | --- | --- |
@@ -39,7 +48,12 @@ related_posts: ["clustering", "data-processing-basic"]
 | 5 | 게시 모듈 | 텍스트·미디어·게시 처리 |
 | 6 | API·웹 | 기사·이슈·통계 조회 |
 
+</div>
+
 ## 검증 항목
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 기준 |
 | --- | --- |
@@ -50,3 +64,5 @@ related_posts: ["clustering", "data-processing-basic"]
 | 파이프라인 | 수집과 게시 경로 격리 |
 | 보관 검사 | 수집·군집·주장 병합·격리·게시 클라이언트 |
 | 자료 | 2026년 Ari 모듈·단위·통합 검사 코드 |
+
+</div>

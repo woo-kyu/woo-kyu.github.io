@@ -19,7 +19,11 @@ toc_label: "목차"
 related_posts: ["yolo", "end2end-learning-for-self-driving-cars", "image-processing-basic"]
 ---
 
+
 ## 개요
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 내용 |
 | --- | --- |
@@ -29,7 +33,12 @@ related_posts: ["yolo", "end2end-learning-for-self-driving-cars", "image-process
 | 팀 분담 | 차체 역학 해석·도면은 다른 팀원 담당. 조립은 공동 수행. |
 | 담당 기록 | 배선·전자 제어·센서 데이터·소프트웨어 참여 |
 
+</div>
+
 ## 시스템
+
+
+<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 계통 | 구성 | 기능 |
 | --- | --- | --- |
@@ -40,9 +49,14 @@ related_posts: ["yolo", "end2end-learning-for-self-driving-cars", "image-process
 | 객체 | YOLOv5 nano | 전방 객체 검출 |
 | 센서 | LiDAR·카메라·GPS·초음파 | 개별 수집·정형화 |
 
+</div>
+
 ## 결과
 
 최종 보고서 기준.
+
+
+<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 확인된 결과 | 남은 과제 |
 | --- | --- | --- |
@@ -54,13 +68,20 @@ related_posts: ["yolo", "end2end-learning-for-self-driving-cars", "image-process
 | 전방 객체 | 구간·시간 조건 기반 제동 | 주행 무관 객체 오탐 |
 | 센서 통합 | 개별 데이터 처리 | 전체 센서 퓨전 미완료 |
 
+</div>
+
 ## 문제 분석
+
+
+<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 문제 | 원인·관찰 | 대응 |
 | --- | --- | --- |
 | 자체 학습 품질 | 진동·조광·카메라 편차 | 사전학습 모델 사용 |
 | 차선 손실 | 다중 검출·오검출·조향 요동 | 조건부 조향 권한 해제. 근본 해결 미완료. |
 | 제동 복귀 | 피스톤 복귀 전 재주행 불가 | 복귀 구동 구조 추가 |
+
+</div>
 
 ## 자료
 

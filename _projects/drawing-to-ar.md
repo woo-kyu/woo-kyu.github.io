@@ -19,7 +19,11 @@ toc_label: "목차"
 related_posts: ["edge-detection", "filtering-correlation-convolution"]
 ---
 
+
 ## 개요
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 내용 |
 | --- | --- |
@@ -29,7 +33,12 @@ related_posts: ["edge-detection", "filtering-correlation-convolution"]
 | 출력 | 텍스처를 적용한 AR 객체 |
 | 구분 | 임의 형상 생성과 다른 모델 검색 방식 |
 
+</div>
+
 ## 처리 절차
+
+
+<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 순서 | 작업 | 도구 |
 | --- | --- | --- |
@@ -39,7 +48,12 @@ related_posts: ["edge-detection", "filtering-correlation-convolution"]
 | 4 | 텍스처 적용 | Blender 스크립트·UV 매핑 |
 | 5 | 서버 연결·AR 표시 | Spring Boot·Android |
 
+</div>
+
 ## 결과·제약
+
+
+<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 상태 |
 | --- | --- |
@@ -48,3 +62,5 @@ related_posts: ["edge-detection", "filtering-correlation-convolution"]
 | 왜곡 없는 텍스처 매핑 | 미완료 |
 | 평가 변수 | 모델 라이브러리 범위, 그림 방향, 외곽선 형태 |
 | 자료 | 장우규·신봉기, 「2D 그림에서 3D 객체 변환에 의한 AR 시스템 개발」, 2023년 |
+
+</div>
