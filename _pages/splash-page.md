@@ -1,4 +1,6 @@
 ---
+published: false
+sitemap: false
 title: "Splash Page"
 layout: splash
 permalink: /splash-page/

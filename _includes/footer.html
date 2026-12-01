@@ -1,25 +1,7 @@
-<div class="footer__brand">
-  <span class="footer__eyebrow">KYU NOTE</span>
-  <p>Notes on machine learning, systems, and building with curiosity.</p>
+<div class="footer__contact">
+  <span>Wookyu Jang</span>
+  <a href="https://www.linkedin.com/in/wookyu-jang-522660313/">LinkedIn</a>
+  <a href="mailto:wookyu93@gmail.com">wookyu93@gmail.com</a>
+  <a href="tel:+821059599909">+82 10 5959 9909</a>
 </div>
-<div class="page__footer-follow">
-  <ul class="social-icons">
-    {% if site.data.ui-text[site.locale].follow_label %}
-      <li><strong>{{ site.data.ui-text[site.locale].follow_label }}</strong></li>
-    {% endif %}
-
-    {% if site.footer.links %}
-      {% for link in site.footer.links %}
-        {% if link.label and link.url %}
-          <li><a href="{{ link.url }}" rel="nofollow noopener noreferrer"><i class="{{ link.icon | default: 'fas fa-link' }}" aria-hidden="true"></i> {{ link.label }}</a></li>
-        {% endif %}
-      {% endfor %}
-    {% endif %}
-
-    {% unless site.atom_feed.hide %}
-      <li><a href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ '/feed.xml' | relative_url }}{% endif %}"><i class="fas fa-fw fa-rss-square" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].feed_label | default: "Feed" }}</a></li>
-    {% endunless %}
-  </ul>
-</div>
-
-<div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}. Built as a personal learning archive.</div>
+<div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} Wookyu Jang</div>

@@ -1,4 +1,6 @@
 ---
+published: false
+sitemap: false
 layout: collection
 title: "Recipes"
 collection: recipes

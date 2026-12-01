@@ -27,6 +27,6 @@
     </h2>
     {% include page__meta.html type=include.type %}
     {% if post.excerpt %}<p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | strip_html | truncate: 160 }}</p>{% endif %}
-    <a class="archive__item-more" href="{{ post.url | relative_url }}" aria-label="Read {{ title | strip_html }}">Read article <span aria-hidden="true">↗</span></a>
+    <a class="archive__item-more" href="{{ post.url | relative_url }}" aria-label="{{ title | strip_html }} 읽기">읽기</a>
   </article>
 </div>

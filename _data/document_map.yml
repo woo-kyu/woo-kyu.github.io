@@ -2,7 +2,6 @@
   {
     "id": "foundations",
     "title": "기초",
-    "description": "수학과 코드로 데이터와 모델을 다루는 준비를 합니다.",
     "groups": [
       {
         "title": "수학",
@@ -45,7 +44,6 @@
   {
     "id": "data",
     "title": "데이터 사이언스",
-    "description": "데이터를 준비하고 분석하는 흐름을 살펴봅니다.",
     "groups": [
       {
         "title": "데이터 처리와 분석",
@@ -63,7 +61,6 @@
   {
     "id": "machine-learning",
     "title": "머신러닝",
-    "description": "학습의 기본 원리에서 지도·비지도 학습으로 이어집니다.",
     "groups": [
       {
         "title": "학습과 최적화",
@@ -119,7 +116,6 @@
   {
     "id": "deep-learning",
     "title": "딥러닝",
-    "description": "신경망의 기초, 손실 함수, 모델과 논문을 차례로 정리합니다.",
     "groups": [
       {
         "title": "신경망과 학습",
@@ -156,7 +152,6 @@
   {
     "id": "vision",
     "title": "영상 처리와 컴퓨터 비전",
-    "description": "이미지 표현과 필터링에서 비전 모델의 응용으로 이어집니다.",
     "groups": [
       {
         "title": "영상의 기초",
@@ -200,7 +195,6 @@
   {
     "id": "practice",
     "title": "실습과 도구",
-    "description": "학습 실험과 클라우드 데이터 준비를 연결합니다.",
     "groups": [
       {
         "title": "머신러닝 실험",
@@ -233,7 +227,6 @@
   {
     "id": "systems",
     "title": "시스템과 프로젝트",
-    "description": "운영체제 기초와 VDI 프로젝트를 살펴봅니다.",
     "groups": [
       {
         "title": "Linux 시스템",

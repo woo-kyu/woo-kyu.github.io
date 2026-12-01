@@ -2,8 +2,9 @@
 layout: null
 permalink: /search.json
 ---
+{% assign searchable_documents = site.posts | concat: site.projects %}
 [
-  {% for post in site.posts %}
+  {% for post in searchable_documents %}
   {
     "id": {{ post.url | jsonify }},
     "title": {{ post.title | jsonify }},

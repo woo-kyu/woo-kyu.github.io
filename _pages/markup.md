@@ -1,4 +1,6 @@
 ---
+published: false
+sitemap: false
 title: Markup
 layout: tag
 permalink: /tags/markup/

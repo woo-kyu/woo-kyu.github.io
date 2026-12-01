@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "FOBI 구성",
+    "quality_profile": "showcase"
+  },
+  "components": [
+    {
+      "id": "frames",
+      "type": "external",
+      "label": "보행 영상",
+      "sublabel": "RGB 프레임",
+      "pos": [
+        50,
+        140
+      ],
+      "size": [
+        190,
+        80
+      ]
+    },
+    {
+      "id": "net",
+      "type": "backend",
+      "label": "방향 분류",
+      "sublabel": "ResNet50",
+      "pos": [
+        400,
+        140
+      ],
+      "size": [
+        190,
+        80
+      ]
+    },
+    {
+      "id": "directions",
+      "type": "frontend",
+      "label": "방향 결과",
+      "sublabel": "좌 · 우 · 이동 · 정지",
+      "pos": [
+        750,
+        140
+      ],
+      "size": [
+        190,
+        80
+      ]
+    },
+    {
+      "id": "labels",
+      "type": "backend",
+      "label": "데이터 도구",
+      "sublabel": "라벨링 · 증강 · 분할",
+      "pos": [
+        50,
+        370
+      ],
+      "size": [
+        190,
+        80
+      ]
+    },
+    {
+      "id": "weights",
+      "type": "database",
+      "label": "학습 가중치",
+      "sublabel": "검증 집합 기준 선택",
+      "pos": [
+        400,
+        370
+      ],
+      "size": [
+        190,
+        80
+      ]
+    },
+    {
+      "id": "feedback",
+      "type": "external",
+      "label": "피드백 장치",
+      "sublabel": "장치 통합은 설계 범위",
+      "pos": [
+        750,
+        370
+      ],
+      "size": [
+        190,
+        80
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "labels-to-frames",
+      "from": "labels",
+      "to": "frames",
+      "label": "학습 데이터"
+    },
+    {
+      "id": "frames-to-net",
+      "from": "frames",
+      "to": "net",
+      "label": "224×224"
+    },
+    {
+      "id": "weights-to-net",
+      "from": "weights",
+      "to": "net",
+      "label": "가중치 로드"
+    },
+    {
+      "id": "net-to-directions",
+      "from": "net",
+      "to": "directions",
+      "label": "분류"
+    },
+    {
+      "id": "directions-to-feedback",
+      "from": "directions",
+      "to": "feedback",
+      "label": "출력 연계 설계",
+      "labelDy": 85
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "코드 확인",
+      "items": [
+        "데이터 도구 · 모델 학습 · 영상 추론"
+      ]
+    },
+    {
+      "dot": "slate",
+      "title": "설계 범위",
+      "items": [
+        "LiDAR 결합 · 진동 · 힘 피드백"
+      ]
+    }
+  ]
+}

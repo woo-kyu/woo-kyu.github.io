@@ -1,10 +1,6 @@
 ---
-title: Portfolio
-layout: collection
+layout: null
 permalink: /portfolio/
-collection: portfolio
-entries_layout: grid
-classes: wide
+redirect_to: /projects/
+sitemap: false
 ---
-
-Sample document listing for the collection `_portfolio`.

@@ -1,4 +1,6 @@
 ---
+published: false
+sitemap: false
 title: Edge Case (grid view)
 layout: category
 permalink: /categories/edge-case-grid/

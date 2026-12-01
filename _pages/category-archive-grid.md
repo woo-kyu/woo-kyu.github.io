@@ -1,5 +1,5 @@
 ---
-title: "Posts by Category (grid view)"
+title: "카테고리"
 layout: categories
 permalink: /categories-grid/
 entries_layout: grid

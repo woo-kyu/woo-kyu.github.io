@@ -1,0 +1,4 @@
+<figure class="project-diagram">
+  <iframe src="{{ '/assets/diagrams/' | append: include.name | append: '.html' | relative_url }}?embed=1&amp;theme=light" title="{{ include.title | escape }}" loading="lazy"></iframe>
+  <figcaption>{{ include.title }} <a href="{{ '/assets/diagrams/' | append: include.name | append: '.html' | relative_url }}">도표 확대</a></figcaption>
+</figure>

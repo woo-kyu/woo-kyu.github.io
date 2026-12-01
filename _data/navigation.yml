@@ -1,23 +1,24 @@
 main:
   - title: "문서 지도"
     url: /
-  - title: "Category"
-    url: /categories/
-  - title: "Tag"
-    url: /tags-grid/
-  - title: "Search"
+  - title: "프로젝트"
+    url: /projects/
+  - title: "논문 리뷰"
+    url: /reviews/
+  - title: "검색"
     url: /search/
-  - title: "Instagram"
-    url: https://www.instagram.com/wo_okyu/
+  - title: "LinkedIn"
+    url: https://www.linkedin.com/in/wookyu-jang-522660313/
 
 docs:
-  - title: "Outline"
+  - title: "목록"
     children:
-      - title: "Category"
+      - title: "문서 지도"
+        url: /
+      - title: "프로젝트"
+        url: /projects/
+      - title: "카테고리"
         url: /categories/
-      - title: "Tag"
-        url: /tags/
-
 counts:
   - title: "Category"
     use: true

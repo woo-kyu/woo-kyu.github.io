@@ -1,0 +1,6 @@
+<article class="project-card">
+  <p class="project-card__meta">{{ project.year }} / {{ project.topic }}</p>
+  <h3><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>
+  <p>{{ project.summary | escape }}</p>
+  <p class="project-card__tech">{{ project.stack | join: ', ' }}</p>
+</article>

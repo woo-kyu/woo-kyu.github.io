@@ -1,35 +1,9 @@
 ---
 layout: archive
-title: "Sitemap"
+title: "사이트맵"
 permalink: /sitemap/
 author_profile: false
 ---
-
-A list of all the posts and pages found on the site. For you robots out there is an [XML version]({{ '/sitemap.xml' | relative_url }}) available for digesting as well.
-
-<h2>Pages</h2>
-{% for post in site.pages %}
-  {% include archive-single.html %}
-{% endfor %}
-
-<h2>Posts</h2>
-{% for post in site.posts %}
-  {% include archive-single.html %}
-{% endfor %}
-
-{% capture written_label %}'None'{% endcapture %}
-
-{% for collection in site.collections %}
-{% unless collection.output == false or collection.label == "posts" %}
-  {% capture label %}{{ collection.label }}{% endcapture %}
-  {% if label != written_label %}
-  <h2>{{ label }}</h2>
-  {% capture written_label %}{{ label }}{% endcapture %}
-  {% endif %}
-{% endunless %}
-{% for post in collection.docs %}
-  {% unless collection.output == false or collection.label == "posts" %}
-  {% include archive-single.html %}
-  {% endunless %}
-{% endfor %}
-{% endfor %}
+<ul><li><a href="{{ '/' | relative_url }}">문서 지도</a></li><li><a href="{{ '/projects/' | relative_url }}">프로젝트</a></li><li><a href="{{ '/reviews/' | relative_url }}">논문 리뷰</a></li><li><a href="{{ '/categories/' | relative_url }}">카테고리</a></li><li><a href="{{ '/tags-grid/' | relative_url }}">태그</a></li><li><a href="{{ '/search/' | relative_url }}">검색</a></li></ul>
+<h2>프로젝트</h2><ul>{% for project in site.projects %}<li><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></li>{% endfor %}</ul>
+<h2>문서</h2><ul>{% for post in site.posts %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endfor %}</ul>

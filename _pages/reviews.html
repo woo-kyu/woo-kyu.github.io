@@ -1,0 +1,7 @@
+---
+layout: archive
+title: "논문 리뷰"
+permalink: /reviews/
+author_profile: false
+---
+<ul class="review-list">{% for post in site.posts %}{% if post.title contains 'Paper Review' %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endif %}{% endfor %}</ul>

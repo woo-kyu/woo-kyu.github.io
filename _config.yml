@@ -16,12 +16,12 @@ remote_theme           : "mmistakes/minimal-mistakes" #enabled for v.4.27.1 with
 minimal_mistakes_skin    : "air" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 
 # Site Settings
-locale                   : "en-US"
+locale                   : "ko-KR"
 title                    : "KYU Note"
 title_separator          :  "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "woo-kyu"
-description              : "for Workbook"
+description              : "포트폴리오 및 개인 리뷰 블로그"
 url                      : "https://woo-kyu.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -107,13 +107,13 @@ analytics:
 author:
   name             : "woo-kyu Jang"
   avatar           : "/assets/images/IMG_4221.jpeg"
-  bio              : "Dept. of Computer and Artificial Intelligence Engineering"
+  bio              : "포트폴리오 및 개인 리뷰 블로그"
   location         : "Republic of Korea, Busan"
   email            : # "wookyu93@gmail.com"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      url: "wookyu93@gmail.com"
+      url: "mailto:wookyu93@gmail.com"
     - label: "Website"
       icon: "fas fa-fw fa-link"
       # url: "https://your-website.com"
@@ -126,16 +126,19 @@ author:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       # url: "https://github.com/"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://www.instagram.com/wo_okyu/"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/wookyu-jang-522660313/"
+    - label: "Contact"
+      icon: "fas fa-fw fa-phone"
+      url: "tel:+821059599909"
 
 # Site Footer
 footer:
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      url: "wookyu93@gmail.com"
+      url: "mailto:wookyu93@gmail.com"
     - label: "Website"
       icon: "fas fa-fw fa-link"
       # url: "https://your-website.com"
@@ -148,9 +151,12 @@ footer:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       # url: "https://github.com/"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://www.instagram.com/wo_okyu/"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/wookyu-jang-522660313/"
+    - label: "Contact"
+      icon: "fas fa-fw fa-phone"
+      url: "tel:+821059599909"
 
 
 # Reading Files
@@ -323,3 +329,8 @@ defaults:
 
 
 
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
