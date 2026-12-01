@@ -186,7 +186,7 @@ a { color:var(--accent-dark); text-decoration-thickness:1px; text-underline-offs
 @media print { .page__content :not(pre) > code { color:#111; background:#eee; border-color:#bbb; } }
 /* Technical portfolio: visual evidence and short descriptions */
 .project-card__cover { display:block; margin:-1.25rem -1.25rem 1rem; border-radius:9px 9px 0 0; overflow:hidden; background:#ecf3ef; }
-.project-card__cover img { display:block; width:100%; height:155px; object-fit:cover; object-position:top; }
+.project-card__cover img { display:block; width:100%; height:155px; object-fit:cover; object-position:center; }
 .case-nav { display:flex; flex-wrap:wrap; gap:.6rem 1.1rem; padding:1rem 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); margin:1.5rem 0 2rem; font-size:.95rem; }
 .case-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:1rem; margin:1.5rem 0 2rem; }
 .case-facts > div { border:1px solid var(--line); border-radius:8px; padding:1rem; }
