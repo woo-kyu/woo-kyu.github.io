@@ -1,15 +1,14 @@
-# main links
 main:
+  - title: "문서 지도"
+    url: /
   - title: "Category"
     url: /categories/
   - title: "Tag"
     url: /tags-grid/
-  - title: "Home"
-    url: https://woo-kyu.github.io
-  - title: "Personal_space"
-    url: https://www.instagram.com/wo_okyu/
   - title: "Search"
     url: /search/
+  - title: "Instagram"
+    url: https://www.instagram.com/wo_okyu/
 
 docs:
   - title: "Outline"
@@ -19,16 +18,8 @@ docs:
       - title: "Tag"
         url: /tags/
 
-  - title: "Interest"
-    children:
-      - title: "Machine Learning"
-        url: /m.l/machine-learning-101/
-      - title: "Computer Vision"
-        url: /tags/
-
 counts:
   - title: "Category"
     use: true
-
   - title: "Tag"
     use: false

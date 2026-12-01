@@ -1,0 +1,263 @@
+[
+  {
+    "id": "foundations",
+    "title": "기초",
+    "description": "수학과 코드로 데이터와 모델을 다루는 준비를 합니다.",
+    "groups": [
+      {
+        "title": "수학",
+        "posts": [
+          "Derivative",
+          "partial-derivative",
+          "ordinary-least-sqares-normal-equations"
+        ]
+      },
+      {
+        "title": "Python과 배열",
+        "posts": [
+          "python-functions-map",
+          "numpy-basic",
+          "numpy-dimension",
+          "numpy-element-wise",
+          "numpy-mathematic",
+          "numpy-combine",
+          "python-linear-combination",
+          "pandas-nasic",
+          "Matplotlib",
+          "torch-basic",
+          "python-relu",
+          "python-softmax"
+        ]
+      },
+      {
+        "title": "알고리즘",
+        "posts": [
+          "bk-no1000"
+        ]
+      }
+    ],
+    "guides": [
+      "mathematics-guidemap",
+      "python-guidemap",
+      "algorithm-guidemap"
+    ]
+  },
+  {
+    "id": "data",
+    "title": "데이터 사이언스",
+    "description": "데이터를 준비하고 분석하는 흐름을 살펴봅니다.",
+    "groups": [
+      {
+        "title": "데이터 처리와 분석",
+        "posts": [
+          "data-for-machine-learning",
+          "data-processing-basic",
+          "coco-sequence-data-analysis"
+        ]
+      }
+    ],
+    "guides": [
+      "data-science-guidemap"
+    ]
+  },
+  {
+    "id": "machine-learning",
+    "title": "머신러닝",
+    "description": "학습의 기본 원리에서 지도·비지도 학습으로 이어집니다.",
+    "groups": [
+      {
+        "title": "학습과 최적화",
+        "posts": [
+          "machine-learning-101",
+          "regression",
+          "bias-and-variance-trade-off",
+          "over-and-under-fitting",
+          "weight-regularization",
+          "gradient-descent",
+          "optima",
+          "learning-rate",
+          "learning-rate-scheduler"
+        ]
+      },
+      {
+        "title": "지도 학습",
+        "posts": [
+          "logistic-softmax",
+          "svm-support-vector-machine",
+          "dicision-tree",
+          "lda-linear-discriminant-analysis",
+          "ensemble",
+          "bagging",
+          "boosting"
+        ]
+      },
+      {
+        "title": "차원 축소",
+        "posts": [
+          "dimension-reduction",
+          "svd-singular-value-decomposition",
+          "pca-principal-component-analysis",
+          "t-sne",
+          "umap-uniform-manifold-approximation-and-projection"
+        ]
+      },
+      {
+        "title": "군집화",
+        "posts": [
+          "clustering",
+          "k-means",
+          "hierarchical-clustering",
+          "density-based-spatial-clustering-of-applications-with-noise",
+          "mean-shift",
+          "gaussian-mixture-model",
+          "unsupervised-lda"
+        ]
+      }
+    ],
+    "guides": []
+  },
+  {
+    "id": "deep-learning",
+    "title": "딥러닝",
+    "description": "신경망의 기초, 손실 함수, 모델과 논문을 차례로 정리합니다.",
+    "groups": [
+      {
+        "title": "신경망과 학습",
+        "posts": [
+          "deep-learning-101",
+          "activation-function",
+          "cost-function",
+          "loss-function"
+        ]
+      },
+      {
+        "title": "손실 함수",
+        "posts": [
+          "regression-loss-function",
+          "classification-loss-function",
+          "sequence-loss-function",
+          "generative-loss-function",
+          "advanced-loss-function"
+        ]
+      },
+      {
+        "title": "모델과 논문",
+        "posts": [
+          "resnet",
+          "yolo",
+          "end2end-learning-for-self-driving-cars"
+        ]
+      }
+    ],
+    "guides": [
+      "deep-learning-guidemap"
+    ]
+  },
+  {
+    "id": "vision",
+    "title": "영상 처리와 컴퓨터 비전",
+    "description": "이미지 표현과 필터링에서 비전 모델의 응용으로 이어집니다.",
+    "groups": [
+      {
+        "title": "영상의 기초",
+        "posts": [
+          "image-processing-basic",
+          "digital-image",
+          "pixel-histogram",
+          "histogram",
+          "threshold-interpolation"
+        ]
+      },
+      {
+        "title": "필터와 변환",
+        "posts": [
+          "filter-and-transformation",
+          "spatial-filtering",
+          "filtering-mechanics",
+          "filtering-correlation-convolution",
+          "filtering-smoooooothing",
+          "filtering-sharpening",
+          "fourier-transform",
+          "frequency-filter",
+          "edge-detection",
+          "restoration-color",
+          "hit-or-miss-transform"
+        ]
+      },
+      {
+        "title": "컴퓨터 비전 응용",
+        "posts": [
+          "yolo-v8-basic",
+          "end2end-cnn"
+        ]
+      }
+    ],
+    "guides": [
+      "image-processing-guidemap",
+      "computer-vision-guidemap"
+    ]
+  },
+  {
+    "id": "practice",
+    "title": "실습과 도구",
+    "description": "학습 실험과 클라우드 데이터 준비를 연결합니다.",
+    "groups": [
+      {
+        "title": "머신러닝 실험",
+        "posts": [
+          "dradient-descent-exp",
+          "stochastic-gradient-descent",
+          "keras-dense",
+          "keras-conv2d",
+          "pooling",
+          "maxpooling2d",
+          "keras-flatten"
+        ]
+      },
+      {
+        "title": "AWS 데이터 준비",
+        "posts": [
+          "s3-create-bucket",
+          "s3-file-management",
+          "sagemaker-labeling-workforces",
+          "sagemaker-ground-truth-create-job",
+          "sagemaker-labeling-workspace"
+        ]
+      }
+    ],
+    "guides": [
+      "ml-experiment-guidemap",
+      "aws-guidemap"
+    ]
+  },
+  {
+    "id": "systems",
+    "title": "시스템과 프로젝트",
+    "description": "운영체제 기초와 VDI 프로젝트를 살펴봅니다.",
+    "groups": [
+      {
+        "title": "Linux 시스템",
+        "posts": [
+          "linux-system",
+          "linux-file-system",
+          "linux-buffered-io",
+          "linux-process-management",
+          "linux-threading",
+          "linux-users"
+        ]
+      },
+      {
+        "title": "VDI 프로젝트",
+        "posts": [
+          "vdi-logical-theory-kr",
+          "vdi-logical-theory"
+        ]
+      }
+    ],
+    "guides": [
+      "linux-system-guidemap",
+      "vdi-project-guidemap",
+      "study-guidemap"
+    ]
+  }
+]

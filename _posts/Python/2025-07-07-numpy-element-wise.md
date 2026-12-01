@@ -1,4 +1,3 @@
-
 ---
 layout: single
 title: Numpy - Element Wise Operations

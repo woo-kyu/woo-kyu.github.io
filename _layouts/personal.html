@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 | default: 'en' }}" class="no-js">
+<html lang="ko" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
@@ -7,30 +7,52 @@
   <body class="layout--personal">
     {% include_cached skip-links.html %}
     {% include_cached masthead.html %}
-    <main class="home">
-      <section class="home__hero">
-        <p class="home__eyebrow">WOOKYU JANG · ENGINEERING NOTES</p>
-        <h1>Ideas, systems,<br>and the work behind them.</h1>
-        <p class="home__intro">A personal archive for studying machine learning, computer vision, software, and the small experiments that connect them.</p>
+    <main id="main" class="home document-map">
+      <section class="map-hero">
+        <p class="home__eyebrow">KYU NOTE · DOCUMENT MAP</p>
+        <h1>생각을 잇는<br>공부의 지도.</h1>
+        <p class="home__intro">기초 개념부터 모델, 실습과 시스템까지. 주제별로 정리한 문서를 필요한 순서대로 살펴보세요.</p>
         <div class="home__actions">
-          <a class="btn btn--primary" href="{{ '/categories/' | relative_url }}">Explore notes <span>→</span></a>
-          <a class="home__text-link" href="#topics">Browse by topic</a>
+          <a class="btn btn--primary" href="#foundations">기초부터 시작하기</a>
+          <a class="home__text-link" href="{{ '/categories/' | relative_url }}">카테고리로 둘러보기</a>
         </div>
       </section>
 
-      <section id="topics" class="home__section">
-        <div class="section-heading"><p>01 / TOPICS</p><h2>Start where your curiosity is.</h2></div>
-        <div class="topic-grid">
-          <a href="{{ '/machine-learning/machine-learning-101/' | relative_url }}" class="topic-card"><span>01</span><h3>Machine<br>Learning</h3><p>Models, optimization, and fundamentals.</p><b>Explore ↗</b></a>
-          <a href="{{ '/computer-vision/computer-vision-guidemap/' | relative_url }}" class="topic-card"><span>02</span><h3>Computer<br>Vision</h3><p>Seeing, understanding, and image systems.</p><b>Explore ↗</b></a>
-          <a href="{{ '/deep-learning/deep-learning-guidemap/' | relative_url }}" class="topic-card"><span>03</span><h3>Deep<br>Learning</h3><p>Neural networks from first principles.</p><b>Explore ↗</b></a>
-          <a href="{{ '/categories/' | relative_url }}" class="topic-card topic-card--accent"><span>04</span><h3>More<br>notes</h3><p>Algorithms, AWS, Python, data, and more.</p><b>View all ↗</b></a>
-        </div>
-      </section>
+      <nav class="map-nav" aria-label="문서 지도 주제">
+        <span>주제 바로가기</span>
+        {% for section in site.data.document_map %}<a href="#{{ section.id }}">{{ section.title }}</a>{% endfor %}
+        <a href="#more-notes">더 많은 문서</a>
+      </nav>
 
-      <section class="home__section home__about">
-        <div class="section-heading"><p>02 / ABOUT</p><h2>Learning in public,<br>one useful note at a time.</h2></div>
-        <div><p>I'm Wookyu, an engineer interested in autonomous driving, computer vision, machine learning, and the practical details that make ideas work.</p><a class="home__text-link" href="https://www.instagram.com/wo_okyu/" target="_blank" rel="noopener">Say hello on Instagram ↗</a></div>
+      {% capture mapped_slugs %}|{% for section in site.data.document_map %}{% for group in section.groups %}{% for slug in group.posts %}{{ slug }}|{% endfor %}{% endfor %}{% for slug in section.guides %}{{ slug }}|{% endfor %}{% endfor %}{% endcapture %}
+      {% for section in site.data.document_map %}
+      <section id="{{ section.id }}" class="map-section">
+        <div class="map-section__heading">
+          <div><p class="home__eyebrow">STUDY PATH</p><h2>{{ section.title }}</h2></div>
+          <p>{{ section.description }}</p>
+        </div>
+        <div class="map-groups">
+          {% for group in section.groups %}
+          <div class="map-group">
+            <h3>{{ group.title }}</h3>
+            <ol>
+              {% for slug in group.posts %}
+                {% assign post = site.posts | where: 'slug', slug | first %}
+                {% if post %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endif %}
+              {% endfor %}
+            </ol>
+          </div>
+          {% endfor %}
+        </div>
+        {% if section.guides.size > 0 %}
+        <div class="map-guides"><span>기존 가이드</span>{% for slug in section.guides %}{% assign post = site.posts | where: 'slug', slug | first %}{% if post %}<a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% endif %}{% endfor %}</div>
+        {% endif %}
+      </section>
+      {% endfor %}
+      <section id="more-notes" class="map-section map-more">
+        <div class="map-section__heading"><div><p class="home__eyebrow">MORE / EXPLORE</p><h2>더 많은 문서</h2></div><p>새로 추가된 글과 전체 아카이브를 살펴보세요.</p></div>
+        <ul>{% for post in site.posts %}{% capture slug_marker %}|{{ post.slug }}|{% endcapture %}{% unless mapped_slugs contains slug_marker %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endunless %}{% endfor %}</ul>
+        <a class="home__text-link" href="{{ '/categories/' | relative_url }}">전체 카테고리</a> <a class="home__text-link" href="{{ '/tags-grid/' | relative_url }}">태그로 찾기</a>
       </section>
     </main>
     <div id="footer" class="page__footer"><footer>{% include_cached footer.html %}</footer></div>
