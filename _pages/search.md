@@ -10,4 +10,4 @@ author_profile: false
 <input type="search" id="note-search" placeholder="예: 경사 하강, numpy, Linux" autocomplete="off" data-index="{{ '/search.json' | relative_url }}" />
 <p id="search-status" role="status">검색 목록을 불러오는 중입니다.</p>
 <ul id="search-results"></ul>
-<script src="{{ '/assets/js/document-search.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/document-search.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

@@ -9,4 +9,4 @@ author_profile: false
 {% endif %}
 <p><a href="{{ '/projects/' | relative_url }}">프로젝트 목록</a> / <a href="{{ '/' | relative_url }}">문서 지도</a></p>
 
-<script src="{{ "/assets/js/portfolio.js" | relative_url }}" defer></script>
+<script src="{{ "/assets/js/portfolio.js" | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
