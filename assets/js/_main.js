@@ -53,13 +53,7 @@ $(function() {
     }, 400);
   });
 
-  // Smooth scrolling
-  var scroll = new SmoothScroll('a[href*="#"]', {
-    offset: 20,
-    speed: 400,
-    speedAsDuration: true,
-    durationMax: 500
-  });
+  // Anchor scrolling uses native CSS scroll behavior and scroll margins.
 
   // Gumshoe scroll spy init
   if($("nav.toc").length > 0) {

@@ -27,7 +27,7 @@ PC에 설치된 프로그램으로 파일을 읽고 문서를 작성하는 데�
 
 ## 작업 시연
 
-<video id="luvo-workflow" controls preload="metadata" playsinline poster="{{ '/assets/images/projects/anexton/luvo-ai-work.webp' | relative_url }}" class="project-video" aria-label="Luvo 문서 작성 시연. 무음. 약 59초.">
+<video id="luvo-workflow" width="1920" height="1080" controls preload="metadata" playsinline poster="{{ '/assets/images/projects/anexton/luvo-ai-work.webp' | relative_url }}" class="project-video" aria-label="Luvo 문서 작성 시연. 무음. 약 59초.">
   <source src="{{ '/assets/videos/luvo-workflow-demo.mp4' | relative_url }}" type="video/mp4">
   <a href="{{ '/assets/videos/luvo-workflow-demo.mp4' | relative_url }}">영상 파일</a>
 </video>

@@ -235,3 +235,5 @@ a { color:var(--accent-dark); text-decoration-thickness:1px; text-underline-offs
 .page__content h2,.page__content h3,.page__content h4 { word-break:keep-all; overflow-wrap:break-word; }
 @media(max-width:650px) { .validation-stats { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media print { .validation-stats__issue strong { color:#000; } }
+
+.page__content h2[id],.page__content h3[id],.page__content h4[id] { scroll-margin-top:5rem; }

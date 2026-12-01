@@ -1,4 +1,6 @@
+{% assign diagram_path = "/assets/diagrams/" | append: include.name | append: ".svg" %}
+{% assign dimensions = site.data.portfolio_images[diagram_path] %}
 <figure class="project-diagram">
-  <div class="diagram-scroll" tabindex="0" role="region" aria-label="{{ include.title | escape }}. 작은 화면에서 좌우로 이동."><img src="{{ '/assets/diagrams/' | append: include.name | append: '.svg' | relative_url }}" alt="{{ include.title | escape }}. " loading="lazy" /></div>
-  <figcaption>{{ include.title }} <a href="{{ '/assets/diagrams/' | append: include.name | append: '.html' | relative_url }}">도표 확대</a></figcaption>
+  <div class="diagram-scroll" tabindex="0" role="region" aria-label="{{ include.title | escape }}. 작은 화면에서 좌우로 이동."><img src="{{ diagram_path | relative_url }}" alt="{{ include.title | escape }}" width="{{ dimensions.width }}" height="{{ dimensions.height }}" loading="lazy" /></div>
+  <figcaption>{{ include.title }} <a href="{{ diagram_path | relative_url }}">도표 확대</a></figcaption>
 </figure>

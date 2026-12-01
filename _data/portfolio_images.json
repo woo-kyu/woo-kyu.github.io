@@ -98,5 +98,17 @@
   "/assets/images/projects/fobi-scene.webp": {
     "width": 1920,
     "height": 1080
+  },
+  "/assets/diagrams/anexton-luvo.svg": {
+    "width": 1080,
+    "height": 300
+  },
+  "/assets/diagrams/anexton-one.svg": {
+    "width": 1080,
+    "height": 300
+  },
+  "/assets/diagrams/fobi.svg": {
+    "width": 990,
+    "height": 445
   }
 }

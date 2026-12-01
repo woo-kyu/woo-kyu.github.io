@@ -39,7 +39,8 @@
       if (!video) return;
       video.currentTime = Number(button.dataset.videoChapter);
       video.play().catch(() => {});
-      video.focus();
+      video.focus({ preventScroll: true });
+      video.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     });
   });
 })();
