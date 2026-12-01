@@ -42,10 +42,12 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 
 ## 소개 영상
 
-<video controls preload="metadata" playsinline poster="{{ '/assets/images/projects/fobi-video-poster.jpg' | relative_url }}" class="project-video" aria-label="FOBI 설계 개념 소개 영상. 영어. 1분 53초.">
+<video id="fobi-introduction" controls preload="metadata" playsinline poster="{{ '/assets/images/projects/fobi-video-poster.jpg' | relative_url }}" class="project-video" aria-label="FOBI 설계 개념 소개 영상. 영어. 1분 53초.">
   <source src="{{ '/assets/videos/fobi-introduction-en.mp4' | relative_url }}" type="video/mp4">
   <a href="{{ '/assets/videos/fobi-introduction-en.mp4' | relative_url }}">영상 파일</a>
 </video>
+<div class="video-chapters" aria-label="FOBI 소개 장면"><button type="button" data-video-target="fobi-introduction" data-video-chapter="12">0:12 장치 개요</button><button type="button" data-video-target="fobi-introduction" data-video-chapter="70">1:10 피드백</button><button type="button" data-video-target="fobi-introduction" data-video-chapter="90">1:30 인지 대상</button></div>
+
 
 
 <div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
@@ -58,6 +60,15 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | 정보 전달 | 손가락별 진동, 손목 힘 피드백, 음성 설명 |
 
 </div>
+
+## 장치가 전달하는 정보
+
+<div class="demo-frames">
+{% include portfolio-figure.html image="/assets/images/projects/fobi-feedback.webp" title="진동·손목 피드백·음성을 조합하는 전달 방식." kind="소개 영상의 설계 개념" %}
+{% include portfolio-figure.html image="/assets/images/projects/fobi-scene.webp" title="장애물·지형·신호등 등 인지 대상의 구분." kind="소개 영상의 설계 개념" %}
+</div>
+
+그림은 제안한 사용 방식이다. 실제 제작 장치나 보행 시험 결과를 나타내지 않는다.
 
 ## 구성도
 
@@ -124,73 +135,41 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 
 </div>
 
-### 라벨 전달 규칙
+## 영상 분류 실험
 
-<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="라벨 전달 규칙">
+`ResNet50` 기반 영상 분류 실험이다. 오른쪽·왼쪽·이동·정지의 네 결과를 다룬다. 모델 설정값과 성능 측정값은 구분한다.
 
-| 단계 | 파일명 예시 | 라벨 판독 |
+<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="영상 분류 실험 범위">
+
+| 구분 | 내용 | 확인 범위 |
 | --- | --- | --- |
-| 라벨링 결과 | `frame_RIGHT.jpg` | 마지막 항목 |
-| 증강 결과 | `frame_original_RIGHT_0.jpg` | 뒤에서 두 번째 항목 |
-| 반전·교환 켬 | `frame_flip_LEFT_0.jpg` | LEFT로 변경 |
-| 반전·교환 끔 | `frame_flip_RIGHT_0.jpg` | RIGHT 유지. 의미 검토 필요. |
+| 입력 | 보행 영상의 프레임 | 데이터 제작·추론 도구 |
+| 출력 | RIGHT / LEFT / GO / STOP | 방향별 분류 결과 표시 |
+| 학습 | PyTorch 기반 영상 분류 | 학습 코드와 모델 저장 |
+| 확인 화면 | 프레임 이동, 일시정지, 분류 점수 | 영상 단위 결과 점검 |
+| 미확인 | 실제 보행 안전성과 통합 장치 성능 | 별도 실험 필요 |
 
 </div>
 
-## 모델 설정
+## 데이터와 결과를 확인할 기준
 
-`e2e_cnn.py`의 설정값이다. 성능 측정값이 아니다.
+<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="데이터와 결과 확인 기준">
 
-
-<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
-
-| 항목 | 값 |
+| 확인 항목 | 필요한 이유 |
 | --- | --- |
-| 기반 모델 | ImageNet 사전학습 ResNet50 |
-| 입력 | RGB, 224×224 |
-| 정규화 평균 | 0.485 / 0.456 / 0.406 |
-| 정규화 표준편차 | 0.229 / 0.224 / 0.225 |
-| 분류기 | Dropout 0.5 + Linear 4출력 |
-| 클래스 순서 | RIGHT=0 / LEFT=1 / GO=2 / STOP=3 |
-| 손실 | CrossEntropyLoss |
-| 최적화 | AdamW |
-| 학습률·weight decay | 0.001 / 0.0001 |
-| 배치·epoch | 32 / 10 |
-| 학습 대상 | 전체 모델 파라미터 |
-| 저장 기준 | 검증 정확도 최고 시점 |
+| 변환 후 라벨 | 영상 반전 뒤 좌우 의미가 맞는지 확인 |
+| 촬영 구간 분리 | 비슷한 인접 프레임이 학습·평가에 함께 들어가지 않도록 확인 |
+| 원본과 증강본 | 같은 원본의 복사본이 평가에 섞이지 않도록 확인 |
+| 학습과 추론 조건 | 같은 기준으로 입력과 결과를 해석하는지 확인 |
+| STOP 결과 | 정지해야 할 장면을 놓치는 오류 별도 확인 |
 
 </div>
 
-## 데이터·모델 검토
+이 표는 검토 항목이다. 재학습이나 실제 보행 시험의 통과 결과가 아니다. 세부 구현과 학습 설정은 공개하지 않는다.
 
+## 자세 정보 시각화
 
-<div class="manual-table manual-table--wide" markdown="1" tabindex="0" role="region" aria-label="자료 표">
-
-| 식별 | 발견 사항 | 영향 | 검증·개선 항목 |
-| --- | --- | --- | --- |
-| D-01 | 원본은 끝에 라벨. 증강본은 라벨 뒤에 번호 추가. | 학습 입력은 증강본 규칙에 의존 | 단계별 파일명 스키마 검사 |
-| D-02 | 반전 시 RIGHT·LEFT 교환 옵션 구현 | 옵션을 끄면 라벨 의미 불일치 가능 | 변환·옵션별 라벨 회귀 검사 |
-| D-03 | 프레임 무작위 분할 | 인접 프레임의 평가 집합 유입 | 촬영 시퀀스별 분리 |
-| D-04 | 증강본 계보 추적 없음 | 원본·복사본의 집합 혼입 가능 | 분할 후 학습 집합만 증강 |
-| M-01 | 학습 코드와 추론 예제의 헤드·체크포인트가 다름 | 가중치 직접 교환 시 구조 불일치 가능 | 모델 구조·전처리·클래스 순서 동시 저장 |
-| T-01 | 라벨 사전의 메모리 보관 | 재시작 시 작업 상태 유실 | 결과 파일 기반 복원 |
-
-</div>
-
-위 표는 코드 검토 결과다. 원본 수정·재학습 결과가 아니다.
-
-## IMU 처리
-
-
-<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="자료 표">
-
-| 코드 처리 | 의미 | 사용 범위 |
-| --- | --- | --- |
-| 쿼터니언 누적 | 방향 벡터 회전 | 방향 변화 시각화 |
-| 가속도 크기를 이동량으로 사용 | 시간·속도 적분 없음 | 실제 이동 거리로 해석 불가 |
-| JSON 필드 표 표시 | 센서값·누락 항목 확인 | 입력 데이터 점검 |
-
-</div>
+IMU 입력으로 방향 변화를 확인하는 도구를 만들었다. 영상과 다른 센서의 정보를 함께 살펴보기 위한 구성이다. 화면의 움직임을 실제 이동 거리나 위치 정확도로 해석하지 않는다.
 
 ## 검증 상태
 
@@ -216,10 +195,10 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | 자료 | 확인 범위 |
 | --- | --- |
 | 2024년 FOBI 기술 제안서 | 요구사항·센서·피드백 설계 |
-| `image_labeling.py` / `image_augmentation.py` / `image_split.py` | 데이터 제작 |
-| `e2e_cnn.py` / `test.py` | 학습·추론 |
-| `imu_analysis.py` / `json_viewer.py` | IMU 처리 |
-| `FOBI_ENG(L).mp4` | 설계 개념 소개 |
+| 데이터 제작 도구 | 라벨링·증강·분할 |
+| 영상 분류 실험 자료 | 학습·추론 구성 |
+| 센서 시각화 도구 | 자세 정보 확인 |
+| 영어 소개 영상 | 설계 개념 소개 |
 
 </div>
 
