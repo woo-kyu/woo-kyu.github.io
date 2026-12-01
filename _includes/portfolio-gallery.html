@@ -1,0 +1,8 @@
+{% assign pictures = site.data.portfolio_visuals[include.name] %}
+<div class="visual-gallery" data-visual-gallery>
+  <div class="visual-gallery__tabs" aria-label="{{ include.title | escape }}">{% for picture in pictures %}<button type="button" data-gallery-tab>{{ picture.title }}</button>{% endfor %}</div>
+  {% for picture in pictures %}{% assign dimensions = site.data.portfolio_images[picture.image] %}<figure class="portfolio-figure" data-gallery-panel>
+    <a href="{{ picture.image | relative_url }}" target="_blank" rel="noopener"><img src="{{ picture.image | relative_url }}" alt="{{ picture.caption | escape }}" width="{{ dimensions.width }}" height="{{ dimensions.height }}" {% unless forloop.first %}loading="lazy"{% endunless %} /></a>
+    <figcaption><span class="figure-kind">{{ picture.kind }}</span>{{ picture.caption }} <a href="{{ picture.image | relative_url }}" target="_blank" rel="noopener">원본 크기</a></figcaption>
+  </figure>{% endfor %}
+</div>

@@ -1,0 +1,4 @@
+metric,denominator,before,after
+trimmed_segment_correct,18,7,12
+fabricated_answers,18,4,0
+first_turn_facts_recalled,6,3,0

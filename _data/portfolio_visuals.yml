@@ -1,0 +1,34 @@
+{
+  "one": [
+    {
+      "title": "AI 직원",
+      "image": "/assets/images/projects/anexton/one-agents.webp",
+      "caption": "반복 작업 목록, 실행 상태, 연결 자료를 배치한 UI 시안.",
+      "kind": "UI 시안 · 예시 데이터"
+    },
+    {
+      "title": "문서 질의",
+      "image": "/assets/images/projects/anexton/one-answer.webp",
+      "caption": "문서 요약, 표·그래프, 인용 근거를 한 화면에 배치한 UI 시안.",
+      "kind": "UI 시안 · 예시 데이터"
+    },
+    {
+      "title": "작업 정의",
+      "image": "/assets/images/projects/anexton/one-agent-task.webp",
+      "caption": "입력 자료, 작업 순서, 미리보기 결과를 연결한 UI 시안.",
+      "kind": "UI 시안 · 예시 데이터"
+    },
+    {
+      "title": "파일",
+      "image": "/assets/images/projects/anexton/one-files.webp",
+      "caption": "공유 폴더와 파일을 탐색하고 질문의 자료 범위를 정하는 UI 시안.",
+      "kind": "UI 시안 · 예시 데이터"
+    },
+    {
+      "title": "일정",
+      "image": "/assets/images/projects/anexton/one-calendar.webp",
+      "caption": "일정과 관련 메일을 함께 표시하는 UI 시안. 영문 예시.",
+      "kind": "UI 시안 · 예시 데이터"
+    }
+  ]
+}

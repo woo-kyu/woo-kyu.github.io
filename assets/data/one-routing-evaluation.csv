@@ -1,0 +1,4 @@
+route,attempted_scenarios,delivered_outputs,outputs_with_fabricated_values
+self_hosted,310,74,18
+external_first,310,47,3
+hybrid,310,52,2

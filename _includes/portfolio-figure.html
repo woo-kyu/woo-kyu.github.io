@@ -1,0 +1,5 @@
+{% assign dimensions = site.data.portfolio_images[include.image] %}
+<figure class="portfolio-figure{% if include.chart %} portfolio-figure--chart{% endif %}{% if dimensions.height > dimensions.width %} portfolio-figure--portrait{% endif %}">
+  <div class="portfolio-image{% if include.chart %} portfolio-image--chart{% endif %}"{% if include.chart %} tabindex="0" role="region" aria-label="{{ include.title | escape }}"{% endif %}><a href="{{ include.image | relative_url }}" target="_blank" rel="noopener"><img src="{{ include.image | relative_url }}" alt="{{ include.alt | default: include.title | escape }}" width="{{ dimensions.width }}" height="{{ dimensions.height }}" loading="lazy" /></a></div>
+  <figcaption>{% if include.kind %}<span class="figure-kind">{{ include.kind }}</span>{% endif %}{{ include.title }} <a href="{{ include.image | relative_url }}" target="_blank" rel="noopener">원본 크기</a></figcaption>
+</figure>

@@ -1,4 +1,5 @@
 <article class="project-card">
+  {% if project.cover %}<a class="project-card__cover" href="{{ project.url | relative_url }}"><img src="{{ project.cover | relative_url }}" alt="{{ project.title | escape }} 자료" loading="lazy" /></a>{% endif %}
   <p class="project-card__meta">{{ project.year }} / {{ project.topic }}</p>
   <h3><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>
   <p>{{ project.summary | escape }}</p>

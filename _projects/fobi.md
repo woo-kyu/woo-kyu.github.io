@@ -8,6 +8,7 @@ summary: "시각장애인 보행 보조 장치 설계와 영상 기반 방향 �
 description: "시각장애인 보행 보조 장치 설계와 영상 기반 방향 분류 실험."
 order: 3
 featured: true
+cover: "/assets/images/projects/fobi-video-poster.jpg"
 author_profile: false
 read_time: false
 show_date: false

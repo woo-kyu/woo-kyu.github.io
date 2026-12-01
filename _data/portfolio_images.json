@@ -1,0 +1,114 @@
+{
+  "/assets/images/projects/fobi-video-poster.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/assets/images/projects/anexton/luvo-ai-work.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/assets/images/projects/anexton/luvo-inputs.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/assets/images/projects/anexton/luvo-readback.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/assets/images/projects/anexton/luvo-request.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/assets/images/projects/anexton/luvo-result.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/assets/images/projects/anexton/luvo-user-work.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/assets/images/projects/anexton/one-agent-task.webp": {
+    "width": 1805,
+    "height": 1198
+  },
+  "/assets/images/projects/anexton/one-agents.webp": {
+    "width": 2392,
+    "height": 1136
+  },
+  "/assets/images/projects/anexton/one-answer.webp": {
+    "width": 2697,
+    "height": 1537
+  },
+  "/assets/images/projects/anexton/one-calendar.webp": {
+    "width": 2709,
+    "height": 1794
+  },
+  "/assets/images/projects/anexton/one-context-results.png": {
+    "width": 2053,
+    "height": 888
+  },
+  "/assets/images/projects/anexton/one-context-results.svg": {
+    "width": 870,
+    "height": 376
+  },
+  "/assets/images/projects/anexton/one-evaluation-corpus.png": {
+    "width": 1623,
+    "height": 958
+  },
+  "/assets/images/projects/anexton/one-evaluation-corpus.svg": {
+    "width": 687,
+    "height": 406
+  },
+  "/assets/images/projects/anexton/one-files.webp": {
+    "width": 2143,
+    "height": 1228
+  },
+  "/assets/images/projects/anexton/one-routing-results.png": {
+    "width": 1630,
+    "height": 884
+  },
+  "/assets/images/projects/anexton/one-routing-results.svg": {
+    "width": 693,
+    "height": 375
+  },
+  "/assets/images/projects/research/ar-color-input.png": {
+    "width": 311,
+    "height": 488
+  },
+  "/assets/images/projects/research/ar-contour-sequence.png": {
+    "width": 619,
+    "height": 189
+  },
+  "/assets/images/projects/research/ar-drawing.png": {
+    "width": 288,
+    "height": 489
+  },
+  "/assets/images/projects/research/ar-pipeline.png": {
+    "width": 619,
+    "height": 236
+  },
+  "/assets/images/projects/research/ar-result.png": {
+    "width": 555,
+    "height": 806
+  },
+  "/assets/images/projects/research/car-hardware.png": {
+    "width": 614,
+    "height": 461
+  },
+  "/assets/images/projects/research/car-lane-detection.png": {
+    "width": 680,
+    "height": 343
+  },
+  "/assets/images/projects/research/car-prototype.png": {
+    "width": 535,
+    "height": 713
+  },
+  "/assets/images/projects/research/food-pipeline.png": {
+    "width": 616,
+    "height": 291
+  },
+  "/assets/images/projects/research/food-tsne.png": {
+    "width": 616,
+    "height": 411
+  }
+}
