@@ -1,7 +1,8 @@
 ---
 layout: "project"
 title: "2D 그림 기반 AR 객체 생성"
-year: 2023
+year: 2022
+period: "2022 · 논문·수상 2023"
 topic: "컴퓨터 비전"
 stack: ["Python", "OpenCV", "FastDTW", "Blender", "Spring Boot", "Android"]
 summary: "외곽선으로 베이스 모델을 선택하고 그림의 텍스처를 적용하는 AR 시스템."
@@ -31,8 +32,8 @@ cover: "/assets/images/projects/research/ar-result.png"
 
 | 항목 | 내용 |
 | --- | --- |
-| 연도 | 2023년 |
-| 저자 | 장우규·신봉기 |
+| 개발 | 2022년 |
+| 논문 | 2023년 · 장우규·신봉기 |
 | 입력 | 사용자가 그린 2D 그림 |
 | 방법 | 준비된 3D 모델 중 유사 모델 선택 |
 | 출력 | 그림의 텍스처를 적용한 AR 객체 |
@@ -88,5 +89,11 @@ cover: "/assets/images/projects/research/ar-result.png"
 | UV 매핑 | 그림과 표면 대응이 맞지 않으면 왜곡 |
 
 </div>
+
+## 수상 기록
+
+{% include portfolio-recognition.html project="drawing-to-ar" %}
+
+개발은 2022년에 진행했다. 논문과 수상 기록은 2023년 자료다.
 
 자료: 장우규·신봉기, 「2D 그림에서 3D 객체 변환에 의한 AR 시스템 개발」, 2023년 보관 논문. 그림은 원본 논문의 해당 실험 장면이다.

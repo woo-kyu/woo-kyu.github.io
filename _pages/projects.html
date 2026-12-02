@@ -4,7 +4,7 @@ title: "프로젝트"
 permalink: /projects/
 author_profile: false
 ---
-<nav class="project-index-nav" aria-label="프로젝트 분류"><a href="#by-topic">분야별</a><a href="#by-year">연도별</a></nav>
+<nav class="project-index-nav" aria-label="프로젝트 분류"><a href="#by-topic">분야별</a><a href="#by-year">연도별</a><a href="#recognition">수상·활동</a></nav>
 <section id="by-topic"><h2>분야별</h2>
 {% assign topics = site.projects | group_by: 'topic' | sort: 'name' %}
 <div class="project-topic-grid">{% for topic in topics %}<section class="project-topic"><h3>{{ topic.name }}</h3><ul>{% assign topic_projects = topic.items | sort: 'year' | reverse %}{% for project in topic_projects %}<li><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a> <span>{{ project.year }}</span></li>{% endfor %}</ul></section>{% endfor %}</div>
@@ -13,4 +13,7 @@ author_profile: false
 {% assign years = site.projects | group_by: 'year' | sort: 'name' | reverse %}
 <nav class="project-index-nav" aria-label="프로젝트 연도">{% for year in years %}<a href="#year-{{ year.name }}">{{ year.name }}</a>{% endfor %}</nav>
 {% for year in years %}<section class="project-year" id="year-{{ year.name }}"><h3>{{ year.name }}</h3><div class="project-grid">{% assign year_projects = year.items | sort: 'order' %}{% for project in year_projects %}{% include project-card.html %}{% endfor %}</div></section>{% endfor %}
+</section>
+<section id="recognition"><h2>수상·활동</h2>
+<div class="case-grid">{% for record in site.data.portfolio_recognition %}{% assign record_project = site.projects | where: 'slug', record.project | first %}{% if record_project %}<article class="case-panel"><h3>{{ record.result }}</h3><p>{{ record.event }}<br>{{ record.date_label }}</p><p><a href="{{ record_project.url | relative_url }}#{% if record.kind == '수료' %}활동-기록{% else %}수상-기록{% endif %}">{{ record_project.title }} · 증빙</a></p></article>{% endif %}{% endfor %}</div>
 </section>

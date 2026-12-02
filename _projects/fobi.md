@@ -187,6 +187,10 @@ IMU 입력으로 방향 변화를 확인하는 도구를 만들었다. 영상과
 
 </div>
 
+## 활동 기록
+
+{% include portfolio-recognition.html project="fobi" %}
+
 ## 자료
 
 

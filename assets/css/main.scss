@@ -240,3 +240,12 @@ a { color:var(--accent-dark); text-decoration-thickness:1px; text-underline-offs
 
 .road-scene { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:8px; }
 .road-scene text { font-family:ui-monospace,'Consolas',monospace; }
+
+.portfolio-demo-frame { width:100%; height:1020px; border:1px solid var(--line); border-radius:10px; background:#f5f7f3; margin:1rem 0; }
+.case-action { display:inline-block; padding:.65rem 1rem; border:1px solid var(--line); border-radius:6px; font-size:.95rem; text-decoration:none; }
+.case-action:hover { background:var(--tint); }
+.recognition-record { margin:2rem 0; }
+.recognition-record > p { color:var(--muted); font-size:.95rem; }
+#recognition { scroll-margin-top:6rem; }
+@media(max-width:650px) { .portfolio-demo-frame { height:880px; } }
+@media print { .portfolio-demo-frame { display:none; } }

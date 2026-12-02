@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="650" viewBox="0 0 1160 650" role="img" aria-labelledby="title desc">
+<title id="title">AI Trailer · 센서 입력과 제어</title><desc id="desc">LiDAR는 거리·방향, 카메라는 차선·객체, 초음파는 근거리 장애물 정보를 제공한다. 센서 정보를 함께 사용해 구동을 시험한다. 실차의 물리 조건은 별도로 검증한다.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#537763"/></marker></defs>
+<rect width="1160" height="650" rx="14" fill="#f7faf8"/>
+<g font-family="Malgun Gothic,Apple SD Gothic Neo,sans-serif">
+<text x="36" y="52" fill="#17382c" font-size="30" font-weight="700">AI Trailer · 센서 입력과 제어</text>
+<text x="36" y="86" fill="#4a6355" font-size="19" font-weight="400">기능 구성도 · 상세 융합 알고리즘과 구동 설정은 생략</text>
+<rect x="36" y="116" width="336" height="144" rx="10" fill="#fff" stroke="#a3b9ac"/>
+<text x="58" y="154" fill="#17382c" font-size="24" font-weight="700">LiDAR</text>
+<text x="58" y="191" fill="#4a6355" font-size="19" font-weight="400">거리 · 방향</text>
+<text x="58" y="220" fill="#4a6355" font-size="19" font-weight="400">주변 공간 정보</text>
+<path d="M204 260V292H580V320" fill="none" stroke="#537763" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="412" y="116" width="336" height="144" rx="10" fill="#fff" stroke="#a3b9ac"/>
+<text x="434" y="154" fill="#17382c" font-size="24" font-weight="700">카메라</text>
+<text x="434" y="191" fill="#4a6355" font-size="19" font-weight="400">차선 · 객체</text>
+<text x="434" y="220" fill="#4a6355" font-size="19" font-weight="400">시각 정보</text>
+<path d="M580 260V292H580V320" fill="none" stroke="#537763" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="788" y="116" width="336" height="144" rx="10" fill="#fff" stroke="#a3b9ac"/>
+<text x="810" y="154" fill="#17382c" font-size="24" font-weight="700">초음파</text>
+<text x="810" y="191" fill="#4a6355" font-size="19" font-weight="400">근거리 장애물</text>
+<text x="810" y="220" fill="#4a6355" font-size="19" font-weight="400">차체 주변 거리</text>
+<path d="M956 260V292H580V320" fill="none" stroke="#537763" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="318" y="328" width="524" height="112" rx="10" fill="#e3efe7" stroke="#a3b9ac"/>
+<text x="340" y="366" fill="#17382c" font-size="24" font-weight="700">센서 정보 결합</text>
+<text x="340" y="403" fill="#4a6355" font-size="19" font-weight="400">서로 다른 입력으로 주변 상태 판단</text>
+<path d="M580 440V470" fill="none" stroke="#537763" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="318" y="478" width="524" height="110" rx="10" fill="#e3efe7" stroke="#a3b9ac"/>
+<text x="340" y="516" fill="#17382c" font-size="24" font-weight="700">구동 시험</text>
+<text x="340" y="553" fill="#4a6355" font-size="19" font-weight="400">모터 · 조향 · 정지 / GPIO · PWM</text>
+<text x="36" y="624" fill="#17382c" font-size="20" font-weight="400">실차 적용: 조향 토크 · 제동 복귀 · 센서 배치 · 진동 조건을 별도 확인</text>
+</g>
+</svg>

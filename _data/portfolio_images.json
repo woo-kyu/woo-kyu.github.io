@@ -122,5 +122,45 @@
   "/assets/images/projects/research/car-crosswalk-0554.webp": {
     "width": 2400,
     "height": 1080
+  },
+  "/assets/images/projects/research/trailer-chassis.webp": {
+    "width": 2200,
+    "height": 1650
+  },
+  "/assets/images/projects/research/trailer-lidar.webp": {
+    "width": 1800,
+    "height": 1350
+  },
+  "/assets/images/projects/research/trailer-electronics.webp": {
+    "width": 1350,
+    "height": 1800
+  },
+  "/assets/images/projects/recognition/car-innovation-2023.webp": {
+    "width": 1851,
+    "height": 2600
+  },
+  "/assets/images/projects/recognition/car-scout-2023.webp": {
+    "width": 1650,
+    "height": 2200
+  },
+  "/assets/images/projects/recognition/ar-capstone-2023.webp": {
+    "width": 1892,
+    "height": 2600
+  },
+  "/assets/images/projects/recognition/kic-completion-2024.webp": {
+    "width": 960,
+    "height": 721
+  },
+  "/assets/diagrams/car-sensor-fusion.svg": {
+    "width": 1160,
+    "height": 650
+  },
+  "/assets/diagrams/ari-pipeline.svg": {
+    "width": 1200,
+    "height": 700
+  },
+  "/assets/images/projects/ari/example-screen.jpg": {
+    "width": 1265,
+    "height": 1431
   }
 }

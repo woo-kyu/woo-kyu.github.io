@@ -1,0 +1,32 @@
+- project: ai-car
+  kind: 수상
+  result: 혁신상
+  event: 2023 창업 아이디어 통합 경진대회
+  work: 자율주행 자동차 교육키트 · Rainbow Dice
+  date_label: 2023.11.08
+  image: /assets/images/projects/recognition/car-innovation-2023.webp
+  caption: 지능형로봇 혁신융합대학사업단 발급 상장.
+- project: ai-car
+  kind: 수상
+  result: 장려상
+  event: 2023 동남권 SCOUT SEA SCOUT Winning Star
+  work: 동남권 창업교육 혁신 선도대학(SCOUT)
+  date_label: "2023"
+  image: /assets/images/projects/recognition/car-scout-2023.webp
+  caption: 보관 상패 사진. 날짜는 확인 가능한 연도만 기재.
+- project: drawing-to-ar
+  kind: 수상
+  result: 우수상
+  event: 2023 한미르 캡스톤 디자인 경진대회
+  work: 아이들이 그리는 바다세상! · 뿌꾸팬클럽
+  date_label: 2023.09.13
+  image: /assets/images/projects/recognition/ar-capstone-2023.webp
+  caption: 부경대학교 공과대학장 발급 상장.
+- project: fobi
+  kind: 수료
+  result: 프로그램 수료
+  event: KIC DC Tech Frontier Program
+  work: 장우규 · 개발 기간의 개인 활동 기록
+  date_label: 2024.07.26
+  image: /assets/images/projects/recognition/kic-completion-2024.webp
+  caption: George Washington University·KIC Washington D.C. 수료증. FOBI 수상 증빙은 아님.

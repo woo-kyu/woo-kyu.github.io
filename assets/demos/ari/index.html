@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Ari Korea · 기사 비교 예시</title>
+  <meta name="description" content="가상 기사로 확인하는 출처·주장·브리프·타임라인 예시.">
+  <link rel="stylesheet" href="demo.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">본문으로</a>
+  <header class="topbar"><a class="brand" href="/projects/ari/" target="_top">Ari Korea<span>기사 비교</span></a><span class="example-label">가상 데이터 예시</span></header>
+  <main>
+    <section class="intro" aria-labelledby="issue-title">
+      <p class="eyebrow">예시 이슈 / 교통 정책</p>
+      <h1 id="issue-title">심야버스 시범 운행안</h1>
+      <p>노선 계획은 같고, 시작 시점은 다르게 보도됐다.</p>
+      <div class="summary-strip"><span><b>4</b> 출처</span><span><b>4</b> 주장</span><span><b>3</b> 시점</span><span>원문 → 주장 → 브리프</span></div>
+    </section>
+    <section class="source-selection" aria-labelledby="selection-title">
+      <div><h2 id="selection-title">비교할 출처</h2><p>출처를 선택해 근거의 변화를 확인한다.</p></div>
+      <fieldset id="source-controls"><legend class="sr-only">기사와 발표문 선택</legend></fieldset>
+      <p id="selection-status" class="status-line" role="status" aria-live="polite"></p>
+    </section>
+    <div id="workspace" tabindex="-1">
+      <div class="tabs" role="tablist" aria-label="기사 처리 단계">
+        <button type="button" role="tab" id="tab-brief" aria-controls="panel-brief" aria-selected="true" tabindex="0" data-tab="brief">브리프</button>
+        <button type="button" role="tab" id="tab-claims" aria-controls="panel-claims" aria-selected="false" tabindex="-1" data-tab="claims">주장·출처</button>
+        <button type="button" role="tab" id="tab-articles" aria-controls="panel-articles" aria-selected="false" tabindex="-1" data-tab="articles">기사 원문</button>
+        <button type="button" role="tab" id="tab-timeline" aria-controls="panel-timeline" aria-selected="false" tabindex="-1" data-tab="timeline">타임라인</button>
+      </div>
+      <section role="tabpanel" id="panel-brief" aria-labelledby="tab-brief" tabindex="0"></section>
+      <section role="tabpanel" id="panel-claims" aria-labelledby="tab-claims" tabindex="0" hidden></section>
+      <section role="tabpanel" id="panel-articles" aria-labelledby="tab-articles" tabindex="0" hidden></section>
+      <section role="tabpanel" id="panel-timeline" aria-labelledby="tab-timeline" tabindex="0" hidden></section>
+    </div>
+    <aside class="scope-note"><h2>이 화면의 범위</h2><p>기사와 발표문은 직접 작성한 가상 자료다. 출처 선택에 따른 표시는 설명용 규칙이며 실제 서비스의 판정식과 다르다. 모델 호출·실시간 수집·실제 언론사 성향 평가는 실행하지 않는다.</p></aside>
+    <noscript><p>출처 선택에는 JavaScript가 필요하다. <a href="example-brief.txt">예시 브리프 텍스트</a>에서 내용을 확인할 수 있다.</p></noscript>
+  </main>
+  <footer><a href="/projects/ari/" target="_top">구현 내용과 자료 기준 ↗</a><span>2026.12 · 추가 제작 예시</span></footer>
+</body>
+</html>
