@@ -62,7 +62,7 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 ### 정지선·중앙선·횡단보도
 
-보관 주행 영상에서 인식 대상이 보이는 장면을 골랐다. 색상 선은 대상 위치를 설명하기 위해 추가했다. 당시 모델의 검출 결과와는 구분한다.
+보관 주행 영상의 표식 영역을 색상 마스크와 검출 박스 형식으로 표시했다. 정지선은 STOP_LINE, 중앙선은 CENTER_LINE, 횡단보도는 CROSSWALK로 구분한다. 이 표시는 설명용 시각화이며 당시 모델의 검출 결과와는 구분한다.
 
 {% include road-scene.html name="stop-line" image="/assets/images/projects/research/car-stop-line.webp" label="정지선" time="02:04" %}
 

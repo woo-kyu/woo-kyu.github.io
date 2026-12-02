@@ -239,4 +239,4 @@ a { color:var(--accent-dark); text-decoration-thickness:1px; text-underline-offs
 .page__content h2[id],.page__content h3[id],.page__content h4[id] { scroll-margin-top:5rem; }
 
 .road-scene { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:8px; }
-.road-scene text { font-family:'Noto Sans KR',sans-serif; }
+.road-scene text { font-family:ui-monospace,'Consolas',monospace; }
