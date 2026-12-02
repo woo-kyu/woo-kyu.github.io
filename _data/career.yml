@@ -8,7 +8,8 @@ experiences:
     tasks:
       - FastAPI·PostgreSQL·Valkey 기반 API와 WebSocket 상태·명령 처리를 구현했다.
       - 문서 읽기 권한을 반영한 검색과 자료 기반 문서 작성 경로를 구현했다.
-      - React·TypeScript 웹 화면, 장비 설치·원격 업데이트와 운영 장애를 다뤘다.
+      - React·TypeScript 웹 화면을 구현했다.
+      - Linux·가상화·스토리지 환경에서 설치·원격 업데이트·복구를 수행했다.
     results:
       - 입력 파일 전달과 결과 파일 검증 경로를 개선했다.
       - 업데이트 후 실행 장애를 수정하고 기존 장비 복구·신규 설치 경로를 스테이징에서 확인했다.
@@ -65,6 +66,10 @@ skills:
     tools: C#, .NET, WPF, WinForms, Windows UI Automation
     context: 앱 연동, 작업 화면과 입력·완료 확인
     link: /projects/anexton-luvo/
+  - title: 설치·운영
+    tools: Linux, Docker, 가상화·스토리지
+    context: 고객 환경 설치, 원격 업데이트와 장애 복구
+    link: /career/#anexton
   - title: 영상·임베디드
     tools: PyTorch, OpenCV, Jetson, 센서 데이터 처리
     context: 학습 자료 제작, 영상 분류와 장치 연계
