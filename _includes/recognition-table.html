@@ -1,5 +1,5 @@
 {% assign table_records = site.data.portfolio_recognition | where: 'kind', include.kind %}
-<div class="activity-table" tabindex="0" role="region" aria-label="{{ include.kind }} 기록. 작은 화면에서 좌우로 이동.">
+<div class="activity-table" tabindex="0" role="region" aria-label="{{ include.kind }} 기록">
 <table>
   <thead><tr><th scope="col">시기</th><th scope="col">결과</th><th scope="col">대회·프로그램</th><th scope="col">근거</th></tr></thead>
   <tbody>{% for record in table_records %}
