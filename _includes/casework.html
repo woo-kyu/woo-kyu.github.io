@@ -1,0 +1,8 @@
+<div class="casework-list">
+{% for item in site.data.portfolio_casework[include.name] %}
+  <article class="casework-card">
+    <h3>{{ item.title }}</h3>
+    <dl class="casework-flow"><div><dt>문제</dt><dd>{{ item.problem }}</dd></div><div><dt>조치</dt><dd>{{ item.action }}</dd></div><div><dt>확인</dt><dd>{{ item.evidence }}</dd></div></dl>
+  </article>
+{% endfor %}
+</div>

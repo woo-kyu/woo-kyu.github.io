@@ -1,7 +1,7 @@
 ---
 layout: single
-title: Smoooooothing
-toc_label: Smoooooothing
+title: Smoothing
+toc_label: Smoothing
 categories: Image-Processing
 tags: [Image Processing]
 author_profile: false

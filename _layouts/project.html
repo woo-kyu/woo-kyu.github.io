@@ -3,10 +3,11 @@ layout: single
 author_profile: false
 ---
 <div class="project-facts"><span>{{ page.period | default: page.year }}</span><span>{{ page.topic }}</span><span>{{ page.stack | join: ', ' }}</span></div>
+{% if page.role or page.status %}<dl class="project-brief">{% if page.role %}<div><dt>담당</dt><dd>{{ page.role }}</dd></div>{% endif %}{% if page.status %}<div><dt>범위</dt><dd>{{ page.status }}</dd></div>{% endif %}</dl>{% endif %}
 {{ content }}
 {% if page.related_posts %}
 <h2>관련 노트</h2><ul>{% for slug in page.related_posts %}{% assign related = site.posts | where: 'slug', slug | first %}{% if related %}<li><a href="{{ related.url | relative_url }}">{{ related.title | escape }}</a></li>{% endif %}{% endfor %}</ul>
 {% endif %}
-<p><a href="{{ '/projects/' | relative_url }}">프로젝트 목록</a> / <a href="{{ '/' | relative_url }}">문서 지도</a></p>
+<p><a href="{{ '/career/' | relative_url }}">경력</a> / <a href="{{ '/projects/' | relative_url }}">프로젝트 목록</a> / <a href="{{ '/#document-map' | relative_url }}">문서 지도</a></p>
 
 <script src="{{ "/assets/js/portfolio.js" | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

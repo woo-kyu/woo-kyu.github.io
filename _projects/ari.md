@@ -4,6 +4,8 @@ title: "Ari Korea"
 year: 2026
 period: "2026 · 확인 코드 v0.4.12"
 topic: "AI 시스템"
+role: "기사 처리·API·웹 화면 개발"
+status: "서비스 코드·가상 데이터 시연"
 stack: ["Python·FastAPI", "SentenceTransformers", "scikit-learn", "PostgreSQL·pgvector", "Next.js·TypeScript"]
 summary: "기사 군집화, 주장별 출처 대조, 브리프와 후속 보도 타임라인."
 description: "보도 간 공통 사실과 차이를 출처별로 확인하는 뉴스 브리핑 서비스."

@@ -1,7 +1,7 @@
 ---
 layout: single
-title: Restoratioin Color
-toc_label: Restoratioin Color
+title: Color Image Restoration
+toc_label: Color Image Restoration
 categories: Image-Processing
 tags: [Image Processing]
 author_profile: false

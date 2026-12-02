@@ -1,0 +1,78 @@
+experiences:
+  - id: anexton
+    name: Anexton
+    period: 2025.06–현재
+    period_label: 제품 개발
+    role: AI 시스템·백엔드 개발
+    summary: 문서 검색·작성 플랫폼과 Windows 클라이언트를 개발하고 설치·업데이트·운영을 담당했다.
+    tasks:
+      - FastAPI·PostgreSQL·Valkey 기반 API와 WebSocket 상태·명령 처리를 구현했다.
+      - 문서 읽기 권한을 반영한 검색과 자료 기반 문서 작성 경로를 구현했다.
+      - React·TypeScript 웹 화면, 장비 설치·원격 업데이트와 운영 장애를 다뤘다.
+    results:
+      - 입력 파일 전달과 결과 파일 검증 경로를 개선했다.
+      - 업데이트 후 실행 장애를 수정하고 기존 장비 복구·신규 설치 경로를 스테이징에서 확인했다.
+    projects: [anexton-one, anexton-luvo]
+    note: 2025.06 설계·개발 착수. 2025.11까지 미국 인턴 근무와 병행. 개발에 AI 코딩 에이전트를 활용했다.
+    source: 2026.12 이력서·커버레터, 2026.10 경력기술서·정정 근거표
+  - id: ums
+    name: United Merchant Services
+    period: 2024.11–2025.11
+    period_label: 인턴
+    role: Intern / IT POS Tech
+    location: 미국 뉴저지
+    summary: POS 기술지원·QA와 사내 보고 검증·자동화 시스템 개발을 수행했다.
+    tasks:
+      - 가맹점의 POS 하드웨어·소프트웨어·네트워크 문제를 확인하고 벤더에 이슈를 전달했다.
+      - 원본 XLSX 업로드, 데이터 대조·계산·집계와 보고서 생성을 웹 시스템으로 구현했다.
+      - 로그인·직급별 접근·자료 보관 기능을 추가하고 운영 절차를 인계했다.
+    results:
+      - 일일 보고 작업 시간을 30분에서 약 1분으로 줄였다.
+      - 여러 지사와 부서에서 사용하는 업무 시스템으로 확장했다.
+    casework: ums
+    source: 2026.12 이력서·커버레터, 2026.10 경력기술서, 직함 정정 기록
+  - id: ai-lab
+    name: 부경대학교 AI Lab
+    period: 2022.04–2024.11
+    period_label: 연구
+    role: 학부연구원
+    location: 부산
+    summary: 컴퓨터 비전·NLP·추천 연구와 데이터 처리·모델 실험을 수행했다.
+    tasks:
+      - 데이터 수집·라벨링·EDA와 학습 데이터 구성을 수행했다.
+      - 전이학습, 모델 학습·평가와 실험 기록 정리에 참여했다.
+      - FOBI 4인 팀의 기술 개발·구현을 이끌었다.
+    results:
+      - AR·Food2Vec 연구에 공동저자로 참여했다.
+      - 센서 입력·영상 처리·임베디드 장치 연계 과제를 수행했다.
+    projects: [fobi, drawing-to-ar, food2vec]
+    collaboration:
+      name: Nebula Systems × 부경대학교
+      period: 2023.03–2023.08
+      role: 산학협력 프로젝트 인턴 · 학생 개발팀 리더
+      description: 개발 일정·진행 상황을 정리하고 전공별 작업 조율과 대외 기술 보고를 수행했다.
+    source: 2026.12 이력서, 2026.10 경력기술서, 보관 논문
+skills:
+  - title: 백엔드·API
+    tools: Python, FastAPI, PostgreSQL, Valkey, WebSocket
+    context: API, 상태·명령 처리, 데이터 저장과 배포·운영
+    link: /projects/anexton-one/
+  - title: 문서·AI
+    tools: RAG, 문서 처리, 모델 평가
+    context: 접근권한을 반영한 검색, 입력 전달과 결과 검증
+    link: /projects/anexton-one/
+  - title: Windows 앱
+    tools: C#, .NET, WPF, WinForms, Windows UI Automation
+    context: 앱 연동, 작업 화면과 입력·완료 확인
+    link: /projects/anexton-luvo/
+  - title: 영상·임베디드
+    tools: PyTorch, OpenCV, Jetson, 센서 데이터 처리
+    context: 학습 자료 제작, 영상 분류와 장치 연계
+    link: /projects/fobi/
+education:
+  - name: 부경대학교
+    degree: 컴퓨터·인공지능공학 학사
+    period: 2022.03–2025.08
+  - name: 숭실대학교 평생교육원
+    degree: 경영학 학사 · 학점은행제 · 벤처경영
+    period: 2017.03–2019.02

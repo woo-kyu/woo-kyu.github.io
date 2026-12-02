@@ -3,30 +3,37 @@ layout: "project"
 title: "FOBI"
 year: 2024
 topic: "보행 보조"
+role: "4인 팀 기술 리드 · 센서·영상·피드백"
+status: "장치 시제품·영상 분류 실험"
 stack: ["Python", "PyTorch", "ResNet50", "OpenCV", "PyQt"]
 summary: "시각장애인 보행 보조 장치 설계와 영상 기반 방향 분류 실험."
 description: "시각장애인 보행 보조 장치 설계와 영상 기반 방향 분류 실험."
 order: 3
 featured: true
-cover: "/assets/images/projects/fobi-video-poster.jpg"
+cover: "/assets/images/activities/fobi-festival-2024.webp"
+cover_position: "50% 100%"
 author_profile: false
 read_time: false
 show_date: false
 comments: false
 share: false
 related: false
-toc: true
+toc: false
 toc_label: "목차"
 related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2end-cnn"]
 ---
 
 
+<nav class="case-nav" aria-label="FOBI 문서"><a href="#개요">시제품</a><a href="#구성도">구성</a><a href="#영상-분류-실험">모델</a><a href="#검증-상태">확인 범위</a><a href="#활동-기록">수상·활동</a></nav>
+
 ## 개요
 
 카메라·LiDAR 기반 보행 보조 장치와 영상 방향 분류 실험.
 
-{% include recognition-summary.html project="fobi" limit=3 %}
+{% include recognition-summary.html project="fobi" limit=3 compact=true %}
 
+<div class="fobi-overview" markdown="1">
+<div>{% include portfolio-figure.html image="/assets/images/activities/fobi-festival-2024.webp" title="전시 부스의 시제품과 화면. 보관 사진." kind="시제품·전시 사진" %}</div>
 
 <div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
@@ -41,6 +48,7 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 | 구현 확인 | 데이터 도구, 모델 학습, 영상 추론, IMU 시각화 |
 | 설계 확인 | 센서 결합, 피드백 장치, 전체 장치 연계 |
 
+</div>
 </div>
 
 ## 소개 영상
@@ -192,7 +200,7 @@ IMU 입력으로 방향 변화를 확인하는 도구를 만들었다. 영상과
 
 ## 활동 기록
 
-{% include portfolio-recognition.html project="fobi" %}
+{% include portfolio-recognition.html project="fobi" skip_image="/assets/images/activities/fobi-festival-2024.webp" %}
 
 ## 자료
 

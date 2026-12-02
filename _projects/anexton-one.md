@@ -3,6 +3,8 @@ layout: "project"
 title: "Anexton One"
 year: 2026
 topic: "AI 시스템"
+role: "1인 개발 · 제품 설계·백엔드·웹·배포·운영"
+status: "개발·파일럿 운영 · 화면은 UI 시안"
 stack: ["Python", "FastAPI", "React·TypeScript", "PostgreSQL·Valkey", "RAG"]
 summary: "사내 파일 검색, 근거 확인, 문서 작성과 반복 작업 관리."
 description: "문서 검색, 근거 기반 응답, 문서 작성과 작업 실행을 위한 AI 시스템."
@@ -23,7 +25,13 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
 
 사내 파일을 찾고, 문서에 질문하고, 정해진 양식으로 작업을 요청하는 AI 업무 플랫폼.
 
-<nav class="case-nav" aria-label="One 문서"><a href="#제품-화면">화면</a><a href="#사용-과정">사용 과정</a><a href="#업무-예시">업무 예시</a><a href="#개발-범위">개발 범위</a><a href="#평가-기록">평가</a></nav>
+<nav class="case-nav" aria-label="One 문서"><a href="#개발-사례">개발 사례</a><a href="#제품-화면">화면</a><a href="#개발-범위">구현 범위</a><a href="#평가-기록">평가</a><a href="#usage-details">사용 흐름</a></nav>
+
+## 개발 사례
+
+{% include casework.html name="one" %}
+
+<p class="career-source">자료: 2026.10 경력기술서·정정 근거표, 2026.12 이력서. 내부 프롬프트·모델 설정·판정 규칙은 공개하지 않는다.</p>
 
 ## 제품 화면
 
@@ -37,6 +45,9 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
   <section class="case-panel"><h3>AI 직원</h3><p>반복할 작업과 입력 자료를 지정한다. 진행 상태와 결과를 확인한다.</p></section>
   <section class="case-panel"><h3>작업 공간</h3><p>파일·질문·일정을 한 화면에서 다룬다. PC 프로그램 작업은 Luvo 문서에서 설명한다.</p></section>
 </div>
+
+<details class="case-details" id="usage-details" markdown="1">
+<summary>사용 흐름과 화면별 설명</summary>
 
 ## 사용 과정
 
@@ -121,6 +132,8 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
 
 </div>
 
+</details>
+
 ## 개발 범위
 
 <div class="case-facts">
@@ -129,13 +142,16 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
   <div><strong>기술</strong><span>Python, FastAPI, React·TypeScript, PostgreSQL, 검색·문서 처리</span></div>
 </div>
 
-### 설계에서 다룬 문제
+<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="구성별 담당 작업">
 
-<div class="case-grid">
-  <section class="case-panel"><h3>파일 접근 범위</h3><p>사용자마다 볼 수 있는 자료가 다르다. 질문의 편의를 위해 기존 접근 제한을 넓히지 않는다.</p></section>
-  <section class="case-panel"><h3>근거 확인</h3><p>그럴듯한 답과 확인 가능한 답을 구분한다. 답변에서 원문으로 이동할 수 있어야 한다.</p></section>
-  <section class="case-panel"><h3>결과 검토</h3><p>처리 종료와 산출물 품질을 따로 확인한다. 파일의 값·누락·변경 범위를 확인한다.</p></section>
-  <section class="case-panel"><h3>설치 후 운영</h3><p>새 설치와 업데이트를 함께 관리한다. 사용 중 발생한 문제를 재현하고 수정 결과를 확인한다.</p></section>
+| 구성 | 기술 | 담당 작업 |
+| --- | --- | --- |
+| 웹 | React·TypeScript | 자료 연결, 문서 질의와 작업 상태 화면 |
+| 백엔드 | FastAPI·WebSocket | 문서 처리, 작업 요청과 상태·명령 처리 |
+| 저장 | PostgreSQL·Valkey | 업무 정보와 작업 상태 관리 |
+| 검색·문서 작업 | 권한 반영 검색·문서 처리 | 허용된 근거 연결, 입력 전달과 결과 검증 |
+| 설치·운영 | Linux·원격 업데이트 | 신규 설치, 업데이트와 장애 수정 |
+
 </div>
 
 세부 판단 규칙, 내부 통신, 데이터 구조, 모델 설정, 구현 코드는 공개하지 않는다.

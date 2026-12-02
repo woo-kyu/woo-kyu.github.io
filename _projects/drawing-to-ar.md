@@ -4,6 +4,8 @@ title: "2D 그림 기반 AR 객체 생성"
 year: 2022
 period: "2022 · 논문·수상 2023"
 topic: "컴퓨터 비전"
+role: "프로젝트 리드 · 공저자"
+status: "2D 외곽선·텍스처·AR 연계 연구"
 stack: ["Python", "OpenCV", "FastDTW", "Blender", "Spring Boot", "Android"]
 summary: "외곽선으로 베이스 모델을 선택하고 그림의 텍스처를 적용하는 AR 시스템."
 description: "외곽선으로 베이스 모델을 선택하고 그림의 텍스처를 적용하는 AR 시스템."

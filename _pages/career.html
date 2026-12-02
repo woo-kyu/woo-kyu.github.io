@@ -1,0 +1,36 @@
+---
+layout: single
+title: "경력"
+description: "AI 시스템·백엔드 개발, 미국 IT 인턴과 학부연구 경력."
+permalink: /career/
+author_profile: false
+read_time: false
+show_date: false
+comments: false
+share: false
+related: false
+toc: false
+---
+<div class="career-page">
+<p class="career-lead">AI 시스템·백엔드 개발. 문서 검색·작성, Windows 앱 연동, 배포·운영과 데이터 검증.</p>
+<nav class="case-nav" aria-label="경력 목차">{% for experience in site.data.career.experiences %}<a href="#{{ experience.id }}">{{ experience.name }}</a>{% endfor %}<a href="#skills">기술</a><a href="#education">학력</a></nav>
+
+{% for experience in site.data.career.experiences %}
+<section id="{{ experience.id }}" class="career-record">
+  <div class="career-record__heading"><h2>{{ experience.name }}</h2><span>{{ experience.period_label }} / {{ experience.period }}</span></div>
+  <p class="career-record__role">{{ experience.role }}{% if experience.location %} / {{ experience.location }}{% endif %}</p>
+  <p>{{ experience.summary }}</p>
+  <div class="career-work"><div><h3>담당</h3><ul>{% for task in experience.tasks %}<li>{{ task }}</li>{% endfor %}</ul></div><div><h3>결과</h3><ul>{% for result in experience.results %}<li>{{ result }}</li>{% endfor %}</ul></div></div>
+  {% if experience.casework %}{% include casework.html name=experience.casework %}{% endif %}
+  {% if experience.projects %}<div class="career-projects">{% for slug in experience.projects %}{% assign career_project = site.projects | where: 'slug', slug | first %}{% if career_project %}<a href="{{ career_project.url | relative_url }}">{{ career_project.title }} · 구현·자료 →</a>{% endif %}{% endfor %}</div>{% endif %}
+  {% if experience.collaboration %}<div class="career-collaboration"><h3>{{ experience.collaboration.name }}</h3><p>{{ experience.collaboration.period }} / {{ experience.collaboration.role }}</p><p>{{ experience.collaboration.description }}</p></div>{% endif %}
+  {% if experience.note %}<p class="career-source">{{ experience.note }}</p>{% endif %}
+  <p class="career-source">자료: {{ experience.source }}</p>
+</section>
+{% endfor %}
+
+<section id="skills" class="career-record"><h2>기술과 적용 범위</h2><div class="case-grid">{% for skill in site.data.career.skills %}<article class="case-panel"><h3>{{ skill.title }}</h3><p>{{ skill.tools }}</p><p class="career-source">{{ skill.context }}</p><a href="{{ skill.link | relative_url }}">관련 작업 →</a></article>{% endfor %}</div></section>
+<section id="education" class="career-record"><h2>학력</h2><ul class="career-education">{% for item in site.data.career.education %}<li><strong>{{ item.name }}</strong><span>{{ item.degree }}</span><span>{{ item.period }}</span></li>{% endfor %}</ul></section>
+<p class="career-source">수행 내용과 업무 시간은 이력서·경력기술서 기록 기준이다. 이 사이트에서 업무 시간을 재측정하지 않았다. 제품의 구현 자료와 시험 범위는 각 프로젝트에서 구분했다.</p>
+<p><a href="{{ '/activities/' | relative_url }}">수상·연수·논문</a> / <a href="{{ '/projects/' | relative_url }}">프로젝트</a> / <a href="{{ '/#document-map' | relative_url }}">문서 지도</a> / <a href="mailto:wookyu93@gmail.com">wookyu93@gmail.com</a></p>
+</div>

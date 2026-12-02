@@ -3,6 +3,8 @@ layout: "project"
 title: "Food2Vec 음식 추천"
 year: 2023
 topic: "머신러닝"
+role: "공저자 · 개인별 구현 분담은 논문에 미기재"
+status: "공동 연구·논문 발표"
 stack: ["Word2Vec", "Food2Vec", "t-SNE"]
 summary: "식재료의 벡터 표현으로 유사 재료와 음식을 찾는 공동 연구."
 description: "식재료의 벡터 표현으로 유사 재료와 음식을 찾는 공동 연구."

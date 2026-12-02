@@ -1,4 +1,22 @@
 (() => {
+  const revealFragment = () => {
+    let id;
+    try { id = decodeURIComponent(window.location.hash.slice(1)); } catch (_) { return; }
+    const target = id && document.getElementById(id);
+    if (!target) return;
+    let parent = target.parentElement;
+    let opened = false;
+    while (parent) {
+      if (parent.tagName === 'DETAILS' && !parent.open) {
+        parent.open = true;
+        opened = true;
+      }
+      parent = parent.parentElement;
+    }
+    if (opened) requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+  };
+  revealFragment();
+  window.addEventListener('hashchange', revealFragment);
   document.querySelectorAll('[data-visual-gallery]').forEach((gallery, galleryIndex) => {
     const tabs = [...gallery.querySelectorAll('[data-gallery-tab]')];
     const panels = [...gallery.querySelectorAll('[data-gallery-panel]')];

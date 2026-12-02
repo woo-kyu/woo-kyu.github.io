@@ -11,5 +11,17 @@ permalink: /search.json
     "url": {{ post.url | relative_url | jsonify }},
     "content": {{ post.content | strip_html | strip_newlines | jsonify }}
   }{% unless forloop.last %},{% endunless %}
-  {% endfor %}
+  {% endfor %},
+  {
+    "id": "/career/",
+    "title": "경력",
+    "url": {{ '/career/' | relative_url | jsonify }},
+    "content": {{ site.data.career | jsonify | jsonify }}
+  },
+  {
+    "id": "/activities/",
+    "title": "수상·활동",
+    "url": {{ '/activities/' | relative_url | jsonify }},
+    "content": {% capture activity_search_content %}{{ site.data.portfolio_recognition | jsonify }} {{ site.data.portfolio_activities | jsonify }} {{ site.data.portfolio_publications | jsonify }}{% endcapture %}{{ activity_search_content | jsonify }}
+  }
 ]

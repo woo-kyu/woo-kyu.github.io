@@ -4,6 +4,8 @@ title: "Anexton Luvo"
 year: 2026
 period: "2026.10–현재"
 topic: "AI 시스템"
+role: "Windows 앱·작업 화면·문서 처리·시험·배포"
+status: "개발 · 편집 시연과 자동 시험 기록"
 stack: ["C#", ".NET", "WPF", "WinForms", "Windows UI Automation"]
 summary: "PC의 프로그램에서 문서를 작성하고 결과를 확인하는 데스크톱 앱."
 description: "별도 Windows 작업 세션에서 앱을 조작하는 데스크톱 실행기."
@@ -23,7 +25,11 @@ cover: "/assets/images/projects/anexton/luvo-ai-work.webp"
 
 PC에 설치된 프로그램으로 파일을 읽고 문서를 작성하는 데스크톱 앱. 작업 화면과 결과 파일을 사용자가 확인한다.
 
-<nav class="case-nav" aria-label="Luvo 문서"><a href="#작업-시연">시연</a><a href="#요청부터-결과까지">작업 과정</a><a href="#결과를-확인하는-기준">결과 확인</a><a href="#개발-범위">개발 범위</a><a href="#최근-시험-기록">시험</a></nav>
+<nav class="case-nav" aria-label="Luvo 문서"><a href="#개발-사례">개발 사례</a><a href="#작업-시연">시연</a><a href="#요청부터-결과까지">작업 과정</a><a href="#개발-범위">개발 범위</a><a href="#최근-시험-기록">시험</a></nav>
+
+## 개발 사례
+
+{% include casework.html name="luvo" %}
 
 ## 작업 시연
 
@@ -111,10 +117,6 @@ PC에 설치된 프로그램으로 파일을 읽고 문서를 작성하는 데�
   <li><strong>위치</strong>행·열 제목과 입력 칸을 함께 확인한다.</li>
   <li><strong>저장</strong>저장한 작업본을 다시 열어 확인한다.</li>
 </ol>
-
-### 완료 표시를 별도로 검사한 이유
-
-개발 기록에는 입력 호출은 성공했지만 실제 입력 내용이 달랐던 사례가 있다. 따라서 도구의 성공 응답, 화면의 변화, 문서에 남은 결과를 구분해 시험한다. 세부 입력·판정 방식은 공개하지 않는다.
 
 ## 적용 범위
 

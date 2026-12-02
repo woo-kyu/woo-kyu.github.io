@@ -4,6 +4,8 @@ title: "주행 보조 차량"
 year: 2023
 period: "2023–2024 자료"
 topic: "컴퓨터 비전"
+role: "전기·전자·센서 처리·소프트웨어"
+status: "실차·축소형 차량 제작과 개별 기능 실험"
 stack: ["Python", "Jetson Xavier", "LaneNet", "YOLOv5", "LiDAR·카메라·초음파"]
 summary: "AI Trailer 축소형 시험차와 탑승형 차량의 센서·전자 제어·영상 인식."
 description: "AI Trailer 프로토타입의 센서 융합과 탑승형 차량의 조향·제동·영상 인식 실험."

@@ -1,7 +1,8 @@
 <article class="project-card">
-  {% if project.cover %}<a class="project-card__cover" href="{{ project.url | relative_url }}"><img src="{{ project.cover | relative_url }}" alt="{{ project.title | escape }} 자료" loading="lazy" /></a>{% endif %}
+  {% if project.cover %}<a class="project-card__cover" href="{{ project.url | relative_url }}"><img src="{{ project.cover | relative_url }}" alt="{{ project.title | escape }} 자료"{% if project.cover_position %} style="object-position:{{ project.cover_position | escape }}"{% endif %} loading="lazy" /></a>{% endif %}
   <p class="project-card__meta">{{ project.year }} / {{ project.topic }}</p>
   <h3><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>
   <p>{{ project.summary | escape }}</p>
+  {% if project.role %}<p class="project-card__role">담당: {{ project.role | escape }}</p>{% endif %}
   <p class="project-card__tech">{{ project.stack | join: ', ' }}</p>
 </article>

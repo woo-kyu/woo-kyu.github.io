@@ -1,10 +1,12 @@
 main:
-  - title: "문서 지도"
-    url: /
+  - title: "경력"
+    url: /career/
   - title: "프로젝트"
     url: /projects/
   - title: "수상·활동"
     url: /activities/
+  - title: "문서 지도"
+    url: /#document-map
   - title: "논문 리뷰"
     url: /reviews/
   - title: "검색"
@@ -16,7 +18,9 @@ docs:
   - title: "목록"
     children:
       - title: "문서 지도"
-        url: /
+        url: /#document-map
+      - title: "경력"
+        url: /career/
       - title: "프로젝트"
         url: /projects/
       - title: "수상·활동"
