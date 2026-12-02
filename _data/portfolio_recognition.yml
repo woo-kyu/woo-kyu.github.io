@@ -144,11 +144,13 @@
     "event": "2023 동남권 SCOUT SEA SCOUT Winning Star",
     "work": "동남권 창업교육 혁신 선도대학(SCOUT)",
     "date_label": "2023",
-    "basis": "상패",
-    "source_label": "보관 상패 사진",
-    "image": "/assets/images/projects/recognition/car-scout-2023.webp",
-    "image_kind": "상패",
-    "caption": "보관 상패 사진. 날짜는 확인 가능한 연도만 기재."
+    "basis": "시상식 사진·상패",
+    "source_label": "보관 시상식 사진과 상패",
+    "image": "/assets/images/activities/car-scout-ceremony-2023.webp",
+    "image_kind": "시상식 사진",
+    "caption": "2023 동남권 SCOUT SEA SCOUT Winning Star 장려상 시상식.",
+    "evidence_image": "/assets/images/projects/recognition/car-scout-2023.webp",
+    "evidence_label": "상패 원본"
   },
   {
     "id": "ar-capstone-2023",

@@ -65,7 +65,7 @@ toc: false
 <section id="evidence" class="activity-section"><h2>상장·행사 사진</h2>
   <p class="activity-source">상장·수료증이 없는 항목은 이력서 기록을 표시했다. 전시·발표 사진은 해당 활동의 자료다.</p>
   <div class="activity-evidence-grid">{% for record in site.data.portfolio_recognition %}{% if record.image and record.kind != '연수' %}
-    <section class="activity-evidence" id="evidence-{{ record.id }}"><h3>{{ record.event }}</h3><p>{{ record.date_label }} / {{ record.result }}</p>{% include portfolio-figure.html image=record.image title=record.caption kind=record.image_kind %}</section>
+    <section class="activity-evidence" id="evidence-{{ record.id }}"><h3>{{ record.event }}</h3><p>{{ record.date_label }} / {{ record.result }}</p>{% include portfolio-figure.html image=record.image title=record.caption kind=record.image_kind %}{% if record.evidence_image %}<p><a href="{{ record.evidence_image | relative_url }}" target="_blank" rel="noopener">{{ record.evidence_label }}</a></p>{% endif %}</section>
   {% endif %}{% endfor %}</div>
 </section>
 <p class="activity-source">기록 기준: 2025년 4월·6월, 2026년 10월·12월 이력서와 보관 상장·수료증·발표자료. 모의투자 부문 1위와 페스티벌 특별상, FOBI 통합 캡스톤 은상과 공과대학 장려상은 각각 별도 수상이다.</p>
