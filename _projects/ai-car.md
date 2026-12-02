@@ -68,7 +68,7 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 {% include road-scene.html name="center-line" image="/assets/images/projects/research/car-center-line.webp" label="중앙선" time="04:46" %}
 
-{% include road-scene.html name="crosswalk" image="/assets/images/projects/research/car-crosswalk.webp" label="횡단보도" time="05:40" %}
+{% include road-scene.html name="crosswalk" image="/assets/images/projects/research/car-crosswalk-0554.webp" label="횡단보도" time="05:54" %}
 
 ### 차선 인식 실험
 
@@ -100,4 +100,4 @@ YOLOv5 nano의 사전학습 모델로 전방 객체를 탐지했다. 지정 구�
 
 최종 보고서 시점에는 수동 주행과 개별 제어를 확인했다. 주행 보조 시스템 전체는 완성되지 않았다. 원본의 완료 범위를 넘어 자율주행 성능이나 안전성을 주장하지 않는다.
 
-자료: 「캡스톤 디자인 2023」 최종 결과 보고서, 11~16쪽·22~27쪽. 도로 장면은 보관 주행 영상의 02:04·04:46·05:40에서 발췌했다. 위치 표시는 설명용이며 인식 성능을 측정한 결과가 아니다.
+자료: 「캡스톤 디자인 2023」 최종 결과 보고서, 11~16쪽·22~27쪽. 도로 장면은 보관 주행 영상의 02:04·04:46·05:54에서 발췌했다. 위치 표시는 설명용이며 인식 성능을 측정한 결과가 아니다.
