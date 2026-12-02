@@ -15,5 +15,6 @@ author_profile: false
 {% for year in years %}<section class="project-year" id="year-{{ year.name }}"><h3>{{ year.name }}</h3><div class="project-grid">{% assign year_projects = year.items | sort: 'order' %}{% for project in year_projects %}{% include project-card.html %}{% endfor %}</div></section>{% endfor %}
 </section>
 <section id="recognition"><h2>수상·활동</h2>
-<div class="case-grid">{% for record in site.data.portfolio_recognition %}{% assign record_project = site.projects | where: 'slug', record.project | first %}{% if record_project %}<article class="case-panel"><h3>{{ record.result }}</h3><p>{{ record.event }}<br>{{ record.date_label }}</p><p><a href="{{ record_project.url | relative_url }}#{% if record.kind == '수료' %}활동-기록{% else %}수상-기록{% endif %}">{{ record_project.title }} · 증빙</a></p></article>{% endif %}{% endfor %}</div>
+{% include recognition-summary.html %}
+<p><a href="{{ '/activities/' | relative_url }}">수상·선정·연수·연구 활동 전체 기록 →</a></p>
 </section>

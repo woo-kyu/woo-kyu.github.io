@@ -1,0 +1,10 @@
+- year: 2023
+  title: 2D 그림에서 3D 객체 변환에 의한 AR 시스템 개발
+  venue: 한국정보처리학회
+  role: 공동저자
+  project: drawing-to-ar
+- year: 2023
+  title: Food2Vec 모델을 활용한 재료의 유사성 및 음식 추천
+  venue: 한국멀티미디어학회
+  role: 공동저자
+  project: food2vec

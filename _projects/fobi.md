@@ -25,12 +25,15 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 
 카메라·LiDAR 기반 보행 보조 장치와 영상 방향 분류 실험.
 
+{% include recognition-summary.html project="fobi" limit=3 %}
+
 
 <div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 내용 |
 | --- | --- |
 | 기간 | 2024년 |
+| 역할 | 4인 팀의 기술 개발·구현 리드 · 이력서 기준 |
 | 목표 | 환경 인지 후 이동 방향 전달 |
 | 입력 | 보행 영상, 거리, 자세 정보 |
 | 판단 | RIGHT, LEFT, GO, STOP |

@@ -3,6 +3,8 @@ main:
     url: /
   - title: "프로젝트"
     url: /projects/
+  - title: "수상·활동"
+    url: /activities/
   - title: "논문 리뷰"
     url: /reviews/
   - title: "검색"
@@ -17,6 +19,8 @@ docs:
         url: /
       - title: "프로젝트"
         url: /projects/
+      - title: "수상·활동"
+        url: /activities/
       - title: "카테고리"
         url: /categories/
 counts:

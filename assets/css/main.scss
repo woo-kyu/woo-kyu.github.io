@@ -253,3 +253,52 @@ a:hover,a:focus-visible { color:var(--ink); }
 #recognition { scroll-margin-top:6rem; }
 @media(max-width:650px) { .portfolio-demo-frame { height:880px; } }
 @media print { .portfolio-demo-frame { display:none; } }
+
+/* Awards, programs, and experience */
+.recognition-home { border-top:1px solid var(--line); margin-top:2rem; padding:2.5rem 0 1rem; }
+.recognition-summary { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin:1.2rem 0 2rem; }
+.recognition-card { display:flex; flex-direction:column; gap:.55rem; border:1px solid var(--line); border-radius:8px; padding:1.15rem; background:var(--surface); text-decoration:none; font-size:.95rem; line-height:1.65; }
+.recognition-card:hover { background:var(--tint); }
+.recognition-card strong { color:var(--ink); font-size:1.4rem; line-height:1.4; }
+.recognition-card__meta,.recognition-card small { color:var(--muted); font-size:.82rem; }
+.record-kind { display:inline-block; font-size:.8rem; color:var(--muted); border:1px solid var(--line); border-radius:4px; padding:.2rem .4rem; vertical-align:middle; }
+.activity-categories { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.7rem; margin:1.5rem 0; }
+.activity-categories a { display:flex; flex-direction:column; gap:.25rem; border:1px solid var(--line); border-radius:8px; padding:1rem; text-decoration:none; }
+.activity-categories strong { color:var(--ink); font-size:1.8rem; font-variant-numeric:tabular-nums; }
+.activity-categories span { font-size:.85rem; color:var(--muted); }
+.activity-years { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin:2rem 0 3rem; gap:1rem; }
+.activity-years a { display:flex; flex-direction:column; gap:.5rem; padding:.4rem 0 .4rem 1rem; border-left:2px solid var(--line); text-decoration:none; }
+.activity-years b { font-size:1.15rem; }
+.activity-years span { font-size:.85rem; color:var(--muted); }
+.activity-section { padding:1.5rem 0; scroll-margin-top:5rem; }
+.activity-section h2 { margin-top:.5rem; }
+.activities-page [id],.recognition-record { scroll-margin-top:6rem; }
+.activity-table { width:100%; max-width:100%; overflow-x:auto; border:1px solid var(--line); border-radius:8px; margin:1.25rem 0; }
+.activity-table table { display:table; width:100%; min-width:680px; margin:0; font-size:.95rem; line-height:1.65; }
+.activity-table th { padding:.8rem; background:#254a3a; color:var(--ink); text-align:left; border-color:var(--line); }
+.activity-table td { padding:.9rem .8rem; vertical-align:top; border-color:var(--line); overflow-wrap:anywhere; }
+.activity-table tbody tr:nth-child(even) { background:#18372b; }
+.activity-table tr:target { background:var(--tint); box-shadow:inset 3px 0 var(--accent); }
+.activity-table td:nth-child(2) { min-width:120px; }
+.activity-table td:nth-child(3) { min-width:245px; }
+.activity-table td:nth-child(4) { min-width:155px; }
+.activity-table small { display:block; color:var(--muted); font-size:.78rem; margin-top:.4rem; }
+.activity-table__date { white-space:nowrap; font-variant-numeric:tabular-nums; }
+.activity-table__project { display:inline-block; margin-top:.5rem; font-size:.85rem; }
+.activity-source { color:var(--muted); font-size:.84rem; line-height:1.7; }
+.activity-timeline { list-style:none; padding:0; margin:1rem 0; }
+.activity-timeline > li { display:grid; grid-template-columns:155px minmax(0,1fr); gap:1.5rem; border-top:1px solid var(--line); padding:1.5rem 0; }
+.activity-timeline__period { color:var(--accent-dark); font-size:.9rem; font-variant-numeric:tabular-nums; margin:0; }
+.activity-timeline h3 { font-size:1.2rem; margin:0 0 .5rem; }
+.activity-timeline p { font-size:.98rem; margin-bottom:.8rem; }
+.activity-timeline .activity-timeline__role { font-size:.9rem; color:var(--muted); }
+.activity-project-links { display:flex; flex-wrap:wrap; gap:.5rem 1rem; margin-bottom:.8rem; font-size:.88rem; }
+.activity-photo-grid,.activity-evidence-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem; margin-top:2rem; }
+.activity-photo-grid h3,.activity-evidence h3 { font-size:1.05rem; line-height:1.6; margin-top:0; }
+.activity-evidence > p { color:var(--muted); font-size:.9rem; }
+.activity-photo-grid .portfolio-figure,.activity-evidence .portfolio-figure { margin-top:1rem; }
+.activity-table:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+@media print { .activity-table small,.activity-categories span,.activity-years span,.activity-timeline__period,.activity-timeline .activity-timeline__role,.record-kind { color:#333 !important; } }
+@media(max-width:900px) { .recognition-summary { grid-template-columns:repeat(2,minmax(0,1fr)); } .activity-categories { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:650px) { .recognition-summary { grid-template-columns:1fr; } .activity-categories { grid-template-columns:repeat(2,minmax(0,1fr)); } .activity-years { grid-template-columns:repeat(2,minmax(0,1fr)); } .activity-timeline > li { grid-template-columns:1fr; gap:.7rem; } .activity-photo-grid,.activity-evidence-grid { grid-template-columns:1fr; } }
+@media print { .recognition-summary { grid-template-columns:repeat(3,minmax(0,1fr)); } .recognition-card,.activity-categories a { background:white; color:black; border-color:#777; break-inside:avoid; } .recognition-card strong,.activity-categories strong { color:black; } .recognition-card span,.recognition-card small,.activity-source { color:#333; } .activity-table { overflow:visible; } .activity-table table { min-width:0; font-size:9pt; } .activity-table th,.activity-table td,.activity-table tr { background:white !important; color:black; border-color:#777; } .activity-photo-grid,.activity-evidence-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .activity-evidence { break-inside:avoid; } }

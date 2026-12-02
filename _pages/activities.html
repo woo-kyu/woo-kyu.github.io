@@ -1,0 +1,73 @@
+---
+layout: single
+title: "수상·활동"
+description: "수상, 대회 선정, 해외 연수와 연구·산학·실무 활동 기록."
+permalink: /activities/
+author_profile: false
+read_time: false
+show_date: false
+comments: false
+share: false
+related: false
+toc: false
+---
+<div class="activities-page">
+{% assign awards = site.data.portfolio_recognition | where: 'kind', '수상' %}
+{% assign selections = site.data.portfolio_recognition | where: 'kind', '선정' %}
+{% assign programs = site.data.portfolio_recognition | where: 'kind', '연수' %}
+<nav class="activity-categories" aria-label="수상·활동 분류">
+  <a href="#awards"><strong>{{ awards.size }}</strong><span>수상</span></a>
+  <a href="#selections"><strong>{{ selections.size }}</strong><span>선정</span></a>
+  <a href="#programs"><strong>{{ programs.size }}</strong><span>해외 연수</span></a>
+  <a href="#experience"><strong>{{ site.data.portfolio_activities.size }}</strong><span>연구·실무·대회</span></a>
+  <a href="#publications"><strong>{{ site.data.portfolio_publications.size }}</strong><span>공동저자 논문</span></a>
+</nav>
+
+<nav class="activity-years" aria-label="연도별 활동">
+  <a href="#formula-ev"><b>2022</b><span>연구·전기차</span></a>
+  <a href="#car-innovation-2023"><b>2023</b><span>교육키트·AR·논문</span></a>
+  <a href="#fobi-capstone-silver-2024"><b>2024</b><span>FOBI·해외 연수</span></a>
+  <a href="#mock-investment-2025"><b>2025</b><span>모의투자·미국 실무</span></a>
+</nav>
+
+<section id="awards" class="activity-section"><h2>수상</h2>
+  {% include recognition-table.html kind="수상" %}
+</section>
+<section id="selections" class="activity-section"><h2>선정</h2>
+  {% include recognition-table.html kind="선정" %}
+</section>
+<section id="programs" class="activity-section"><h2>해외 연수·발표</h2>
+  {% include recognition-table.html kind="연수" %}
+  <div class="activity-photo-grid">
+  {% for record in programs %}{% if record.image %}<section id="evidence-{{ record.id }}"><h3>{{ record.event }}</h3>{% include portfolio-figure.html image=record.image title=record.caption kind=record.image_kind %}</section>{% endif %}{% endfor %}
+  </div>
+</section>
+
+<section id="experience" class="activity-section"><h2>연구·산학·실무·대회</h2>
+  <ol class="activity-timeline">
+  {% for activity in site.data.portfolio_activities %}
+    <li id="{{ activity.id }}">
+      <p class="activity-timeline__period">{{ activity.period }}</p>
+      <div><h3>{{ activity.title }}</h3><p class="activity-timeline__role">{{ activity.role }}</p><p>{{ activity.description }}</p>
+      {% if activity.projects %}<div class="activity-project-links">{% for slug in activity.projects %}{% assign activity_project = site.projects | where: 'slug', slug | first %}{% if activity_project %}<a href="{{ activity_project.url | relative_url }}">{{ activity_project.title }} →</a>{% endif %}{% endfor %}</div>{% endif %}
+      <small class="activity-source">근거: {{ activity.source_label }}</small></div>
+    </li>
+  {% endfor %}
+  </ol>
+</section>
+
+<section id="publications" class="activity-section"><h2>논문</h2>
+  <div class="case-grid">{% for paper in site.data.portfolio_publications %}{% assign paper_project = site.projects | where: 'slug', paper.project | first %}
+    <article class="case-panel"><p class="activity-source">{{ paper.year }} / {{ paper.venue }} / {{ paper.role }}</p><h3>{{ paper.title }}</h3><p><a href="{{ paper_project.url | relative_url }}">연구 내용과 결과 →</a></p></article>
+  {% endfor %}</div>
+</section>
+
+<section id="evidence" class="activity-section"><h2>상장·행사 사진</h2>
+  <p class="activity-source">상장·수료증이 없는 항목은 이력서 기록을 표시했다. 전시·발표 사진은 해당 활동의 자료다.</p>
+  <div class="activity-evidence-grid">{% for record in site.data.portfolio_recognition %}{% if record.image and record.kind != '연수' %}
+    <section class="activity-evidence" id="evidence-{{ record.id }}"><h3>{{ record.event }}</h3><p>{{ record.date_label }} / {{ record.result }}</p>{% include portfolio-figure.html image=record.image title=record.caption kind=record.image_kind %}</section>
+  {% endif %}{% endfor %}</div>
+</section>
+<p class="activity-source">기록 기준: 2025년 4월·6월, 2026년 10월·12월 이력서와 보관 상장·수료증·발표자료. 모의투자 부문 1위와 페스티벌 특별상, FOBI 통합 캡스톤 은상과 공과대학 장려상은 각각 별도 수상이다.</p>
+<p><a href="{{ '/projects/' | relative_url }}">프로젝트 목록</a> / <a href="{{ '/' | relative_url }}">문서 지도</a></p>
+</div>

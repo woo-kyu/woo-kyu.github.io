@@ -11,11 +11,15 @@
       <header class="site-intro">
         <h1>Wookyu Jang</h1>
         <p>포트폴리오 및 개인 리뷰 블로그</p>
-        <div class="profile-links"><a href="{{ '/projects/' | relative_url }}">프로젝트</a><a href="{{ '/reviews/' | relative_url }}">논문 리뷰</a><a href="https://www.linkedin.com/in/wookyu-jang-522660313/">LinkedIn</a><a href="tel:+821059599909">+82 10 5959 9909</a></div>
+        <div class="profile-links"><a href="{{ '/projects/' | relative_url }}">프로젝트</a><a href="{{ '/activities/' | relative_url }}">수상·활동</a><a href="{{ '/reviews/' | relative_url }}">논문 리뷰</a><a href="https://www.linkedin.com/in/wookyu-jang-522660313/">LinkedIn</a><a href="tel:+821059599909">+82 10 5959 9909</a></div>
       </header>
       <section class="project-summary" aria-labelledby="project-heading">
         <div class="index-heading"><h2 id="project-heading">프로젝트</h2><a href="{{ '/projects/' | relative_url }}">전체 목록</a></div>
         <div class="project-grid">{% assign featured_projects = site.projects | where: 'featured', true | sort: 'order' %}{% for project in featured_projects %}{% include project-card.html %}{% endfor %}</div>
+      </section>
+      <section class="recognition-home" aria-labelledby="recognition-heading">
+        <div class="index-heading"><h2 id="recognition-heading">수상·활동</h2><a href="{{ '/activities/' | relative_url }}">전체 기록</a></div>
+        {% include recognition-summary.html %}
       </section>
       <h2 class="map-title">문서 지도</h2>
       <nav class="map-nav" aria-label="문서 지도 주제">

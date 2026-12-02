@@ -1,8 +1,9 @@
 {% assign records = site.data.portfolio_recognition | where: "project", include.project %}
+{% if include.kind %}{% assign records = records | where: 'kind', include.kind %}{% endif %}
 {% for record in records %}
-<section class="recognition-record">
-  <h3>{{ record.result }} · {{ record.event }}</h3>
-  <p>{{ record.date_label }} / {{ record.work }}</p>
-  {% include portfolio-figure.html image=record.image title=record.caption kind=record.kind %}
+<section class="recognition-record" id="record-{{ record.id }}">
+  <h3><span class="record-kind">{{ record.kind }}</span> {{ record.result }} · {{ record.event }}</h3>
+  <p>{{ record.date_label }} / {{ record.work }}<br><small>근거: {{ record.basis }}</small></p>
+  {% if record.image %}{% include portfolio-figure.html image=record.image title=record.caption kind=record.image_kind %}{% endif %}
 </section>
 {% endfor %}

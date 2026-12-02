@@ -153,9 +153,13 @@ YOLOv5 nano의 사전학습 모델로 전방 객체를 탐지했다. 지정 구�
 
 ## 수상 기록
 
-{% include portfolio-recognition.html project="ai-car" %}
+{% include portfolio-recognition.html project="ai-car" kind="수상" %}
 
 혁신상의 출품작은 「자율주행 자동차 교육키트」다. 수상 기록과 실차의 주행 성능 검증은 별개다.
+
+## 연수·발표
+
+{% include portfolio-recognition.html project="ai-car" kind="연수" %}
 
 ## 자료
 

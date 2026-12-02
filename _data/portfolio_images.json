@@ -162,5 +162,13 @@
   "/assets/images/projects/ari/example-screen.jpg": {
     "width": 1265,
     "height": 1431
+  },
+  "/assets/images/activities/scout-singapore.webp": {
+    "width": 696,
+    "height": 399
+  },
+  "/assets/images/activities/fobi-festival-2024.webp": {
+    "width": 768,
+    "height": 1024
   }
 }

@@ -1,0 +1,13 @@
+{% assign summary_records = site.data.portfolio_recognition | where: 'highlight', true %}
+{% if include.project %}{% assign summary_records = summary_records | where: 'project', include.project %}{% endif %}
+{% assign summary_limit = include.limit | default: 6 %}
+<div class="recognition-summary">
+{% for record in summary_records limit:summary_limit %}
+  <a class="recognition-card" href="{{ '/activities/' | relative_url }}#{{ record.id }}">
+    <span class="recognition-card__meta">{{ record.date_label }} / {{ record.kind }}</span>
+    <strong>{{ record.result }}</strong>
+    <span>{{ record.event }}</span>
+    <small>{{ record.work }}</small>
+  </a>
+{% endfor %}
+</div>
