@@ -60,7 +60,18 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 ## 차선 인식과 조향
 
-{% include portfolio-figure.html image="/assets/images/projects/research/car-lane-detection.png" title="영상의 차선 검출 결과. 최종 결과 보고서 25쪽." kind="보고서·논문 원본 그림" %}
+### 정지선·중앙선·횡단보도
+
+보관 주행 영상에서 인식 대상이 보이는 장면을 골랐다. 색상 선은 대상 위치를 설명하기 위해 추가했다. 당시 모델의 검출 결과와는 구분한다.
+
+{% include road-scene.html name="stop-line" image="/assets/images/projects/research/car-stop-line.webp" label="정지선" time="02:04" %}
+
+{% include road-scene.html name="center-line" image="/assets/images/projects/research/car-center-line.webp" label="중앙선" time="04:46" %}
+
+{% include road-scene.html name="crosswalk" image="/assets/images/projects/research/car-crosswalk.webp" label="횡단보도" time="05:40" %}
+
+### 차선 인식 실험
+
 
 <ol class="visual-steps"><li><strong>영상 취득</strong>카메라로 진행 방향의 차선을 읽는다.</li><li><strong>차선 검출</strong>사전학습 LaneNet으로 차선을 검출한다.</li><li><strong>조향 계산</strong>기준 지점과 양쪽 차선의 간격을 비교한다.</li><li><strong>예외 처리</strong>차선을 잃거나 검출이 불안정하면 조향 권한을 해제한다.</li></ol>
 
@@ -89,4 +100,4 @@ YOLOv5 nano의 사전학습 모델로 전방 객체를 탐지했다. 지정 구�
 
 최종 보고서 시점에는 수동 주행과 개별 제어를 확인했다. 주행 보조 시스템 전체는 완성되지 않았다. 원본의 완료 범위를 넘어 자율주행 성능이나 안전성을 주장하지 않는다.
 
-자료: 「캡스톤 디자인 2023」 최종 결과 보고서, 11~16쪽·22~27쪽. 원본 그림의 인물·접속 정보가 없는 기술 장면만 사용했다.
+자료: 「캡스톤 디자인 2023」 최종 결과 보고서, 11~16쪽·22~27쪽. 도로 장면은 보관 주행 영상의 02:04·04:46·05:40에서 발췌했다. 위치 표시는 설명용이며 인식 성능을 측정한 결과가 아니다.

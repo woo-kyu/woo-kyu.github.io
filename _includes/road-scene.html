@@ -1,0 +1,20 @@
+{% assign scene_id = 'car-scene-' | append: include.name %}
+<figure class="portfolio-figure" id="{{ scene_id }}">
+  <a href="{{ include.image | relative_url }}" target="_blank" rel="noopener" aria-label="{{ include.label | escape }} 원본 사진">
+    <svg class="road-scene" viewBox="0 0 2400 1080" width="2400" height="1080" role="img" aria-labelledby="{{ scene_id }}-title {{ scene_id }}-description">
+      <title id="{{ scene_id }}-title">{{ include.label }}의 위치를 표시한 주행 장면</title>
+      <desc id="{{ scene_id }}-description">보관 주행 영상 {{ include.time }}. 색상 선은 인식 대상을 설명하기 위해 추가한 위치 표시다.</desc>
+      <image href="{{ include.image | relative_url }}" width="2400" height="1080" />
+      <g fill="none" stroke="#67f0c1" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+        {% case include.name %}
+        {% when 'stop-line' %}<polygon points="550,550 1565,580 1590,642 520,610" fill="#67f0c1" fill-opacity=".12" /><path d="M580,180 L900,180 L1080,575" />
+        {% when 'center-line' %}<path d="M45,1055 L410,720 L605,540 L820,365 L1038,215" /><path d="M580,180 L740,180 L820,365" />
+        {% when 'crosswalk' %}<polygon points="20,310 1290,335 1640,600 20,600" fill="#67f0c1" fill-opacity=".1" /><path d="M580,180 L1050,180 L1170,460" />
+        {% endcase %}
+      </g>
+      <rect x="70" y="70" width="520" height="160" rx="20" fill="#10291f" stroke="#67f0c1" stroke-width="5" />
+      <text x="115" y="180" font-size="86" font-weight="700" fill="#fff">{{ include.label }}</text>
+    </svg>
+  </a>
+  <figcaption><span class="figure-kind">원본 주행 영상 · 대상 위치 표시</span>{{ include.label }}. {{ include.time }} 장면. <a href="{{ include.image | relative_url }}" target="_blank" rel="noopener">원본 사진</a></figcaption>
+</figure>

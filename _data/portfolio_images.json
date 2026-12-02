@@ -110,5 +110,17 @@
   "/assets/diagrams/fobi.svg": {
     "width": 990,
     "height": 445
+  },
+  "/assets/images/projects/research/car-stop-line.webp": {
+    "width": 2400,
+    "height": 1080
+  },
+  "/assets/images/projects/research/car-center-line.webp": {
+    "width": 2400,
+    "height": 1080
+  },
+  "/assets/images/projects/research/car-crosswalk.webp": {
+    "width": 2400,
+    "height": 1080
   }
 }
