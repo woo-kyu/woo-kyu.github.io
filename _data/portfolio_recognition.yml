@@ -83,10 +83,10 @@
     "result": "기술사업화 연수 수료",
     "event": "KIC DC Tech Frontier Program",
     "work": "George Washington University · Washington, D.C.",
-    "date_label": "2024.07.26",
+    "date_label": "2024",
     "image": "/assets/images/projects/recognition/kic-completion-2024.webp",
     "image_kind": "수료증",
-    "caption": "George Washington University·KIC Washington D.C. 수료증. 2024년 7월 미국 기술사업화 연수."
+    "caption": "George Washington University·KIC Washington D.C. 수료증. 2024년 미국 기술사업화 연수."
   },
   {
     "id": "scout-singapore-2024",
@@ -96,7 +96,7 @@
     "result": "싱가포르 연수·IR 발표",
     "event": "SCOUT 해외 연수",
     "work": "교육 프로그램 이수와 프로젝트 발표",
-    "date_label": "2024.02",
+    "date_label": "2024",
     "image": "/assets/images/activities/scout-singapore.webp",
     "image_kind": "발표 사진",
     "caption": "싱가포르 SCOUT 프로그램의 프로젝트 발표."
@@ -109,7 +109,7 @@
     "result": "혁신상",
     "event": "2023 창업 아이디어 통합 경진대회",
     "work": "자율주행 자동차 교육키트 · Rainbow Dice",
-    "date_label": "2023.11.08",
+    "date_label": "2023",
     "image": "/assets/images/projects/recognition/car-innovation-2023.webp",
     "image_kind": "상장",
     "caption": "지능형로봇 혁신융합대학사업단 발급 상장.",
@@ -138,7 +138,7 @@
     "result": "우수상",
     "event": "2023 한미르 캡스톤 디자인 경진대회",
     "work": "아이들이 그리는 바다세상! · 뿌꾸팬클럽",
-    "date_label": "2023.09.13",
+    "date_label": "2023",
     "image": "/assets/images/projects/recognition/ar-capstone-2023.webp",
     "image_kind": "상장",
     "caption": "부경대학교 공과대학장 발급 상장. 개발 연도 2022년, 수상 연도 2023년.",
