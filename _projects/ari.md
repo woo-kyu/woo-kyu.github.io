@@ -2,7 +2,7 @@
 layout: project
 title: "Ari Korea"
 year: 2026
-period: "2026 · 확인 코드 v0.4.12"
+period: "2026"
 topic: "AI 시스템"
 role: "기사 처리·API·웹 화면 개발"
 status: "서비스 코드·가상 데이터 시연"

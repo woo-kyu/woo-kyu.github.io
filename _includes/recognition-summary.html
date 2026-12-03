@@ -1,7 +1,7 @@
 {% assign summary_records = site.data.portfolio_recognition | where: 'highlight', true %}
 {% if include.project %}{% assign summary_records = summary_records | where: 'project', include.project %}{% endif %}
 {% assign summary_limit = include.limit | default: 6 %}
-{% if include.compact %}<nav class="recognition-inline" aria-label="관련 수상·활동">{% for record in summary_records limit:summary_limit %}<a href="{{ '/activities/' | relative_url }}#{{ record.id }}">{{ record.kind }} · {{ record.result }}</a>{% endfor %}</nav>{% else %}
+{% if include.compact %}<nav class="recognition-inline" aria-label="관련 수상·활동">{% for record in summary_records limit:summary_limit %}<a href="{{ '/activities/' | relative_url }}#{{ record.id }}">{{ record.kind }} · {{ record.result }}{% if record.status %} · {{ record.status }}{% endif %}</a>{% endfor %}</nav>{% else %}
 <div class="recognition-summary">
 {% for record in summary_records limit:summary_limit %}
   <a class="recognition-card" href="{{ '/activities/' | relative_url }}#{{ record.id }}">
@@ -9,6 +9,7 @@
     <strong>{{ record.result }}</strong>
     <span>{{ record.event }}</span>
     <small>{{ record.work }}</small>
+    {% if record.status %}<small>{{ record.status }}</small>{% endif %}
   </a>
 {% endfor %}
 </div>

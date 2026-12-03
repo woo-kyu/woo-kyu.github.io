@@ -15,7 +15,7 @@
   role: 산학협력 프로젝트 인턴 · 학생 개발팀 리더
   description: 개발 일정·진행 상황 정리. 전공별 작업 조율과 대외 기술 보고 수행.
 - id: dacon-traffic
-  period: 2023.10–2023.11
+  period: 2023.11–2023.12
   title: 대구 교통사고 피해 예측 AI 경진대회
   role: 팀장 · 데이터 분석·모델 실험
   description: 대회 데이터 EDA와 XGBoost 기반 예측 모델 실험 수행

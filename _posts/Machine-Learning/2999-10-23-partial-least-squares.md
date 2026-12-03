@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Partial Least Squares (PLS, 부분 최소 제곱법)"
 toc_label: Partial Least Squares (PLS, 부분 최소 제곱법)

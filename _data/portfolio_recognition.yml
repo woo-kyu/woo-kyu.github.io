@@ -53,7 +53,8 @@
     "event": "도전! K-Startup 2024",
     "work": "시각장애인 보행 보조 기술",
     "date_label": "2024",
-    "highlight": true
+    "highlight": true,
+    "status": "미국 취업으로 중단"
   },
   {
     "id": "fobi-icorps-2024",
@@ -77,10 +78,11 @@
     "project": "fobi",
     "year": 2024,
     "kind": "선정",
-    "result": "예비 선정",
+    "result": "예선 합격",
     "event": "학생 창업유망팀 300+",
     "work": "교육부 주최 · FOBI",
-    "date_label": "2024"
+    "date_label": "2024",
+    "status": "미국 취업으로 중단"
   },
   {
     "id": "scout-singapore-2024",

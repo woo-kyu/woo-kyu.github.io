@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: Pooling Layer 
 toc_label: Pooling Layer

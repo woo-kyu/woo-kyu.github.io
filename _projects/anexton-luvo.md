@@ -39,7 +39,7 @@ PC에 설치된 프로그램을 통한 파일 읽기·문서 작성용 데스크
 </video>
 <div class="video-chapters" aria-label="시연 장면"><button type="button" data-video-target="luvo-workflow" data-video-chapter="8">0:08 요청</button><button type="button" data-video-target="luvo-workflow" data-video-chapter="16">0:16 자료</button><button type="button" data-video-target="luvo-workflow" data-video-chapter="32">0:32 AI 작업</button><button type="button" data-video-target="luvo-workflow" data-video-chapter="40">0:40 결과</button><button type="button" data-video-target="luvo-workflow" data-video-chapter="48">0:48 값 대조</button></div>
 
-<div class="case-note">2026-10 촬영 편집본. 무음, 약 59초. 실제 실행 녹화·재현 장면 포함. 구간별 편집 영상으로 전체 작업 시간과 구분. 최근 시험 기록은 하단 참조.</div>
+<div class="case-note">2026.10 시연 편집본. 무음, 약 59초. 실제 실행 녹화·재현 장면 포함. 구간별 편집 영상으로 전체 작업 시간과 구분. 최근 시험 기록은 하단 참조.</div>
 
 ### 시연에서 맡긴 일
 

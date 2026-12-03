@@ -2,7 +2,7 @@
 layout: "project"
 title: "주행 보조 차량"
 year: 2023
-period: "2023–2024 자료"
+period: "2023–2024"
 topic: "컴퓨터 비전"
 role: "전기·전자·센서 처리·소프트웨어"
 status: "실차·축소형 차량 제작과 개별 기능 실험"

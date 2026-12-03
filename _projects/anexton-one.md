@@ -1,7 +1,7 @@
 ---
 layout: "project"
 title: "Anexton One"
-year: 2026
+year: 2025
 topic: "AI 시스템"
 role: "1인 개발 · 제품 설계·백엔드·웹·배포·운영"
 status: "개발·파일럿 운영 · 화면은 UI 시안"
