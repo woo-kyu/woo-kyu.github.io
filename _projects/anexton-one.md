@@ -31,19 +31,19 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
 
 {% include casework.html name="one" %}
 
-<p class="career-source">자료: 2026.10 경력기술서·정정 근거표, 2026.12 이력서. 내부 프롬프트·모델 설정·판정 규칙은 공개하지 않는다.</p>
+<p class="career-source">자료: 2026.10 경력기술서·정정 근거표, 2026.12 이력서. 내부 프롬프트·모델 설정·판정 규칙 비공개.</p>
 
 ## 제품 화면
 
 {% include portfolio-gallery.html name="one" title="Anexton One 제품 화면" %}
 
-화면은 제품 구성을 설명하기 위한 UI 시안이다. 파일·인물·수치는 예시 데이터다. 아래 평가 기록과 화면 자료의 제작 시점은 다르다.
+제품 구성 설명용 UI 시안. 파일·인물·수치는 예시 데이터. 평가 기록과 화면 자료의 제작 시점 별도.
 
 <div class="case-grid">
-  <section class="case-panel"><h3>파일</h3><p>업무 자료를 찾아 작업에 연결한다. 사용자의 파일 접근 범위를 유지한다.</p></section>
-  <section class="case-panel"><h3>문서 질의</h3><p>자료에 질문한다. 답변과 근거 문서를 함께 확인한다.</p></section>
-  <section class="case-panel"><h3>AI 직원</h3><p>반복할 작업과 입력 자료를 지정한다. 진행 상태와 결과를 확인한다.</p></section>
-  <section class="case-panel"><h3>작업 공간</h3><p>파일·질문·일정을 한 화면에서 다룬다. PC 프로그램 작업은 Luvo 문서에서 설명한다.</p></section>
+  <section class="case-panel"><h3>파일</h3><p>업무 자료 검색·연결. 사용자별 파일 접근 범위 유지.</p></section>
+  <section class="case-panel"><h3>문서 질의</h3><p>자료 기반 질의. 답변과 근거 문서의 동시 확인.</p></section>
+  <section class="case-panel"><h3>AI 직원</h3><p>반복 작업·입력 자료 지정. 진행 상태와 결과 확인.</p></section>
+  <section class="case-panel"><h3>작업 공간</h3><p>파일·질문·일정의 통합 화면. PC 프로그램 작업은 Luvo 문서 참조.</p></section>
 </div>
 
 <details class="case-details" id="usage-details" markdown="1">
@@ -54,13 +54,13 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
 {% include project-diagram.html name="anexton-one" title="자료 선택부터 결과 검토까지" %}
 
 <ol class="visual-steps">
-  <li><strong>자료 선택</strong>질문이나 작성에 사용할 파일을 고른다.</li>
-  <li><strong>요청 작성</strong>목표, 기간, 항목, 결과 형식을 정한다.</li>
-  <li><strong>결과 확인</strong>답변 또는 작성한 파일을 확인한다.</li>
-  <li><strong>원문 대조</strong>중요한 값과 빠진 항목을 입력 자료와 비교한다.</li>
+  <li><strong>자료 선택</strong>질문·작성 대상 파일 선택</li>
+  <li><strong>요청 작성</strong>목표·기간·항목·결과 형식 지정</li>
+  <li><strong>결과 확인</strong>답변·작성 파일 확인</li>
+  <li><strong>원문 대조</strong>주요 값·누락 항목의 입력 자료 대조</li>
 </ol>
 
-### 요청할 때 정할 것
+### 요청 항목
 
 <div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="작업 요청 항목">
 
@@ -76,15 +76,15 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
 
 ## 업무 예시
 
-다음은 화면의 기능을 이해하기 위한 작업 구성 예다. 고객 자료나 실제 업무 성과를 인용한 사례가 아니다.
+화면 기능 설명용 작업 예시. 고객 자료·실제 업무 성과 미사용.
 
 ### 01 · 문서를 읽고 근거 확인
 
 {% include portfolio-figure.html image="/assets/images/projects/anexton/one-answer.webp" title="답변과 근거 문서를 함께 확인하는 화면 구성." kind="UI 시안 · 예시 데이터" %}
 
 <div class="case-grid">
-  <section class="case-panel"><h3>입력</h3><p>업무 파일과 질문. 대상 기간이나 문서를 함께 지정한다.</p></section>
-  <section class="case-panel"><h3>결과</h3><p>질문에 대한 답과 확인할 원문. 자료가 부족한 부분은 별도로 확인한다.</p></section>
+  <section class="case-panel"><h3>입력</h3><p>업무 파일·질문과 대상 기간·문서 지정.</p></section>
+  <section class="case-panel"><h3>결과</h3><p>질문에 대한 답과 근거 원문. 자료 부족 항목의 별도 확인.</p></section>
 </div>
 
 <div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="문서 질의 결과 확인">
@@ -103,32 +103,32 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
 
 {% include portfolio-figure.html image="/assets/images/projects/anexton/one-agent-task.webp" title="입력 자료, 작업 순서, 결과 미리보기를 배치한 화면." kind="UI 시안 · 예시 데이터" %}
 
-예: 여러 견적서의 품목·수량·금액을 비교표로 정리한다. 사용자에게 필요한 것은 파일 생성 여부뿐 아니라 비교 기준과 값의 일치다.
+작업 예시: 여러 견적서의 품목·수량·금액 비교표 작성. 검토 기준: 파일 생성 여부, 비교 기준과 값의 일치.
 
 <ol class="visual-steps">
-  <li><strong>비교 기준</strong>같은 품목·수량·세금 기준을 사용할지 정한다.</li>
-  <li><strong>결과 양식</strong>업체·항목·단위·합계가 들어갈 표를 정한다.</li>
-  <li><strong>미리보기</strong>작성 범위와 빠진 자료를 확인한다.</li>
-  <li><strong>작업본 검토</strong>원본 견적과 표의 값을 대조한다.</li>
+  <li><strong>비교 기준</strong>품목·수량·세금 기준 지정</li>
+  <li><strong>결과 양식</strong>업체·항목·단위·합계의 표 구성 지정</li>
+  <li><strong>미리보기</strong>작성 범위·누락 자료 확인</li>
+  <li><strong>작업본 검토</strong>원본 견적과 비교표의 값 대조</li>
 </ol>
 
-파일이 만들어졌어도 필요한 칸이 비었거나 값이 다르면 완료로 보지 않는다. 확인하지 못한 항목은 검토 대상으로 남긴다.
+필수 칸 누락·값 불일치 시 미완료 판정. 미확인 항목의 검토 대상 분류.
 
 ### 03 · 반복 작업 관리
 
 {% include portfolio-figure.html image="/assets/images/projects/anexton/one-agents.webp" title="작업 목록에서 요청·연결 자료·실행 상태를 구분한 구성." kind="UI 시안 · 예시 데이터" %}
 
-반복 작업은 이름만 저장해서는 재사용하기 어렵다. 입력 자료, 대상 기간, 결과 형식, 검토 기준이 함께 있어야 한다.
+반복 작업의 재사용 기준: 입력 자료·대상 기간·결과 형식·검토 기준 저장.
 
 <div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="반복 작업 관리">
 
 | 관리 항목 | 사용자가 확인할 내용 |
 | --- | --- |
-| 작업 정의 | 무엇을 언제 작성하는가 |
-| 연결 자료 | 이번 실행에 쓰는 자료가 맞는가 |
-| 진행 상태 | 대기·진행·검토 필요 상태를 구분할 수 있는가 |
-| 결과 | 어느 파일이 이번 실행의 작업본인가 |
-| 다음 실행 | 기간과 자료를 바꿔야 하는가 |
+| 작업 정의 | 작성 대상·실행 시점 |
+| 연결 자료 | 이번 실행의 입력 자료 일치 여부 |
+| 진행 상태 | 대기·진행·검토 필요 상태의 구분 |
+| 결과 | 이번 실행의 작업본 위치 |
+| 다음 실행 | 기간·자료 변경 필요 여부 |
 
 </div>
 
@@ -154,11 +154,11 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
 
 </div>
 
-세부 판단 규칙, 내부 통신, 데이터 구조, 모델 설정, 구현 코드는 공개하지 않는다.
+세부 판단 규칙·내부 통신·데이터 구조·모델 설정·구현 코드 비공개.
 
 ## 평가 기록
 
-자료 확인일: **2026-12-02**. 시험 날짜와 범위를 개별 표시했다. 채팅 품질 평가와 소프트웨어 검사는 서로 다른 지표다.
+자료 확인일: **2026-12-02**. 시험 날짜·범위의 개별 표시. 채팅 품질 평가와 소프트웨어 검사의 구분.
 
 ### 일반 질의 · 2026-11-16
 
@@ -176,7 +176,7 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
 
 </div>
 
-웹 자료 질의는 10/15로 다른 묶음보다 낮았다. 총점만 보면 자료 접근과 인용에서 남은 문제를 놓칠 수 있다. 범주별 결과를 함께 확인했다.
+웹 자료 질의 결과: 10/15, 다른 묶음 대비 낮은 통과율. 자료 접근·인용 문제 확인을 위한 범주별 결과 검토.
 
 ### 소프트웨어 검사 · 2026-12-01
 
@@ -189,11 +189,11 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
 
 </div>
 
-이 수치를 채팅 정답률이나 실제 업무 완료율로 바꾸어 표기하지 않는다. 이번 포트폴리오 작업에서는 모델 호출이나 제품 시험을 새로 실행하지 않았다.
+소프트웨어 검사 수와 채팅 정답률·실제 업무 완료율의 구분. 포트폴리오 작성 중 모델 호출·제품 시험 미실행.
 
 ## Luvo와 함께 보는 방법
 
-One 문서는 사내 자료를 찾고 작업을 요청하는 흐름을 설명한다. PC의 프로그램에서 문서를 작성하고 결과를 확인하는 과정은 Luvo 문서에 정리했다.
+One: 사내 자료 검색과 작업 요청. Luvo: PC 프로그램의 문서 작성과 결과 확인.
 
 [Anexton Luvo — 작업 시연과 결과 확인]({{ '/projects/anexton-luvo/' | relative_url }})
 
@@ -210,4 +210,4 @@ One 문서는 사내 자료를 찾고 작업을 요청하는 흐름을 설명한
 
 </div>
 
-원본 로그, 시험 문항, 고객 자료와 내부 설계 문서는 공개 자료에 포함하지 않았다.
+원본 로그·시험 문항·고객 자료·내부 설계 문서 비공개.

@@ -23,7 +23,7 @@ related_posts: ["linux-process-management", "linux-threading", "data-processing-
 cover: "/assets/images/projects/anexton/luvo-ai-work.webp"
 ---
 
-PC에 설치된 프로그램으로 파일을 읽고 문서를 작성하는 데스크톱 앱. 작업 화면과 결과 파일을 사용자가 확인한다.
+PC에 설치된 프로그램을 통한 파일 읽기·문서 작성용 데스크톱 앱. 사용자의 작업 화면·결과 파일 확인.
 
 <nav class="case-nav" aria-label="Luvo 문서"><a href="#개발-사례">개발 사례</a><a href="#작업-시연">시연</a><a href="#요청부터-결과까지">작업 과정</a><a href="#개발-범위">개발 범위</a><a href="#최근-시험-기록">시험</a></nav>
 
@@ -39,11 +39,11 @@ PC에 설치된 프로그램으로 파일을 읽고 문서를 작성하는 데�
 </video>
 <div class="video-chapters" aria-label="시연 장면"><button type="button" data-video-target="luvo-workflow" data-video-chapter="8">0:08 요청</button><button type="button" data-video-target="luvo-workflow" data-video-chapter="16">0:16 자료</button><button type="button" data-video-target="luvo-workflow" data-video-chapter="32">0:32 AI 작업</button><button type="button" data-video-target="luvo-workflow" data-video-chapter="40">0:40 결과</button><button type="button" data-video-target="luvo-workflow" data-video-chapter="48">0:48 값 대조</button></div>
 
-<div class="case-note">2026-10 촬영 편집본. 무음, 약 59초. 실제 실행 녹화와 재현 장면을 포함한다. 구간별 실행을 편집했으므로 전체 작업 시간을 나타내지 않는다. 최근 시험 기록은 아래에 별도로 표시했다.</div>
+<div class="case-note">2026-10 촬영 편집본. 무음, 약 59초. 실제 실행 녹화·재현 장면 포함. 구간별 편집 영상으로 전체 작업 시간과 구분. 최근 시험 기록은 하단 참조.</div>
 
 ### 시연에서 맡긴 일
 
-엑셀의 월별 실적을 읽고 한글 보고서의 지정한 칸에 옮긴다. 작성한 작업본을 원본 엑셀과 비교한다.
+엑셀 월별 실적의 한글 보고서 지정 칸 입력. 작성한 작업본과 원본 엑셀의 값 대조.
 
 <div class="case-facts">
   <div><strong>입력</strong><span>실적 엑셀, 한글 양식, 대상 월과 항목</span></div>
@@ -64,9 +64,9 @@ PC에 설치된 프로그램으로 파일을 읽고 문서를 작성하는 데�
 {% include portfolio-figure.html image="/assets/images/projects/anexton/luvo-readback.webp" title="06 · 대조. 엑셀과 보고서의 값을 비교." kind="시연 영상 발췌" %}
 </div>
 
-### 01 · 요청을 정한다
+### 01 · 요청 정의
 
-목표 문서와 사용할 자료를 구분한다. 대상 기간, 작성 항목, 남겨 둘 부분을 정한다. 원본과 작업본의 저장 위치도 구분한다.
+목표 문서·입력 자료 구분. 대상 기간·작성 항목·보존 범위 지정. 원본·작업본의 저장 위치 구분.
 
 <div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="요청 내용 확인">
 
@@ -80,19 +80,19 @@ PC에 설치된 프로그램으로 파일을 읽고 문서를 작성하는 데�
 
 </div>
 
-### 02 · 작업 화면을 확인한다
+### 02 · 작업 화면 확인
 
-프로그램을 조작하는 과정을 볼 수 있는 작업 화면을 둔다. 진행 상태, 확인이 필요한 상황, 사용자의 개입 지점을 화면에서 구분하는 것이 개발 과제다.
+프로그램 조작 과정을 표시하는 작업 화면. 개발 과제: 진행 상태·확인 필요 상황·사용자 개입 지점의 구분.
 
 <div class="case-grid">
-  <section class="case-panel"><h3>진행 중</h3><p>현재 작업을 알 수 있어야 한다. 시작한 요청과 화면의 작업 대상이 일치해야 한다.</p></section>
-  <section class="case-panel"><h3>확인 필요</h3><p>사용자가 판단할 내용을 보여 준다. 확인하지 않은 일을 완료로 표시하지 않는다.</p></section>
-  <section class="case-panel"><h3>중지·직접 처리</h3><p>계속 맡기기 어려우면 사용자가 개입할 수 있어야 한다. 처리하지 못한 부분은 결과에 남긴다.</p></section>
+  <section class="case-panel"><h3>진행 중</h3><p>현재 작업 표시. 시작 요청과 화면 작업 대상의 일치 확인.</p></section>
+  <section class="case-panel"><h3>확인 필요</h3><p>사용자 판단 항목 표시. 미확인 작업의 완료 표시 금지.</p></section>
+  <section class="case-panel"><h3>중지·직접 처리</h3><p>사용자 개입 지점 제공. 미처리 항목의 결과 기록.</p></section>
 </div>
 
-### 03 · 결과 파일을 확인한다
+### 03 · 결과 파일 확인
 
-화면에 문자가 보이는 것과 파일에 값이 저장된 것은 다르다. 보고서를 다시 열어 대상 칸과 값을 확인한다. 합계가 맞아도 월이나 항목이 다르면 잘못된 결과다.
+화면 표시와 파일 저장 상태의 개별 확인. 보고서 재열기 후 대상 칸·값 대조. 합계 일치 시에도 월·항목 불일치는 오류 판정.
 
 ## 결과를 확인하는 기준
 
@@ -112,10 +112,10 @@ PC에 설치된 프로그램으로 파일을 읽고 문서를 작성하는 데�
 ### 같은 값이라도 확인할 문맥
 
 <ol class="visual-steps">
-  <li><strong>기간</strong>같은 항목의 다른 달 값이 아닌지 확인한다.</li>
-  <li><strong>단위</strong>명·건·원·천 원 등 단위를 확인한다.</li>
-  <li><strong>위치</strong>행·열 제목과 입력 칸을 함께 확인한다.</li>
-  <li><strong>저장</strong>저장한 작업본을 다시 열어 확인한다.</li>
+  <li><strong>기간</strong>요청한 월과 입력 값의 대상 월 대조</li>
+  <li><strong>단위</strong>명·건·원·천 원 등 단위 확인</li>
+  <li><strong>위치</strong>행·열 제목과 입력 칸 대조</li>
+  <li><strong>저장</strong>저장한 작업본 재열기·확인</li>
 </ol>
 
 ## 적용 범위
@@ -133,7 +133,7 @@ PC에 설치된 프로그램으로 파일을 읽고 문서를 작성하는 데�
 
 </div>
 
-모든 프로그램의 동시 조작이나 모든 양식의 처리를 보장하지 않는다. 설치 환경과 앱별 제약을 확인해야 한다. 영상은 특정 촬영 과제의 예다.
+앱 동시 조작·양식 처리의 적용 범위 제한. 설치 환경·앱별 제약 확인 필요. 영상 범위: 특정 촬영 과제의 예시.
 
 ## 개발 범위
 
@@ -146,17 +146,17 @@ PC에 설치된 프로그램으로 파일을 읽고 문서를 작성하는 데�
 ### 사용자가 결과를 판단할 수 있는 화면
 
 <div class="case-grid">
-  <section class="case-panel"><h3>상태와 실제 작업의 일치</h3><p>화면이 진행 중이라고 해도 실제 앱이 멈췄을 수 있다. 상태 표시와 작업 결과를 따로 검사한다.</p></section>
-  <section class="case-panel"><h3>문서의 의미 유지</h3><p>글자를 입력하는 데서 끝내지 않는다. 값·단위·기간·양식의 대응을 확인한다.</p></section>
-  <section class="case-panel"><h3>사용자의 판단 지점</h3><p>자료가 부족하거나 실행을 이어갈 수 없으면 확인이 필요한 내용을 표시한다.</p></section>
-  <section class="case-panel"><h3>여러 환경에서의 확인</h3><p>코드 검사, 창 시험, 실제 앱 작업을 구분한다. 한 종류의 시험 통과를 전체 완료로 확대하지 않는다.</p></section>
+  <section class="case-panel"><h3>상태와 실제 작업의 일치</h3><p>진행 표시 중 앱 정지 가능성 확인. 상태 표시와 작업 결과의 개별 검사.</p></section>
+  <section class="case-panel"><h3>문서의 의미 유지</h3><p>입력 문자와 원본 자료의 대조. 값·단위·기간·양식의 대응 확인.</p></section>
+  <section class="case-panel"><h3>사용자의 판단 지점</h3><p>자료 부족·실행 중단 시 사용자 확인 항목 표시.</p></section>
+  <section class="case-panel"><h3>여러 환경에서의 확인</h3><p>코드 검사·창 시험·실제 앱 작업의 구분. 시험별 통과 범위의 개별 기록.</p></section>
 </div>
 
-내부 프로세스 구성, 세션 생성 방식, 도구 선택 규칙, 복구 절차, 통신 규격과 구현 코드는 공개하지 않는다.
+내부 프로세스 구성·세션 생성 방식·도구 선택 규칙·복구 절차·통신 규격·구현 코드 비공개.
 
 ## 최근 시험 기록
 
-자료 확인일: **2026-12-02**. 영상의 제작 시점과 시험 시점은 다르다. 아래 수치는 기록된 시험 회차의 결과다.
+자료 확인일: **2026-12-02**. 영상 제작 시점과 시험 시점 별도. 아래 수치는 기록된 시험 회차의 결과.
 
 <div class="validation-stats" aria-label="2026년 12월 2일 주 시험 프로젝트 결과"><div><strong>14,903</strong><span>전체 시험</span></div><div><strong>14,672</strong><span>통과</span></div><div class="validation-stats__issue"><strong>4</strong><span>실패</span></div><div><strong>227</strong><span>건너뜀</span></div></div>
 
@@ -172,9 +172,9 @@ PC에 설치된 프로그램으로 파일을 읽고 문서를 작성하는 데�
 
 </div>
 
-시험 범위와 입력 버전이 다르며 중복될 수 있다. 행의 수를 합산하지 않는다. 변경 범위의 통과가 전체 실행의 실패 4건을 해결했다는 뜻은 아니다.
+시험별 범위·입력 버전 차이와 중복 가능성으로 행별 수치 합산 제외. 변경 범위 통과 후에도 전체 실행의 실패 4건 해결 여부 미확인.
 
-자동 시험 수는 실제 문서 작성 성공 건수가 아니다. 건너뛴 창 시험은 통과로 계산하지 않았다. 이번 포트폴리오 작업에서 제품 시험을 새로 실행하지 않았다.
+자동 시험 수와 실제 문서 작성 성공 건수의 구분. 건너뛴 창 시험의 통과 집계 제외. 포트폴리오 작성 중 제품 시험 미실행.
 
 ### 2026-11-29 · Windows 화면 시험
 
@@ -190,11 +190,11 @@ PC에 설치된 프로그램으로 파일을 읽고 문서를 작성하는 데�
 
 </div>
 
-코드 검사의 통과와 실제 앱에서 문서 작성이 끝나는지는 따로 확인해야 한다. 전체 업무 성공률이나 모든 PC의 호환율은 이 자료에서 산출하지 않았다.
+코드 검사 통과와 실제 앱의 문서 작성 완료 여부 개별 확인 필요. 전체 업무 성공률·PC 호환율 미산출.
 
 ## One과의 관계
 
-One은 사내 자료를 찾고 AI 작업을 요청하는 업무 플랫폼이다. Luvo 문서는 PC의 앱에서 수행하는 작업과 결과 확인을 다룬다.
+One: 사내 자료 검색·AI 작업 요청용 업무 플랫폼. Luvo: PC 앱의 작업 실행·결과 확인용 데스크톱 앱.
 
 [Anexton One — 제품 화면과 업무 흐름]({{ '/projects/anexton-one/' | relative_url }})
 
@@ -211,4 +211,4 @@ One은 사내 자료를 찾고 AI 작업을 요청하는 업무 플랫폼이다.
 
 </div>
 
-원본 실행 로그, 내부 설계, 시험 코드와 고객 자료는 공개 자료에 포함하지 않았다.
+원본 실행 로그·내부 설계·시험 코드·고객 자료 비공개.

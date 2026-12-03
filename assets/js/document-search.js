@@ -10,11 +10,11 @@
     results.replaceChildren();
     const terms = input.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     if (!terms.length) {
-      status.textContent = '검색어를 입력하세요.';
+      status.textContent = '검색어 입력 필요.';
       return;
     }
     const matches = documents.filter(doc => terms.every(term => doc.text.includes(term)));
-    status.textContent = `${matches.length}개의 문서를 찾았습니다.`;
+    status.textContent = `검색 결과 ${matches.length}건.`;
     const fragment = document.createDocumentFragment();
     matches.forEach(doc => {
       const item = document.createElement('li');
@@ -37,5 +37,5 @@
       ready = true;
       render();
     })
-    .catch(() => { status.textContent = '검색 목록을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.'; });
+    .catch(() => { status.textContent = '검색 목록 불러오기 실패. 잠시 후 새로고침 필요.'; });
 })();

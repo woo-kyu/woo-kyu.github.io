@@ -44,7 +44,7 @@ cover: "/assets/images/projects/research/food-tsne.png"
 
 ## 처리 절차
 
-<ol class="visual-steps"><li><strong>자료 정리</strong>음식·재료·영양정보를 연결한다. 재료 정보가 불완전한 항목은 제외한다.</li><li><strong>재료 표현</strong>재료명을 Word2Vec으로 벡터화한다.</li><li><strong>음식 표현</strong>재료 벡터를 조합해 Food2Vec 음식 표현을 만든다.</li><li><strong>추천</strong>입력 재료와 후보의 관계를 비교하고 음식·영양정보를 제시한다.</li></ol>
+<ol class="visual-steps"><li><strong>자료 정리</strong>음식·재료·영양정보 연결. 재료 정보의 불완전 항목 제외.</li><li><strong>재료 표현</strong>Word2Vec 기반 재료명 벡터화</li><li><strong>음식 표현</strong>재료 벡터 조합을 통한 Food2Vec 음식 표현 생성</li><li><strong>추천</strong>입력 재료·후보 관계 비교, 음식·영양정보 제시</li></ol>
 
 ## 데이터 처리
 
@@ -65,7 +65,7 @@ cover: "/assets/images/projects/research/food-tsne.png"
 
 {% include portfolio-figure.html image="/assets/images/projects/research/food-tsne.png" title="재료 벡터의 t-SNE 시각화와 일부 군집 확대." kind="보고서·논문 원본 그림" %}
 
-300차원 벡터를 t-SNE로 2차원에 표시했다. 논문에서는 버섯·해산물 등 관련 재료가 모이는 예를 제시한다. 이 시각화는 관계를 점검하는 도구다. 추천 정확도나 대체 재료의 적합성을 입증하는 지표는 아니다.
+300차원 벡터의 t-SNE 기반 2차원 시각화. 논문 예시: 버섯·해산물 등 관련 재료의 군집. 재료 관계 점검용 그림으로 추천 정확도·대체 재료 적합성의 입증 자료와 구분.
 
 ## 결과의 해석
 
@@ -81,6 +81,6 @@ cover: "/assets/images/projects/research/food-tsne.png"
 
 </div>
 
-개인의 건강 상태에 맞는 식단의 안전성이나 임상적 효과를 검증한 연구는 아니다.
+개인별 건강 상태에 따른 식단 안전성·임상 효과 미검증.
 
-자료: 「Food2Vec 모델을 활용한 재료의 유사성 및 음식 추천」, 2023년도 한국멀티미디어학회 추계학술발표대회 보관 논문. 그림은 공저 논문의 연구 구성과 실험 결과다.
+자료: 「Food2Vec 모델을 활용한 재료의 유사성 및 음식 추천」, 2023년도 한국멀티미디어학회 추계학술발표대회 보관 논문. 그림 출처: 공저 논문의 연구 구성·실험 결과.

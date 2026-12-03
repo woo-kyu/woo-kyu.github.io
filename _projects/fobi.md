@@ -79,7 +79,7 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 {% include portfolio-figure.html image="/assets/images/projects/fobi-scene.webp" title="장애물·지형·신호등 등 인지 대상의 구분." kind="소개 영상의 설계 개념" %}
 </div>
 
-그림은 제안한 사용 방식이다. 실제 제작 장치나 보행 시험 결과를 나타내지 않는다.
+제안한 사용 방식의 개념도. 실제 제작 장치·보행 시험 결과와 구분.
 
 ## 구성도
 
@@ -97,11 +97,11 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 
 </div>
 
-객체 탐지와 방향 분류는 별도 모델이다. 두 모델의 정확도를 혼용하지 않는다.
+객체 탐지·방향 분류 모델의 분리. 모델별 정확도의 개별 해석.
 
 ## 사용자 요구
 
-2024년 5월 인터뷰 기록에서 추출한 요구다.
+2024년 5월 인터뷰 기록 기반 요구사항.
 
 
 <div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
@@ -115,7 +115,7 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 
 </div>
 
-사용 의향과 보행 안전성은 별도 평가 항목이다.
+사용 의향·보행 안전성의 개별 평가 필요.
 
 ## 데이터 제작 절차
 
@@ -148,7 +148,7 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 
 ## 영상 분류 실험
 
-`ResNet50` 기반 영상 분류 실험이다. 오른쪽·왼쪽·이동·정지의 네 결과를 다룬다. 모델 설정값과 성능 측정값은 구분한다.
+`ResNet50` 기반 영상 분류 실험. 오른쪽·왼쪽·이동·정지의 4개 클래스. 모델 설정값과 성능 측정값의 구분.
 
 <div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="영상 분류 실험 범위">
 
@@ -176,11 +176,11 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 
 </div>
 
-이 표는 검토 항목이다. 재학습이나 실제 보행 시험의 통과 결과가 아니다. 세부 구현과 학습 설정은 공개하지 않는다.
+데이터·결과 검토용 항목. 재학습·실제 보행 시험의 통과 결과와 구분. 세부 구현·학습 설정 비공개.
 
 ## 자세 정보 시각화
 
-IMU 입력으로 방향 변화를 확인하는 도구를 만들었다. 영상과 다른 센서의 정보를 함께 살펴보기 위한 구성이다. 화면의 움직임을 실제 이동 거리나 위치 정확도로 해석하지 않는다.
+IMU 입력의 방향 변화 확인 도구 제작. 영상·센서 정보의 병행 검토용 구성. 화면 움직임과 실제 이동 거리·위치 정확도의 구분.
 
 ## 검증 상태
 

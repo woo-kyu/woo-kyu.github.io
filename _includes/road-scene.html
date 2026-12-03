@@ -5,7 +5,7 @@
   <a href="{{ include.image | relative_url }}" target="_blank" rel="noopener" aria-label="{{ include.label | escape }} 원본 사진">
     <svg class="road-scene" viewBox="0 0 2400 1080" width="2400" height="1080" role="img" aria-labelledby="{{ scene_id }}-title {{ scene_id }}-description">
       <title id="{{ scene_id }}-title">{{ include.label }} 영역 마스크와 검출 박스 시각화</title>
-      <desc id="{{ scene_id }}-description">보관 주행 영상 {{ include.time }}. 인식 대상을 기계 검출 화면 형식으로 표시한 시각화다. 당시 모델의 출력과 구분한다.</desc>
+      <desc id="{{ scene_id }}-description">보관 주행 영상 {{ include.time }}. 인식 대상의 기계 검출 화면 형식 시각화. 수작업 설명용 표시로 당시 모델 출력과 구분.</desc>
       <image href="{{ include.image | relative_url }}" width="2400" height="1080" />
       <g fill="{{ scene.color }}" fill-opacity=".58" stroke="{{ scene.color }}" stroke-width="5" stroke-linejoin="round">{% for path in scene.paths %}<path d="{{ path }}" />{% endfor %}</g>
       <rect x="{{ box.x }}" y="{{ box.y }}" width="{{ box.width }}" height="{{ box.height }}" fill="none" stroke="#061015" stroke-opacity=".7" stroke-width="17" />

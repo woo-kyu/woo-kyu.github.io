@@ -31,6 +31,6 @@ toc: false
 
 <section id="skills" class="career-record"><h2>기술과 적용 범위</h2><div class="case-grid">{% for skill in site.data.career.skills %}<article class="case-panel"><h3>{{ skill.title }}</h3><p>{{ skill.tools }}</p><p class="career-source">{{ skill.context }}</p><a href="{{ skill.link | relative_url }}">관련 작업 →</a></article>{% endfor %}</div></section>
 <section id="education" class="career-record"><h2>학력</h2><ul class="career-education">{% for item in site.data.career.education %}<li><strong>{{ item.name }}</strong><span>{{ item.degree }}</span><span>{{ item.period }}</span></li>{% endfor %}</ul></section>
-<p class="career-source">수행 내용과 업무 시간은 이력서·경력기술서 기록 기준이다. 이 사이트에서 업무 시간을 재측정하지 않았다. 제품의 구현 자료와 시험 범위는 각 프로젝트에서 구분했다.</p>
+<p class="career-source">수행 내용·업무 시간의 근거: 이력서·경력기술서 기록. 사이트 작성 중 업무 시간 재측정 미실행. 제품 구현 자료·시험 범위는 각 프로젝트 참조.</p>
 <p><a href="{{ '/activities/' | relative_url }}">수상·연수·논문</a> / <a href="{{ '/projects/' | relative_url }}">프로젝트</a> / <a href="{{ '/#document-map' | relative_url }}">문서 지도</a> / <a href="mailto:wookyu93@gmail.com">wookyu93@gmail.com</a></p>
 </div>

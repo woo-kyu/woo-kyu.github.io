@@ -46,7 +46,7 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 ## AI Trailer 프로토타입
 
-실차 적용 전 기능을 시험하기 위한 축소형 차량이다. 카메라·LiDAR·초음파 입력을 함께 사용하고, 모터 제어와 영상 취득을 시험했다. 보관 자료의 연도는 실험 순서를 뜻하지 않는다.
+실차 적용 전 기능 시험용 축소형 차량. 카메라·LiDAR·초음파 입력의 병행 사용, 모터 제어·영상 취득 시험. 보관 자료의 연도와 실제 실험 순서의 구분.
 
 {% include portfolio-figure.html image="/assets/images/projects/research/trailer-chassis.webp" title="AI Trailer 축소형 차체. 실제 제작 사진." kind="제작 사진" %}
 
@@ -70,9 +70,9 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 ### 프로토타입 구현
 
-<ol class="visual-steps"><li><strong>장치 연결</strong>LiDAR 연결·상태 확인 후 스캔을 취득한다.</li><li><strong>영상 처리</strong>카메라 프레임에 평활화·명도 변환·Canny 처리를 적용한다.</li><li><strong>구동 제어</strong>GPIO·PWM으로 모터와 조향 출력을 제어한다.</li><li><strong>정지·종료</strong>전체 정지와 장치 연결 해제를 별도 처리한다.</li></ol>
+<ol class="visual-steps"><li><strong>장치 연결</strong>LiDAR 연결·상태 확인 후 스캔 취득</li><li><strong>영상 처리</strong>카메라 프레임의 평활화·명도 변환·Canny 처리</li><li><strong>구동 제어</strong>GPIO·PWM 기반 모터·조향 출력 제어</li><li><strong>정지·종료</strong>전체 정지와 장치 연결 해제의 개별 처리</li></ol>
 
-초기 제어 화면은 카메라 영상과 수동 구동을 함께 다뤘다. 후속 코드는 차체 제어·영상 처리·센서 입력을 모듈로 분리했다. 보관 코드는 개별 모듈 중심이며, 완성된 통합 자율주행 실행본의 근거로 사용하지 않는다.
+초기 제어 화면: 카메라 영상과 수동 구동의 통합. 후속 코드: 차체 제어·영상 처리·센서 입력의 모듈 분리. 보관 자료의 확인 범위: 개별 모듈 구현. 완성된 통합 자율주행 실행본 미확인.
 
 <div class="case-grid"><section class="case-panel"><h3>축소형에서 확인</h3><p>센서 입력, 카메라 영상, GPIO·PWM 구동, 장치 초기화·종료 구조.</p></section><section class="case-panel"><h3>실차에서 다시 확인</h3><p>조향 토크, 제동 후 복귀, 센서 배치, 차체 진동과 주행 조건.</p></section></div>
 
@@ -93,7 +93,7 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 </div>
 
-보고서에는 수동 운행 가능한 차량 제작과 교내 주행·내구 시험이 기록되어 있다. 자동 제어 전체의 검증과는 구분한다.
+보고서 확인 범위: 수동 운행 차량 제작, 교내 주행·내구 시험. 자동 제어 전체의 검증 여부 별도.
 
 ## 인식과 제어의 연결
 
@@ -109,13 +109,13 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 </div>
 
-인식, 판단, 물리 구동을 나누어 검토했다. 프레임 안에서 객체를 찾는 것만으로 차량이 안전하게 정지하는 것은 아니다. 모델 학습값, 상세 제어 조건과 구동 설정은 공개하지 않는다.
+인식·판단·물리 구동의 단계별 검토. 객체 검출과 차량의 안전 정지 검증 구분. 모델 학습값·상세 제어 조건·구동 설정 비공개.
 
 ## 차선 인식과 조향
 
 ### 정지선·중앙선·횡단보도
 
-보관 주행 영상의 표식 영역을 색상 마스크와 검출 박스 형식으로 표시했다. 정지선은 STOP_LINE, 중앙선은 CENTER_LINE, 횡단보도는 CROSSWALK로 구분한다. 이 표시는 설명용 시각화이며 당시 모델의 검출 결과와는 구분한다.
+보관 주행 영상의 표식 영역에 색상 마스크·검출 박스 형식 적용. 정지선 STOP_LINE, 중앙선 CENTER_LINE, 횡단보도 CROSSWALK로 분류. 수작업 설명용 시각화로 당시 모델의 검출 결과와 구분.
 
 {% include road-scene.html name="stop-line" image="/assets/images/projects/research/car-stop-line.webp" label="정지선" time="02:04" %}
 
@@ -126,13 +126,13 @@ cover: "/assets/images/projects/research/car-prototype.png"
 ### 차선 인식 실험
 
 
-<ol class="visual-steps"><li><strong>영상 취득</strong>카메라로 진행 방향의 차선을 읽는다.</li><li><strong>차선 검출</strong>사전학습 LaneNet으로 차선을 검출한다.</li><li><strong>조향 계산</strong>기준 지점과 양쪽 차선의 간격을 비교한다.</li><li><strong>예외 처리</strong>차선을 잃거나 검출이 불안정하면 조향 권한을 해제한다.</li></ol>
+<ol class="visual-steps"><li><strong>영상 취득</strong>카메라의 진행 방향 차선 영상 취득</li><li><strong>차선 검출</strong>사전학습 LaneNet 기반 차선 검출</li><li><strong>조향 계산</strong>기준 지점과 좌우 차선의 간격 비교</li><li><strong>예외 처리</strong>차선 손실·검출 불안정 시 조향 권한 해제</li></ol>
 
-자체 수집 영상은 진동·조광·카메라 편차가 컸다. 보고서는 자체 학습보다 사전학습 모델의 결과가 나았다고 기록한다. 다중 차선과 이물질 오검출에서는 조향 불안정이 남았다.
+자체 수집 영상의 진동·조광·카메라 편차 확인. 보고서 기록상 자체 학습 대비 사전학습 모델의 결과 우세. 다중 차선·이물질 오검출에 따른 조향 불안정 잔존.
 
 ## 전방 객체와 제동
 
-YOLOv5 nano의 사전학습 모델로 전방 객체를 탐지했다. 지정 구간에 일정 시간 머문 객체를 위험 대상으로 처리했다. 주행과 관계없는 객체에도 반응하는 오탐이 있어 조건 조정이 필요했다.
+사전학습 YOLOv5 nano 기반 전방 객체 탐지. 지정 구간에 일정 시간 머문 객체의 위험 대상 처리. 주행 무관 객체의 오탐으로 조건 조정 필요.
 
 ## 문제와 보완
 
@@ -151,13 +151,13 @@ YOLOv5 nano의 사전학습 모델로 전방 객체를 탐지했다. 지정 구�
 
 ## 결과와 자료 기준
 
-최종 보고서 시점에는 수동 주행과 개별 제어를 확인했다. 주행 보조 시스템 전체는 완성되지 않았다. 원본의 완료 범위를 넘어 자율주행 성능이나 안전성을 주장하지 않는다.
+최종 보고서의 확인 범위: 수동 주행·개별 제어. 주행 보조 시스템 전체 통합 미완료. 자율주행 성능·안전성 검증 미완료.
 
 ## 수상 기록
 
 {% include portfolio-recognition.html project="ai-car" kind="수상" %}
 
-혁신상의 출품작은 「자율주행 자동차 교육키트」다. 수상 기록과 실차의 주행 성능 검증은 별개다.
+혁신상 출품작: 「자율주행 자동차 교육키트」. 수상 기록과 실차 주행 성능 검증의 구분.
 
 ## 연수·발표
 
@@ -165,4 +165,4 @@ YOLOv5 nano의 사전학습 모델로 전방 객체를 탐지했다. 지정 구�
 
 ## 자료
 
-「캡스톤 디자인 2023」 최종 결과 보고서 11~16쪽·22~27쪽, AI Trailer 제작 사진·제어 및 센서 모듈, 수상 증빙을 대조했다. 도로 장면은 보관 주행 영상의 02:04·04:46·05:54에서 발췌했다. 위치 표시는 설명용이며 인식 성능을 측정한 결과가 아니다.
+「캡스톤 디자인 2023」 최종 결과 보고서 11~16쪽·22~27쪽, AI Trailer 제작 사진·제어 및 센서 모듈, 수상 증빙 대조. 도로 장면: 보관 주행 영상 02:04·04:46·05:54 발췌. 위치 표시는 설명용 시각화로 인식 성능 측정 결과와 구분.

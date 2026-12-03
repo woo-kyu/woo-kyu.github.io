@@ -22,7 +22,7 @@ cover: "/assets/images/projects/ari/example-screen.jpg"
 related_posts: ["data-processing-basic", "numpy-dimension"]
 ---
 
-같은 사안의 기사를 묶고, 주장별 출처와 보도 차이를 보여주는 뉴스 브리핑 서비스. 정치적 편향을 줄이기 위해 사실·발언·의견을 구분하고 반박과 미확인 항목을 남긴다.
+같은 사안의 기사 묶음과 주장별 출처·보도 차이를 제공하는 뉴스 브리핑 서비스. 정치적 편향 감소를 위한 사실·발언·의견 구분, 반박·미확인 항목 기록.
 
 <nav class="case-nav" aria-label="Ari Korea 문서"><a href="#결과-화면">화면</a><a href="#처리-구조">처리 구조</a><a href="#모델과-구현">모델·구현</a><a href="#주장과-출처">주장·출처</a><a href="#결과와-확인-범위">결과</a></nav>
 
@@ -32,17 +32,17 @@ related_posts: ["data-processing-basic", "numpy-dimension"]
 
 <iframe class="portfolio-demo-frame" src="{{ '/assets/demos/ari/' | relative_url }}" title="Ari Korea 기사·주장·브리프·타임라인 예시" loading="lazy"></iframe>
 
-실제 코드의 화면 개념을 바탕으로 새로 만든 포트폴리오용 예시다. 기사·도시·시점은 모두 가상이다. 실시간 기사 수집이나 모델 추론을 실행하지 않는다.
+보관 코드의 화면 개념 기반 포트폴리오용 예시. 가상의 기사·도시·시점 사용. 실시간 기사 수집·모델 추론 미실행.
 
-<ol class="visual-steps"><li><strong>출처 선택</strong>비교할 기사와 발표문을 고른다.</li><li><strong>주장 확인</strong>같은 주장에 대한 보도와 반박을 확인한다.</li><li><strong>브리프 대조</strong>요약 문장 옆의 출처로 돌아간다.</li><li><strong>변화 확인</strong>처음 보도와 후속 확인을 시간순으로 읽는다.</li></ol>
+<ol class="visual-steps"><li><strong>출처 선택</strong>비교 대상 기사·발표문 선택</li><li><strong>주장 확인</strong>동일 주장의 보도·반박 확인</li><li><strong>브리프 대조</strong>요약 문장과 연결 출처 대조</li><li><strong>변화 확인</strong>최초 보도·후속 확인의 시간순 검토</li></ol>
 
-출처를 끄면 주장에 남은 근거가 달라진다. 예시 화면은 이 관계를 직접 확인하고, 현재 선택의 브리프를 텍스트로 저장할 수 있다. 출처 개수를 사실일 확률로 표시하지 않는다.
+출처 선택에 따른 주장별 근거 변화 확인. 현재 선택 범위의 브리프 텍스트 저장 지원. 출처 개수와 사실일 확률의 구분.
 
 ## 처리 구조
 
 {% include project-diagram.html name="ari-pipeline" title="수집 → 이슈 묶음 → 주장 대조 → 브리프 → 타임라인 → 표시·발행" %}
 
-<div class="case-grid"><section class="case-panel"><h3>이슈</h3><p>같은 시점에 같은 사안을 다루는 기사 묶음. 제목·요약·출처·발행 시각을 유지한다.</p></section><section class="case-panel"><h3>주장</h3><p>출처와 연결한 개별 문장. 지지 보도와 반박 보도를 각각 저장한다.</p></section><section class="case-panel"><h3>브리프</h3><p>핵심 내용, 배경, 추가 확인 항목을 정리한 결과. 원문 대조가 가능해야 한다.</p></section><section class="case-panel"><h3>스토리</h3><p>같은 사안의 후속 보도를 연결한 기록. 이슈가 바뀌어도 시간 흐름을 유지한다.</p></section></div>
+<div class="case-grid"><section class="case-panel"><h3>이슈</h3><p>같은 시점·사안의 기사 묶음. 제목·요약·출처·발행 시각 유지.</p></section><section class="case-panel"><h3>주장</h3><p>출처와 연결한 개별 문장. 지지 보도·반박 보도의 개별 저장.</p></section><section class="case-panel"><h3>브리프</h3><p>핵심 내용·배경·추가 확인 항목의 요약. 원문 대조 경로 제공.</p></section><section class="case-panel"><h3>스토리</h3><p>동일 사안의 후속 보도 연결 기록. 이슈 간 시간 흐름 유지.</p></section></div>
 
 ## 모델과 구현
 
@@ -59,7 +59,7 @@ related_posts: ["data-processing-basic", "numpy-dimension"]
 
 </div>
 
-LLM은 설정으로 교체한다. 호출 불가나 오류에는 규칙 기반 추출·합성으로 대체한다. 대체 결과도 같은 품질 점검을 거친다. 대체 경로의 존재가 결과 품질을 보장하지는 않는다.
+설정 기반 LLM 교체. 호출 불가·오류 시 규칙 기반 추출·합성으로 대체. 대체 결과에도 동일한 품질 점검 적용. 대체 경로의 결과 품질 별도 검증 필요.
 
 ### 단계 사이에 남기는 데이터
 
@@ -76,13 +76,13 @@ LLM은 설정으로 교체한다. 호출 불가나 오류에는 규칙 기반 �
 
 </div>
 
-Python·FastAPI가 수집과 처리 API를 담당한다. PostgreSQL·pgvector에 기사와 연결 정보를 저장한다. Next.js 화면은 이슈·주장·출처·스토리를 나누어 표시한다. 발행 모듈은 브리프와 스토리 이벤트를 외부 게시 형식으로 변환한다.
+Python·FastAPI 기반 수집·처리 API. PostgreSQL·pgvector의 기사·연결 정보 저장. Next.js 화면의 이슈·주장·출처·스토리 구분 표시. 발행 모듈의 브리프·스토리 이벤트 외부 게시 형식 변환.
 
 ## 주장과 출처
 
-<div class="case-grid"><section class="case-panel"><h3>공통 보도</h3><p>여러 출처가 같은 내용을 전한다. 같은 통신 기사나 발표문을 반복 인용했는지 확인한다.</p></section><section class="case-panel"><h3>반박·차이</h3><p>같은 수치·일정·행위에 다른 보도가 있다. 차이를 숨기지 않고 출처를 함께 표시한다.</p></section><section class="case-panel"><h3>발언·의견</h3><p>누가 말했는지 남긴다. 발언이 있었다는 사실과 발언 내용의 참·거짓을 구분한다.</p></section><section class="case-panel"><h3>미확인</h3><p>근거가 부족하거나 원문을 더 확인해야 한다. 단정하는 요약 문장에 섞지 않는다.</p></section></div>
+<div class="case-grid"><section class="case-panel"><h3>공통 보도</h3><p>여러 출처의 동일 내용 보도. 통신 기사·발표문의 반복 인용 여부 확인.</p></section><section class="case-panel"><h3>반박·차이</h3><p>동일 수치·일정·행위의 상충 보도. 차이와 출처의 병기.</p></section><section class="case-panel"><h3>발언·의견</h3><p>발언자 기록. 발언 발생 사실과 발언 내용의 참·거짓 구분.</p></section><section class="case-panel"><h3>미확인</h3><p>근거 부족·원문 추가 확인 대상. 확정 요약에서 분리.</p></section></div>
 
-서비스 코드에는 출처 성향 분류와 보도 분포 표시가 있다. 분포는 수집한 보도의 구성이다. 기사 정확도나 정치적 중립성 점수로 해석하지 않는다. 예시 화면은 실제 언론사의 성향을 판정하지 않는다.
+서비스 코드의 출처 성향 분류·보도 분포 표시 구현. 분포의 의미: 수집 보도의 구성. 기사 정확도·정치적 중립성 점수와 구분. 예시 화면의 실제 언론사 성향 판정 미실행.
 
 ### 오류와 처리
 
@@ -99,7 +99,7 @@ Python·FastAPI가 수집과 처리 API를 담당한다. PostgreSQL·pgvector에
 
 </div>
 
-현재 합성 경로에는 자동 검토 상태로 게시하는 동작이 있다. 모든 기사에 사람의 편집 검토가 완료된 서비스로 소개하지 않는다. 실제 운영 품질은 원문 대조와 정정 대응 기록으로 확인해야 한다.
+현재 합성 경로의 자동 검토 상태 게시 동작 확인. 모든 기사의 사람 편집 검토 완료 여부 미확인. 실제 운영 품질 확인에 필요한 원문 대조·정정 대응 기록.
 
 ## 결과와 확인 범위
 
@@ -116,4 +116,4 @@ Python·FastAPI가 수집과 처리 API를 담당한다. PostgreSQL·pgvector에
 
 </div>
 
-자료 기준: 2026년 9월 보관 코드 v0.4.12. 수집·임베딩·군집·주장 추출·브리프 합성·스토리 연결·발행 모듈과 프런트엔드 구성을 대조했다. 예시 화면과 도표는 2026년 12월에 추가했다. 내부 프롬프트, 판정 가중치, 수집 상세 설정과 운영 정보는 공개하지 않는다.
+자료 기준: 2026년 9월 보관 코드 v0.4.12. 수집·임베딩·군집·주장 추출·브리프 합성·스토리 연결·발행 모듈과 프런트엔드 구성 대조. 예시 화면·도표 추가: 2026년 12월. 내부 프롬프트·판정 가중치·수집 상세 설정·운영 정보 비공개.
