@@ -36,7 +36,6 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 | 항목 | 내용 |
 | --- | --- |
-| 자료 범위 | 실차 보고서 2023년 · AI Trailer 보관 자료 2024년 |
 | 목표 | 차량 제작, 전자 조향·제동, 차선·전방 객체 인식 |
 | 담당 기록 | 전기·전자 배선, 기초 제어, 센서 데이터 처리, 소프트웨어 |
 | 공동 작업 | 차량 조립·제작 |
@@ -46,7 +45,7 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 ## AI Trailer 프로토타입
 
-실차 적용 전 기능 시험용 축소형 차량. 카메라·LiDAR·초음파 입력의 병행 사용, 모터 제어·영상 취득 시험. 보관 자료의 연도와 실제 실험 순서의 구분.
+실차 적용 전 기능 시험용 축소형 차량. 카메라·LiDAR·초음파 입력의 병행 사용, 모터 제어·영상 취득 시험.
 
 {% include portfolio-figure.html image="/assets/images/projects/research/trailer-chassis.webp" title="AI Trailer 축소형 차체. 실제 제작 사진." kind="제작 사진" %}
 
@@ -72,7 +71,7 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 <ol class="visual-steps"><li><strong>장치 연결</strong>LiDAR 연결·상태 확인 후 스캔 취득</li><li><strong>영상 처리</strong>카메라 프레임의 평활화·명도 변환·Canny 처리</li><li><strong>구동 제어</strong>GPIO·PWM 기반 모터·조향 출력 제어</li><li><strong>정지·종료</strong>전체 정지와 장치 연결 해제의 개별 처리</li></ol>
 
-초기 제어 화면: 카메라 영상과 수동 구동의 통합. 후속 코드: 차체 제어·영상 처리·센서 입력의 모듈 분리. 보관 자료의 확인 범위: 개별 모듈 구현. 완성된 통합 자율주행 실행본 미확인.
+초기 제어 화면: 카메라 영상과 수동 구동의 통합. 후속 코드: 차체 제어·영상 처리·센서 입력의 모듈 분리. 개별 모듈 구현. 전체 자율주행 통합 미완료.
 
 <div class="case-grid"><section class="case-panel"><h3>축소형에서 확인</h3><p>센서 입력, 카메라 영상, GPIO·PWM 구동, 장치 초기화·종료 구조.</p></section><section class="case-panel"><h3>실차에서 다시 확인</h3><p>조향 토크, 제동 후 복귀, 센서 배치, 차체 진동과 주행 조건.</p></section></div>
 
@@ -93,7 +92,7 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 </div>
 
-보고서 확인 범위: 수동 운행 차량 제작, 교내 주행·내구 시험. 자동 제어 전체의 검증 여부 별도.
+제작·시험 범위: 수동 운행 차량, 교내 주행·내구 시험. 자동 제어 전체의 검증 여부 별도.
 
 ## 인식과 제어의 연결
 
@@ -115,7 +114,7 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 ### 정지선·중앙선·횡단보도
 
-보관 주행 영상의 표식 영역에 색상 마스크·검출 박스 형식 적용. 정지선 STOP_LINE, 중앙선 CENTER_LINE, 횡단보도 CROSSWALK로 분류. 수작업 설명용 시각화로 당시 모델의 검출 결과와 구분.
+주행 영상의 표식 영역에 색상 마스크·검출 박스 형식 적용. 정지선 STOP_LINE, 중앙선 CENTER_LINE, 횡단보도 CROSSWALK로 분류. 수작업 설명용 시각화로 당시 모델의 검출 결과와 구분.
 
 {% include road-scene.html name="stop-line" image="/assets/images/projects/research/car-stop-line.webp" label="정지선" time="02:04" %}
 
@@ -128,7 +127,7 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 <ol class="visual-steps"><li><strong>영상 취득</strong>카메라의 진행 방향 차선 영상 취득</li><li><strong>차선 검출</strong>사전학습 LaneNet 기반 차선 검출</li><li><strong>조향 계산</strong>기준 지점과 좌우 차선의 간격 비교</li><li><strong>예외 처리</strong>차선 손실·검출 불안정 시 조향 권한 해제</li></ol>
 
-자체 수집 영상의 진동·조광·카메라 편차 확인. 보고서 기록상 자체 학습 대비 사전학습 모델의 결과 우세. 다중 차선·이물질 오검출에 따른 조향 불안정 잔존.
+자체 수집 영상의 진동·조광·카메라 편차 확인. 실험 결과: 자체 학습 대비 사전학습 모델의 결과 우세. 다중 차선·이물질 오검출에 따른 조향 불안정 잔존.
 
 ## 전방 객체와 제동
 
@@ -151,7 +150,7 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 ## 결과
 
-최종 보고서의 확인 범위: 수동 주행·개별 제어. 주행 보조 시스템 전체 통합 미완료. 자율주행 성능·안전성 검증 미완료.
+확인 범위: 수동 주행·개별 제어. 주행 보조 시스템 전체 통합 미완료. 자율주행 성능·안전성 검증 미완료.
 
 ## 수상 기록
 

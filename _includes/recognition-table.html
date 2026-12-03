@@ -1,12 +1,13 @@
 {% assign table_records = site.data.portfolio_recognition | where: 'kind', include.kind %}
-<div class="activity-table" tabindex="0" role="region" aria-label="{{ include.kind }} 기록">
+<div class="activity-table{% if include.kind == '연수' %} activity-table--programs{% endif %}" tabindex="0" role="region" aria-label="{{ include.kind }} 기록">
 <table>
-  <thead><tr><th scope="col">시기</th><th scope="col">결과</th><th scope="col">대회·프로그램</th></tr></thead>
+  <thead><tr><th scope="col">연도</th><th scope="col">결과</th><th scope="col">대회·프로그램</th>{% if include.kind == '연수' %}<th scope="col">지역</th>{% endif %}</tr></thead>
   <tbody>{% for record in table_records %}
   <tr id="{{ record.id }}">
-    <td class="activity-table__date">{{ record.date_label }}</td>
+    <td class="activity-table__date">{% for alias in record.aliases %}<span id="{{ alias }}"></span>{% endfor %}{{ record.year }}</td>
     <td><strong>{{ record.result }}</strong></td>
     <td>{{ record.event }}<small>{{ record.work }}</small>{% if record.project %}{% assign record_project = site.projects | where: 'slug', record.project | first %}{% if record_project %}<a class="activity-table__project" href="{{ record_project.url | relative_url }}">{{ record_project.title }} →</a>{% endif %}{% endif %}{% if record.image %}<a class="activity-table__project" href="#evidence-{{ record.id }}">{{ record.image_kind }}</a>{% endif %}</td>
+    {% if include.kind == '연수' %}<td class="activity-table__location">{{ record.location }}</td>{% endif %}
   </tr>{% endfor %}</tbody>
 </table>
 </div>

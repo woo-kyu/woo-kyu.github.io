@@ -122,7 +122,7 @@ PC에 설치된 프로그램을 통한 파일 읽기·문서 작성용 데스크
 
 <div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="적용 범위">
 
-| 항목 | 공개 자료에서 확인되는 범위 |
+| 항목 | 시연 범위 |
 | --- | --- |
 | 운영체제 | Windows 데스크톱 환경 |
 | 시연 업무 | 엑셀 자료를 읽고 한글 보고서에 입력 |

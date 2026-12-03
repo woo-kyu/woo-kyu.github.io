@@ -23,11 +23,11 @@
         <div class="index-heading"><h2 id="recognition-heading">수상·활동</h2><a href="{{ '/activities/' | relative_url }}">전체 기록</a></div>
         {% include recognition-summary.html %}
       </section>
-      <h2 class="map-title" id="document-map">문서 지도</h2>
-      <nav class="map-nav" aria-label="문서 지도 주제">
+      <h2 class="map-title" id="document-map">개인 학습 보고서</h2>
+      <nav class="map-nav" aria-label="개인 학습 보고서 주제">
         <span>주제 바로가기</span>
         {% for section in site.data.document_map %}<a href="#{{ section.id }}">{{ section.title }}</a>{% endfor %}
-        <a href="#more-notes">기타 문서</a>
+        <a href="#more-notes">기타 보고서</a>
       </nav>
 
       {% capture mapped_slugs %}|{% for section in site.data.document_map %}{% for group in section.groups %}{% for slug in group.posts %}{{ slug }}|{% endfor %}{% endfor %}{% for slug in section.guides %}{{ slug }}|{% endfor %}{% endfor %}{% endcapture %}
@@ -55,7 +55,7 @@
       </section>
       {% endfor %}
       <section id="more-notes" class="map-section map-more">
-        <div class="map-section__heading"><h3>기타 문서</h3></div>
+        <div class="map-section__heading"><h3>기타 보고서</h3></div>
         <ul>{% for post in site.posts %}{% capture slug_marker %}|{{ post.slug }}|{% endcapture %}{% unless mapped_slugs contains slug_marker %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endunless %}{% endfor %}</ul>
         <a class="home__text-link" href="{{ '/categories/' | relative_url }}">전체 카테고리</a> <a class="home__text-link" href="{{ '/tags-grid/' | relative_url }}">태그로 찾기</a>
       </section>

@@ -276,6 +276,7 @@ a:hover,a:focus-visible { color:var(--ink); }
 .activities-page [id],.recognition-record { scroll-margin-top:6rem; }
 .activity-table { width:100%; max-width:100%; overflow-x:auto; border:1px solid var(--line); border-radius:8px; margin:1.25rem 0; }
 .activity-table table { display:table; width:100%; min-width:520px; margin:0; font-size:.95rem; line-height:1.65; }
+.activity-table--programs table { min-width:660px; }
 .activity-table th { padding:.8rem; background:#254a3a; color:var(--ink); text-align:left; border-color:var(--line); }
 .activity-table td { padding:.9rem .8rem; vertical-align:top; border-color:var(--line); overflow-wrap:anywhere; }
 .activity-table tbody tr:nth-child(even) { background:#18372b; }
@@ -285,6 +286,7 @@ a:hover,a:focus-visible { color:var(--ink); }
 .activity-table td:nth-child(3) { min-width:245px; }
 .activity-table small { display:block; color:var(--muted); font-size:.78rem; margin-top:.4rem; }
 .activity-table__date { white-space:nowrap; font-variant-numeric:tabular-nums; }
+.activity-table__location { min-width:145px; word-break:keep-all; }
 .activity-table__project { display:inline-block; margin:.5rem .8rem 0 0; font-size:.85rem; }
 .activity-source { color:var(--muted); font-size:.84rem; line-height:1.7; }
 .activity-timeline { list-style:none; padding:0; margin:1rem 0; }
@@ -308,6 +310,8 @@ a:hover,a:focus-visible { color:var(--ink); }
   .activity-table tbody tr { display:grid; grid-template-columns:100px minmax(0,1fr); padding:.85rem; border-bottom:1px solid var(--line); }
   .activity-table td:nth-child(n) { display:block; min-width:0; padding:.35rem 0; border:0; white-space:normal; }
   .activity-table td:nth-child(3) { grid-column:1 / -1; }
+  .activity-table td.activity-table__location { grid-column:1 / -1; margin-top:.5rem; padding-top:.65rem; border-top:1px solid var(--line); font-size:.9rem; }
+  .activity-table__location::before { content:'지역'; display:inline-block; color:var(--muted); margin-right:.5rem; }
   .activity-table__date { font-size:.85rem; color:var(--muted); }
   .activity-table td:nth-child(2) strong { font-size:1.1rem; }
 }

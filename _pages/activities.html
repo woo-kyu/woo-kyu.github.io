@@ -39,13 +39,14 @@ toc: false
 <section id="programs" class="activity-section"><h2>연수·수료</h2>
   {% include recognition-table.html kind="연수" %}
   <div class="activity-photo-grid">
-  {% for record in programs %}{% if record.image %}<section id="evidence-{{ record.id }}"><h3>{{ record.event }}</h3>{% include portfolio-figure.html image=record.image title=record.caption kind=record.image_kind %}</section>{% endif %}{% endfor %}
+  {% for record in programs %}{% if record.image %}<section id="evidence-{{ record.id }}">{% for alias in record.aliases %}<span id="evidence-{{ alias }}"></span>{% endfor %}<h3>{{ record.event }}</h3>{% include portfolio-figure.html image=record.image title=record.caption kind=record.image_kind %}</section>{% endif %}{% endfor %}
   </div>
 </section>
 
 <section id="experience" class="activity-section"><h2>연구·산학·실무·대회</h2>
   <ol class="activity-timeline">
-  {% for activity in site.data.portfolio_activities %}
+  {% assign ordered_activities = site.data.portfolio_activities | sort: 'period' %}
+  {% for activity in ordered_activities %}
     <li id="{{ activity.id }}">
       <p class="activity-timeline__period">{{ activity.period }}</p>
       <div><h3>{{ activity.title }}</h3><p class="activity-timeline__role">{{ activity.role }}</p><p>{{ activity.description }}</p>
@@ -67,5 +68,5 @@ toc: false
     <section class="activity-evidence" id="evidence-{{ record.id }}"><h3>{{ record.event }}</h3><p>{{ record.date_label }} / {{ record.result }}</p>{% include portfolio-figure.html image=record.image title=record.caption kind=record.image_kind %}{% if record.evidence_image %}<p><a href="{{ record.evidence_image | relative_url }}" target="_blank" rel="noopener">{{ record.evidence_label }}</a></p>{% endif %}</section>
   {% endif %}{% endfor %}</div>
 </section>
-<p><a href="{{ '/career/' | relative_url }}">경력</a> / <a href="{{ '/projects/' | relative_url }}">프로젝트 목록</a> / <a href="{{ '/#document-map' | relative_url }}">문서 지도</a></p>
+<p><a href="{{ '/career/' | relative_url }}">경력</a> / <a href="{{ '/projects/' | relative_url }}">프로젝트 목록</a> / <a href="{{ '/#document-map' | relative_url }}">개인 학습 보고서</a></p>
 </div>

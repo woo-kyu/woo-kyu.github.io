@@ -3,7 +3,7 @@ layout: "project"
 title: "Food2Vec 음식 추천"
 year: 2023
 topic: "머신러닝"
-role: "공저자 · 개인별 구현 분담은 논문에 미기재"
+role: "공동저자"
 status: "공동 연구·논문 발표"
 stack: ["Word2Vec", "Food2Vec", "t-SNE"]
 summary: "식재료의 벡터 표현으로 유사 재료와 음식을 찾는 공동 연구."
@@ -35,7 +35,7 @@ cover: "/assets/images/projects/research/food-tsne.png"
 | --- | --- |
 | 연도 | 2023년 |
 | 저자 | 모예송·이태호·장우규·신봉기 |
-| 참여 | 공동저자. 개인별 구현 분담 미표기. |
+| 참여 | 공동저자 |
 | 입력 | 재료 목록, 음식명, 영양정보 |
 | 모델 | Word2Vec·Food2Vec |
 | 출력 | 유사 재료, 추천 음식, 연결된 영양정보 |

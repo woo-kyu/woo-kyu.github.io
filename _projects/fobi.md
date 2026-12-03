@@ -88,10 +88,10 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 
 <div class="manual-table manual-table--wide" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
-| 계통 | 구성 | 기능 | 자료 상태 |
+| 계통 | 구성 | 기능 | 구현 범위 |
 | --- | --- | --- | --- |
 | 수집 | 카메라·LiDAR·IMU | 영상·거리·자세 취득 | 시스템 설계 |
-| 객체 인지 | YOLOv8·ROS | 장애물·신호등·지형 인지 | 제안서의 인지 계통 |
+| 객체 인지 | YOLOv8·ROS | 장애물·신호등·지형 인지 | 인지 계통 설계 |
 | 방향 분류 | ResNet50 | 좌·우·이동·정지 분류 | 학습·추론 코드 |
 | 피드백 | 진동·회전 디스크 | 방향·환경 정보 전달 | 형상·구동 개념 |
 

@@ -78,7 +78,7 @@ cover: "/assets/images/projects/research/ar-result.png"
 
 ## 결과와 한계
 
-논문 결과: 베이스 모델 선택과 텍스처 추출·매핑의 개별 수행. 왜곡 없는 정확한 텍스처 매핑은 미완료 기록.
+구현 결과: 베이스 모델 선택과 텍스처 추출·매핑의 개별 수행. 왜곡 없는 정확한 텍스처 매핑 미완료.
 
 
 <div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">

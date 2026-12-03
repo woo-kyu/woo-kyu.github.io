@@ -5,7 +5,7 @@ main:
     url: /projects/
   - title: "수상·활동"
     url: /activities/
-  - title: "문서 지도"
+  - title: "개인 학습 보고서"
     url: /#document-map
   - title: "논문 리뷰"
     url: /reviews/
@@ -17,7 +17,7 @@ main:
 docs:
   - title: "목록"
     children:
-      - title: "문서 지도"
+      - title: "개인 학습 보고서"
         url: /#document-map
       - title: "경력"
         url: /career/

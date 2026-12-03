@@ -15,7 +15,7 @@
     "year": 2024,
     "kind": "수상",
     "result": "은상",
-    "event": "공과대학 통합 캡스톤 디자인 대회",
+    "event": "부경대학교 2024 캡스톤 디자인 대회",
     "work": "FOBI 시각장애인 보행 보조 기기",
     "date_label": "2024",
     "highlight": true
@@ -27,7 +27,7 @@
     "kind": "수상",
     "result": "장려상",
     "event": "부경대학교 공과대학 캡스톤 디자인 대회",
-    "work": "FOBI · 통합 캡스톤 은상과 별도 수상",
+    "work": "FOBI 시각장애인 보행 보조 기기",
     "date_label": "2024"
   },
   {
@@ -62,8 +62,15 @@
     "kind": "연수",
     "result": "프로그램 수료",
     "event": "과기정통부 실험실 기술창업 지원사업 · I-Corps",
-    "work": "FOBI · 해외형 프로그램",
-    "date_label": "2024"
+    "work": "George Washington University · KIC DC Tech Frontier Program",
+    "date_label": "2024",
+    "image": "/assets/images/projects/recognition/kic-completion-2024.webp",
+    "image_kind": "수료증",
+    "caption": "George Washington University·KIC Washington D.C. 수료증. 2024년 미국 기술사업화 연수.",
+    "location": "미국 워싱턴 D.C.",
+    "aliases": [
+      "kic-completion-2024"
+    ]
   },
   {
     "id": "fobi-student-startup-2024",
@@ -76,19 +83,6 @@
     "date_label": "2024"
   },
   {
-    "id": "kic-completion-2024",
-    "project": "fobi",
-    "year": 2024,
-    "kind": "연수",
-    "result": "기술사업화 연수 수료",
-    "event": "KIC DC Tech Frontier Program",
-    "work": "George Washington University · Washington, D.C.",
-    "date_label": "2024",
-    "image": "/assets/images/projects/recognition/kic-completion-2024.webp",
-    "image_kind": "수료증",
-    "caption": "George Washington University·KIC Washington D.C. 수료증. 2024년 미국 기술사업화 연수."
-  },
-  {
     "id": "scout-singapore-2024",
     "project": "ai-car",
     "year": 2024,
@@ -99,7 +93,8 @@
     "date_label": "2024",
     "image": "/assets/images/activities/scout-singapore.webp",
     "image_kind": "발표 사진",
-    "caption": "싱가포르 SCOUT 프로그램의 프로젝트 발표."
+    "caption": "싱가포르 SCOUT 프로그램의 프로젝트 발표.",
+    "location": "싱가포르"
   },
   {
     "id": "car-innovation-2023",
