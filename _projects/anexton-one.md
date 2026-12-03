@@ -31,8 +31,6 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
 
 {% include casework.html name="one" %}
 
-<p class="career-source">자료: 2026.10 경력기술서·정정 근거표, 2026.12 이력서. 내부 프롬프트·모델 설정·판정 규칙 비공개.</p>
-
 ## 제품 화면
 
 {% include portfolio-gallery.html name="one" title="Anexton One 제품 화면" %}
@@ -154,11 +152,9 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
 
 </div>
 
-세부 판단 규칙·내부 통신·데이터 구조·모델 설정·구현 코드 비공개.
-
 ## 평가 기록
 
-자료 확인일: **2026-12-02**. 시험 날짜·범위의 개별 표시. 채팅 품질 평가와 소프트웨어 검사의 구분.
+채팅 품질 평가와 소프트웨어 검사의 개별 기록.
 
 ### 일반 질의 · 2026-11-16
 
@@ -189,25 +185,10 @@ cover: "/assets/images/projects/anexton/one-agents.webp"
 
 </div>
 
-소프트웨어 검사 수와 채팅 정답률·실제 업무 완료율의 구분. 포트폴리오 작성 중 모델 호출·제품 시험 미실행.
+소프트웨어 검사 수와 채팅 정답률·실제 업무 완료율의 구분.
 
 ## Luvo와 함께 보는 방법
 
 One: 사내 자료 검색과 작업 요청. Luvo: PC 프로그램의 문서 작성과 결과 확인.
 
 [Anexton Luvo — 작업 시연과 결과 확인]({{ '/projects/anexton-luvo/' | relative_url }})
-
-## 자료 기준
-
-<div class="manual-table manual-table--medium" markdown="1" tabindex="0" role="region" aria-label="자료 기준">
-
-| 자료 | 반영 내용 |
-| --- | --- |
-| 제품 IR·데모 화면 | 기능 구성과 UI 시안 |
-| 기술 경력·개발 기록 | 담당 범위와 개발 과제 |
-| 2026-11-16 채점 기록 | 일반 질의의 범주별 결과 |
-| 2026-12-01 검사 기록 | 최근 코드·화면 검사 상태 |
-
-</div>
-
-원본 로그·시험 문항·고객 자료·내부 설계 문서 비공개.

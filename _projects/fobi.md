@@ -33,14 +33,14 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 {% include recognition-summary.html project="fobi" limit=3 compact=true %}
 
 <div class="fobi-overview" markdown="1">
-<div>{% include portfolio-figure.html image="/assets/images/activities/fobi-festival-2024.webp" title="전시 부스의 시제품과 화면. 보관 사진." kind="시제품·전시 사진" %}</div>
+<div>{% include portfolio-figure.html image="/assets/images/activities/fobi-festival-2024.webp" title="전시 부스의 시제품과 화면." kind="시제품·전시 사진" %}</div>
 
 <div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
 
 | 항목 | 내용 |
 | --- | --- |
 | 기간 | 2024년 |
-| 역할 | 4인 팀의 기술 개발·구현 리드 · 이력서 기준 |
+| 역할 | 4인 팀의 기술 개발·구현 리드 |
 | 목표 | 환경 인지 후 이동 방향 전달 |
 | 입력 | 보행 영상, 거리, 자세 정보 |
 | 판단 | RIGHT, LEFT, GO, STOP |
@@ -176,7 +176,7 @@ related_posts: ["resnet", "yolo-v8-basic", "coco-sequence-data-analysis", "end2e
 
 </div>
 
-데이터·결과 검토용 항목. 재학습·실제 보행 시험의 통과 결과와 구분. 세부 구현·학습 설정 비공개.
+데이터·결과 검토용 항목. 재학습·실제 보행 시험의 통과 결과와 구분.
 
 ## 자세 정보 시각화
 
@@ -201,20 +201,3 @@ IMU 입력의 방향 변화 확인 도구 제작. 영상·센서 정보의 병�
 ## 활동 기록
 
 {% include portfolio-recognition.html project="fobi" skip_image="/assets/images/activities/fobi-festival-2024.webp" %}
-
-## 자료
-
-
-<div class="manual-table" markdown="1" tabindex="0" role="region" aria-label="자료 표">
-
-| 자료 | 확인 범위 |
-| --- | --- |
-| 2024년 FOBI 기술 제안서 | 요구사항·센서·피드백 설계 |
-| 데이터 제작 도구 | 라벨링·증강·분할 |
-| 영상 분류 실험 자료 | 학습·추론 구성 |
-| 센서 시각화 도구 | 자세 정보 확인 |
-| 영어 소개 영상 | 설계 개념 소개 |
-
-</div>
-
-검토 방식: 자료·코드 대조. 재학습·실제 보행 시험 미실행.

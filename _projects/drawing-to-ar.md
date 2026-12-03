@@ -25,7 +25,7 @@ cover: "/assets/images/projects/research/ar-result.png"
 
 2D 그림의 외곽선으로 3D 베이스 모델을 선택하고, 텍스처를 적용하는 AR 연구.
 
-{% include portfolio-figure.html image="/assets/images/projects/research/ar-result.png" title="입력 그림을 이용한 AR 객체 표시 예시. 보관 논문 결과 그림." kind="보고서·논문 원본 그림" %}
+{% include portfolio-figure.html image="/assets/images/projects/research/ar-result.png" title="입력 그림을 이용한 AR 객체 표시 예시." kind="보고서·논문 원본 그림" %}
 
 ## 연구 범위
 
@@ -98,4 +98,4 @@ cover: "/assets/images/projects/research/ar-result.png"
 
 개발 연도: 2022년. 논문·수상 기록: 2023년.
 
-자료: 장우규·신봉기, 「2D 그림에서 3D 객체 변환에 의한 AR 시스템 개발」, 2023년 보관 논문. 그림 출처: 원본 논문의 실험 장면.
+논문: 장우규·신봉기, 「2D 그림에서 3D 객체 변환에 의한 AR 시스템 개발」, 한국정보처리학회, 2023.

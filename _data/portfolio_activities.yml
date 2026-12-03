@@ -3,48 +3,40 @@
   title: United Merchant Services, Inc.
   role: Intern / IT POS Tech · 사내 도구 개발 · 미국 뉴저지
   description: POS 하드웨어·소프트웨어·네트워크 기술지원. 원본 데이터 대조와 사내 업무 보고 자동화 시스템 개발.
-  source_label: 2026년 10월·12월 이력서
 - id: ai-lab
   period: 2022.04–2024.11
   title: 부경대학교 AI Lab
   role: 학부연구원
   description: 컴퓨터 비전·NLP·추천 연구 참여. 데이터 수집·라벨링·EDA·전이학습·모델 학습·평가 수행. AR·Food2Vec 논문 공동저자 참여.
   projects: [drawing-to-ar, food2vec, fobi]
-  source_label: 2026년 12월 이력서
 - id: personal-server
   period: 2024.06–2024.10
   title: 개인 서버·네트워크 구축
   role: 서버·인프라 실습
   description: TrueNAS·RAID와 Windows Server 2022 구성. 사용자 접근 관리, 웹 서버와 Cloudflare 연결 실습.
-  source_label: 2025년 6월 이력서
 - id: startup-club
   period: 2024.01–2024.03
   title: 교내 창업동아리 · 중고거래 서비스
   role: 팀장 · 서비스 기획·팀 운영
   description: 중고거래의 거래 안전 문제 검토. 서비스 기획·팀 운영, 교내 지원 프로그램 멘토링 참여.
-  source_label: 2025년 6월 이력서
 - id: rc-hackathon
   period: "2024.02"
   title: AI RC 자동차 자율주행 해커톤
   role: 대회 참가 · 제주
   description: RC 차량 자율주행 과제 수행
   projects: [ai-car]
-  source_label: 2025년 6월 이력서
 - id: dacon-traffic
   period: 2023.10–2023.11
   title: 대구 교통사고 피해 예측 AI 경진대회
   role: 팀장 · 데이터 분석·모델 실험
   description: 대회 데이터 EDA와 XGBoost 기반 예측 모델 실험 수행
-  source_label: 2025년 6월 이력서, 보관 리더보드
 - id: nebula-systems
   period: 2023.03–2023.08
   title: Nebula Systems × 부경대학교
   role: 산학협력 프로젝트 인턴 · 학생 개발팀 리더
   description: 개발 일정·진행 상황 정리. 전공별 작업 조율과 대외 기술 보고 수행.
-  source_label: 2025년 6월·2026년 12월 이력서
 - id: formula-ev
   period: 2022.03–2022.07
   title: 자작 포뮬러 전기차 제작
   role: 전기 계통 팀원
   description: 차량 전기 계통 배선·진단·제어기 설정 참여
-  source_label: 2025년 6월 이력서

@@ -15,7 +15,6 @@ experiences:
       - 업데이트 후 실행 장애 수정, 기존 장비 복구·신규 설치 경로의 스테이징 확인
     projects: [anexton-one, anexton-luvo]
     note: 2025.06 설계·개발 착수. 2025.11까지 미국 인턴 근무와 병행. 개발 과정의 AI 코딩 에이전트 활용.
-    source: 2026.12 이력서·커버레터, 2026.10 경력기술서·정정 근거표
   - id: ums
     name: United Merchant Services
     period: 2024.11–2025.11
@@ -31,7 +30,6 @@ experiences:
       - "일일 보고 작업 시간 단축: 30분 → 약 1분"
       - 여러 지사·부서에서 사용하는 업무 시스템으로 확장
     casework: ums
-    source: 2026.12 이력서·커버레터, 2026.10 경력기술서, 직함 정정 기록
   - id: ai-lab
     name: 부경대학교 AI Lab
     period: 2022.04–2024.11
@@ -52,7 +50,6 @@ experiences:
       period: 2023.03–2023.08
       role: 산학협력 프로젝트 인턴 · 학생 개발팀 리더
       description: 개발 일정·진행 상황 정리, 전공별 작업 조율과 대외 기술 보고 수행
-    source: 2026.12 이력서, 2026.10 경력기술서, 보관 논문
 skills:
   - title: 백엔드·API
     tools: Python, FastAPI, PostgreSQL, Valkey, WebSocket
@@ -79,5 +76,5 @@ education:
     degree: 컴퓨터·인공지능공학 학사
     period: 2022.03–2025.08
   - name: 숭실대학교
-    degree: 경영학 학사 · 벤처경영
+    degree: 경영학 전공
     period: 2017.03–2019.02

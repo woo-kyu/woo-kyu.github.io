@@ -32,7 +32,7 @@ related_posts: ["data-processing-basic", "numpy-dimension"]
 
 <iframe class="portfolio-demo-frame" src="{{ '/assets/demos/ari/' | relative_url }}" title="Ari Korea 기사·주장·브리프·타임라인 예시" loading="lazy"></iframe>
 
-보관 코드의 화면 개념 기반 포트폴리오용 예시. 가상의 기사·도시·시점 사용. 실시간 기사 수집·모델 추론 미실행.
+화면 구성 설명용 예시. 가상의 기사·도시·시점 사용. 실시간 기사 수집·모델 추론 미실행.
 
 <ol class="visual-steps"><li><strong>출처 선택</strong>비교 대상 기사·발표문 선택</li><li><strong>주장 확인</strong>동일 주장의 보도·반박 확인</li><li><strong>브리프 대조</strong>요약 문장과 연결 출처 대조</li><li><strong>변화 확인</strong>최초 보도·후속 확인의 시간순 검토</li></ol>
 
@@ -115,5 +115,3 @@ Python·FastAPI 기반 수집·처리 API. PostgreSQL·pgvector의 기사·연�
 | 운영 실적 | 이용자·게시 건수 미기재 | 확정 가능한 운영 기록 미확인 |
 
 </div>
-
-자료 기준: 2026년 9월 보관 코드 v0.4.12. 수집·임베딩·군집·주장 추출·브리프 합성·스토리 연결·발행 모듈과 프런트엔드 구성 대조. 예시 화면·도표 추가: 2026년 12월. 내부 프롬프트·판정 가중치·수집 상세 설정·운영 정보 비공개.

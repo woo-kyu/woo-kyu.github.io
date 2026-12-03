@@ -18,7 +18,7 @@ toc: false
 <nav class="activity-categories" aria-label="수상·활동 분류">
   <a href="#awards"><strong>{{ awards.size }}</strong><span>수상</span></a>
   <a href="#selections"><strong>{{ selections.size }}</strong><span>선정</span></a>
-  <a href="#programs"><strong>{{ programs.size }}</strong><span>해외 연수</span></a>
+  <a href="#programs"><strong>{{ programs.size }}</strong><span>연수·수료</span></a>
   <a href="#experience"><strong>{{ site.data.portfolio_activities.size }}</strong><span>연구·실무·대회</span></a>
   <a href="#publications"><strong>{{ site.data.portfolio_publications.size }}</strong><span>공동저자 논문</span></a>
 </nav>
@@ -36,7 +36,7 @@ toc: false
 <section id="selections" class="activity-section"><h2>선정</h2>
   {% include recognition-table.html kind="선정" %}
 </section>
-<section id="programs" class="activity-section"><h2>해외 연수·발표</h2>
+<section id="programs" class="activity-section"><h2>연수·수료</h2>
   {% include recognition-table.html kind="연수" %}
   <div class="activity-photo-grid">
   {% for record in programs %}{% if record.image %}<section id="evidence-{{ record.id }}"><h3>{{ record.event }}</h3>{% include portfolio-figure.html image=record.image title=record.caption kind=record.image_kind %}</section>{% endif %}{% endfor %}
@@ -50,7 +50,7 @@ toc: false
       <p class="activity-timeline__period">{{ activity.period }}</p>
       <div><h3>{{ activity.title }}</h3><p class="activity-timeline__role">{{ activity.role }}</p><p>{{ activity.description }}</p>
       {% if activity.projects %}<div class="activity-project-links">{% for slug in activity.projects %}{% assign activity_project = site.projects | where: 'slug', slug | first %}{% if activity_project %}<a href="{{ activity_project.url | relative_url }}">{{ activity_project.title }} →</a>{% endif %}{% endfor %}</div>{% endif %}
-      <small class="activity-source">근거: {{ activity.source_label }}</small></div>
+      </div>
     </li>
   {% endfor %}
   </ol>
@@ -63,11 +63,9 @@ toc: false
 </section>
 
 <section id="evidence" class="activity-section"><h2>상장·행사 사진</h2>
-  <p class="activity-source">상장·수료증 미첨부 항목의 근거: 이력서 기록. 전시·발표 사진의 출처: 해당 활동 보관 자료.</p>
   <div class="activity-evidence-grid">{% for record in site.data.portfolio_recognition %}{% if record.image and record.kind != '연수' %}
     <section class="activity-evidence" id="evidence-{{ record.id }}"><h3>{{ record.event }}</h3><p>{{ record.date_label }} / {{ record.result }}</p>{% include portfolio-figure.html image=record.image title=record.caption kind=record.image_kind %}{% if record.evidence_image %}<p><a href="{{ record.evidence_image | relative_url }}" target="_blank" rel="noopener">{{ record.evidence_label }}</a></p>{% endif %}</section>
   {% endif %}{% endfor %}</div>
 </section>
-<p class="activity-source">기록 기준: 2025년 4월·6월, 2026년 10월·12월 이력서와 보관 상장·수료증·발표자료. 모의투자 부문 1위·페스티벌 특별상은 별도 수상. FOBI 통합 캡스톤 은상·공과대학 장려상도 별도 수상.</p>
 <p><a href="{{ '/career/' | relative_url }}">경력</a> / <a href="{{ '/projects/' | relative_url }}">프로젝트 목록</a> / <a href="{{ '/#document-map' | relative_url }}">문서 지도</a></p>
 </div>

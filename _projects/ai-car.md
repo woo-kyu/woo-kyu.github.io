@@ -109,7 +109,7 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 </div>
 
-인식·판단·물리 구동의 단계별 검토. 객체 검출과 차량의 안전 정지 검증 구분. 모델 학습값·상세 제어 조건·구동 설정 비공개.
+인식·판단·물리 구동의 단계별 검토. 객체 검출과 차량의 안전 정지 검증 구분.
 
 ## 차선 인식과 조향
 
@@ -149,7 +149,7 @@ cover: "/assets/images/projects/research/car-prototype.png"
 
 </div>
 
-## 결과와 자료 기준
+## 결과
 
 최종 보고서의 확인 범위: 수동 주행·개별 제어. 주행 보조 시스템 전체 통합 미완료. 자율주행 성능·안전성 검증 미완료.
 
@@ -162,7 +162,3 @@ cover: "/assets/images/projects/research/car-prototype.png"
 ## 연수·발표
 
 {% include portfolio-recognition.html project="ai-car" kind="연수" %}
-
-## 자료
-
-「캡스톤 디자인 2023」 최종 결과 보고서 11~16쪽·22~27쪽, AI Trailer 제작 사진·제어 및 센서 모듈, 수상 증빙 대조. 도로 장면: 보관 주행 영상 02:04·04:46·05:54 발췌. 위치 표시는 설명용 시각화로 인식 성능 측정 결과와 구분.
