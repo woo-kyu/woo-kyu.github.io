@@ -13,7 +13,7 @@ toc: false
 ---
 <div class="career-page">
 <p class="career-lead">AI 시스템·백엔드 개발. 문서 검색·작성, Windows 앱 연동, 배포·운영과 데이터 검증.</p>
-<nav class="case-nav" aria-label="경력 목차">{% for experience in site.data.career.experiences %}<a href="#{{ experience.id }}">{{ experience.name }}</a>{% endfor %}<a href="#skills">기술</a><a href="#education">학력</a></nav>
+<nav class="case-nav" aria-label="경력 목차">{% for experience in site.data.career.experiences %}<a href="#{{ experience.id }}">{{ experience.name }}</a>{% endfor %}<a href="#recognition">수상·연수</a><a href="#skills">기술</a><a href="#education">학력</a></nav>
 
 {% for experience in site.data.career.experiences %}
 <section id="{{ experience.id }}" class="career-record">
@@ -28,6 +28,11 @@ toc: false
 </section>
 {% endfor %}
 
+<section id="recognition" class="career-record"><h2>주요 수상·연수</h2>
+  <div class="case-grid">{% for record_id in site.data.career.recognition %}{% assign record = site.data.portfolio_recognition | where: 'id', record_id | first %}{% if record %}
+    <article class="case-panel" id="career-{{ record.id }}"><p class="career-source">{{ record.year }} / {{ record.kind }} / FOBI</p><h3>{{ record.result }}</h3><p>{{ record.event }}</p><p>{{ record.work }}{% if record.location %} / {{ record.location }}{% endif %}</p><p><a href="{{ '/activities/' | relative_url }}#{{ record.id }}">수상·활동 기록</a> / <a href="{{ '/projects/fobi/' | relative_url }}">FOBI</a></p></article>
+  {% endif %}{% endfor %}</div>
+</section>
 <section id="skills" class="career-record"><h2>기술과 적용 범위</h2><div class="case-grid">{% for skill in site.data.career.skills %}<article class="case-panel"><h3>{{ skill.title }}</h3><p>{{ skill.tools }}</p><p class="career-source">{{ skill.context }}</p><a href="{{ skill.link | relative_url }}">관련 작업 →</a></article>{% endfor %}</div></section>
 <section id="education" class="career-record"><h2>학력</h2><ul class="career-education">{% for item in site.data.career.education %}<li><strong>{{ item.name }}</strong><span>{{ item.degree }}</span><span>{{ item.period }}</span></li>{% endfor %}</ul></section>
 <p><a href="{{ '/activities/' | relative_url }}">수상·연수·논문</a> / <a href="{{ '/projects/' | relative_url }}">프로젝트</a> / <a href="{{ '/#document-map' | relative_url }}">개인 학습 보고서</a> / <a href="mailto:wookyu93@gmail.com">wookyu93@gmail.com</a></p>

@@ -1,13 +1,32 @@
 [
   {
     "id": "mock-investment-2025",
+    "project": "fobi",
     "year": 2025,
     "kind": "수상",
     "result": "모의투자 부문 1위",
     "event": "기술창업 경진대회",
-    "work": "과학기술정보통신부 주최",
+    "work": "FOBI 성과 발표 · 과학기술정보통신부 주최",
     "date_label": "2025",
     "highlight": true
+  },
+  {
+    "id": "fobi-icorps-2024",
+    "project": "fobi",
+    "year": 2024,
+    "kind": "연수",
+    "result": "I-Corps 미국 연수 참여·수료",
+    "event": "과학기술정보통신부 실험실 기술창업 지원사업 · I-Corps",
+    "work": "George Washington University · KIC DC Tech Frontier Program",
+    "date_label": "2024",
+    "image": "/assets/images/projects/recognition/kic-completion-2024.webp",
+    "image_kind": "수료증",
+    "caption": "George Washington University·KIC Washington D.C. 수료증. 2024년 미국 기술사업화 연수.",
+    "location": "미국 워싱턴 D.C.",
+    "highlight": true,
+    "aliases": [
+      "kic-completion-2024"
+    ]
   },
   {
     "id": "fobi-capstone-silver-2024",
@@ -17,8 +36,7 @@
     "result": "은상",
     "event": "부경대학교 2024 캡스톤 디자인 대회",
     "work": "FOBI 시각장애인 보행 보조 기기",
-    "date_label": "2024",
-    "highlight": true
+    "date_label": "2024"
   },
   {
     "id": "fobi-capstone-encouragement-2024",
@@ -55,23 +73,6 @@
     "date_label": "2024",
     "highlight": true,
     "status": "미국 취업으로 중단"
-  },
-  {
-    "id": "fobi-icorps-2024",
-    "project": "fobi",
-    "year": 2024,
-    "kind": "연수",
-    "result": "프로그램 수료",
-    "event": "과기정통부 실험실 기술창업 지원사업 · I-Corps",
-    "work": "George Washington University · KIC DC Tech Frontier Program",
-    "date_label": "2024",
-    "image": "/assets/images/projects/recognition/kic-completion-2024.webp",
-    "image_kind": "수료증",
-    "caption": "George Washington University·KIC Washington D.C. 수료증. 2024년 미국 기술사업화 연수.",
-    "location": "미국 워싱턴 D.C.",
-    "aliases": [
-      "kic-completion-2024"
-    ]
   },
   {
     "id": "fobi-student-startup-2024",
