@@ -45,7 +45,7 @@ toc: false
 
 <section id="experience" class="activity-section"><h2>연구·산학·실무·대회</h2>
   <ol class="activity-timeline">
-  {% assign ordered_activities = site.data.portfolio_activities | sort: 'period' %}
+  {% assign ordered_activities = site.data.portfolio_activities | sort: 'sort_date' %}
   {% for activity in ordered_activities %}
     <li id="{{ activity.id }}">
       <p class="activity-timeline__period">{{ activity.period }}</p>
